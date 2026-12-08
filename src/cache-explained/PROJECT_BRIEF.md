@@ -1,0 +1,11 @@
+# Project brief
+- Topic: Cache — what it is and why systems use it.
+- Audience: Indian viewers 15–25 interested in coding, placements and tech.
+- Language: conversational Hinglish, Roman script.
+- Platforms: Instagram Reels / YouTube Shorts.
+- Viewer takeaway: explain cache, hit/miss, cache-aside, TTL and invalidation at a high level.
+- In scope: cache-aside only. Out of scope: eviction algorithms, CPU caches, distributed consistency deep dive.
+- Format: 1080×1920, 30fps, target 74s.
+- Audio: no audio generated; voice and SFX handoffs only.
+- Risk: Swiggy example is illustrative; do not imply knowledge of its internals.
+- Status: AI-SELECTED.

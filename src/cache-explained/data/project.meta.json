@@ -1,0 +1,13 @@
+{
+  "slug": "cache-explained",
+  "title": "Cache: The Memory That Makes Apps Feel Instant",
+  "status": "INCOMPLETE_SOURCE_ONLY",
+  "version": "1.0.0",
+  "created": "2026-12-05",
+  "commonsContractVersion": "1.0.0",
+  "compositionId": "CacheExplainer",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "durationInFrames": 2220
+}

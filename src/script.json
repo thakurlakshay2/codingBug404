@@ -1,0 +1,78 @@
+{
+  "beats": [
+    {
+      "id": "hook",
+      "title": "",
+      "accent": "#ffc24a",
+      "cues": [
+        ["Tumne *google.com* type kiya aur Enter dabaya.", 2.8],
+        ["Kuch hi pal mein page khul gaya.", 2.2],
+        ["Par in pal mein *andar* kya hua?", 2.4]
+      ]
+    },
+    {
+      "id": "wifi",
+      "title": "WiFi router",
+      "accent": "#5aa9ff",
+      "cues": [
+        ["Step 1: phone ne request *WiFi router* ko bheji.", 3.2],
+        ["Router isse internet ki taraf aage badhata hai.", 3.0]
+      ]
+    },
+    {
+      "id": "dns",
+      "title": "DNS lookup",
+      "accent": "#b49bff",
+      "cues": [
+        ["Step 2: problem! Computer ko *naam* nahi, *number* chahiye.", 3.6],
+        ["Isliye wo *DNS server* se poochta hai.", 2.8],
+        ["DNS internet ki *phonebook* hai: naam do, IP address lo.", 3.6]
+      ]
+    },
+    {
+      "id": "handshake",
+      "title": "TCP handshake",
+      "accent": "#ffc24a",
+      "cues": [
+        ["Step 3: ab phone server se *haath milata* hai.", 3.0],
+        ["SYN. SYN-ACK. ACK. Teen message, *connection ready*.", 3.6]
+      ]
+    },
+    {
+      "id": "tls",
+      "title": "HTTPS lock",
+      "accent": "#3ddc97",
+      "cues": [
+        ["Step 4: phir lagta hai *lock*. Yahi HTTPS hai.", 3.2],
+        ["Data *encrypt* ho jaata hai, beech mein koi padh nahi sakta.", 3.8]
+      ]
+    },
+    {
+      "id": "http",
+      "title": "Request and response",
+      "accent": "#ff6b81",
+      "cues": [
+        ["Step 5: phone bolta hai *GET /* , yaani page bhejo.", 3.4],
+        ["Server wapas bhejta hai *HTML*, *CSS* aur *JavaScript*.", 3.8]
+      ]
+    },
+    {
+      "id": "render",
+      "title": "Page render",
+      "accent": "#3ddc97",
+      "cues": [
+        ["Step 6: browser in teeno ko jodke *page* banata hai.", 3.4],
+        ["Aur tumhe dikhta hai *Google*.", 2.4]
+      ]
+    },
+    {
+      "id": "outro",
+      "title": "",
+      "accent": "#ffc24a",
+      "cues": [
+        ["Ye sab har baar hota hai, jab bhi tum kuch *kholte* ho.", 3.6],
+        ["Agla topic kaunsa chahiye? *Comment* karo.", 3.0]
+      ]
+    }
+  ]
+}

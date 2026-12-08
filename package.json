@@ -1,0 +1,33 @@
+{
+  "name": "internet-journey-reel",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "studio": "remotion studio --browser-executable \"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\"",
+    "render": "remotion render src/index.ts Journey out/cache-stampede.mp4 --gl=angle --browser-executable \"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\"",
+    "still": "remotion still src/index.ts Journey out/still.png --gl=angle --frame=300 --browser-executable \"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\"",
+    "render:master": "remotion render src/index.ts Journey out/reel-master-4k60.mp4 --scale=2 --concurrency=1 --gl=angle",
+    "render:4k30": "remotion render src/index.ts Journey30 out/reel-4k30.mp4 --scale=2 --concurrency=1 --gl=angle",
+    "render:preview": "remotion render src/index.ts Preview out/reel-preview.mp4 --scale=0.5 --concurrency=2 --gl=angle",
+    "render:1080p30": "remotion render src/index.ts Preview out/reel-1080p30.mp4 --concurrency=2 --gl=angle",
+    "subtitles": "node scripts/make-subtitles.mjs"
+  },
+  "dependencies": {
+    "@fontsource/bricolage-grotesque": "^5.3.0",
+    "@fontsource/jetbrains-mono": "^5.3.0",
+    "@react-three/drei": "^9.122.0",
+    "@react-three/fiber": "^8.18.0",
+    "@remotion/cli": "^4.0.548",
+    "@remotion/noise": "^4.0.548",
+    "@remotion/three": "^4.0.548",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.548",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.32",
+    "@types/three": "^0.170.0",
+    "typescript": "^7.0.2"
+  }
+}

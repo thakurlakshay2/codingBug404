@@ -1,0 +1,504 @@
+{
+ "topic": "Controller Service Repo",
+ "beats": [
+  {
+   "id": "hook",
+   "title": "",
+   "accent": "#ffc24a",
+   "cues": [
+    [
+     "Ek class mein *sab kuch*?",
+     2.2,
+     "[energetic, teasing] Ek class mein... SAB kuch?"
+    ],
+    [
+     "*OrderController*: HTTP, rules, SQL.",
+     3.8,
+     "[flat, a little tired] Order Controller... H T T P, rules, S Q L."
+    ],
+    [
+     "Kal *limit* badalni padi to?",
+     2.6,
+     "[curious, lowering voice] Kal LIMIT badalni padi... to?"
+    ]
+   ],
+   "sfx": [
+    [
+     0.0,
+     "soft airy establishing whoosh into a quiet low hum",
+     1.8,
+     -26
+    ],
+    [
+     2.7,
+     "soft data swish, one packet flying in",
+     0.7,
+     -24
+    ],
+    [
+     3.9,
+     "soft data swish, one packet flying out",
+     0.7,
+     -24
+    ],
+    [
+     6.5,
+     "uneasy low pulse, one quiet heartbeat thud",
+     1.0,
+     -22
+    ]
+   ]
+  },
+  {
+   "id": "mess",
+   "title": "One giant class",
+   "accent": "#ffc24a",
+   "cues": [
+    [
+     "Step 1: ek class, *teen kaam*.",
+     2.4,
+     "[matter-of-fact] Step one: ek class... TEEN kaam."
+    ],
+    [
+     "Request padho, *rules* lagao, *SQL* chalao.",
+     3.6,
+     "[weary, dragging] Request padho... rules lagao... S Q L chalao."
+    ],
+    [
+     "Maan lo: roz ki *limit* 5 order.",
+     2.6,
+     "[explaining] Maan lo... roz ki LIMIT, paanch order."
+    ]
+   ],
+   "sfx": [
+    [
+     0.0,
+     "soft rising push-in whoosh, short",
+     1.0,
+     -20
+    ],
+    [
+     0.1,
+     "tiny soft UI pop tick",
+     0.2,
+     -24
+    ],
+    [
+     2.6,
+     "soft dull low blip",
+     0.4,
+     -20
+    ],
+    [
+     3.7,
+     "soft dull low blip",
+     0.4,
+     -20
+    ],
+    [
+     4.8,
+     "soft dull low blip",
+     0.4,
+     -20
+    ],
+    [
+     6.4,
+     "bright cheerful pop",
+     0.4,
+     -18
+    ]
+   ]
+  },
+  {
+   "id": "break",
+   "title": "Change aaya",
+   "accent": "#ff6b81",
+   "cues": [
+    [
+     "Step 2: boss bola, limit *50* kar do.",
+     3.2,
+     "[slightly worried] Step two: boss bola... limit FIFTY kar do."
+    ],
+    [
+     "Ek line badli, par *sab kuch* hila.",
+     2.8,
+     "[uneasy] Ek line badli... par SAB kuch hila."
+    ],
+    [
+     "Test likhna hai? *Poora database* chahiye.",
+     3.2,
+     "[panicked, fast] Test likhna hai? POORA database chahiye!"
+    ],
+    [
+     "Class *toot* gayi.",
+     3.8,
+     "[gulps] [deflated, quiet] Class... TOOT gayi."
+    ]
+   ],
+   "sfx": [
+    [
+     0.0,
+     "tiny soft UI pop tick",
+     0.2,
+     -24
+    ],
+    [
+     0.1,
+     "descending airy pull-back whoosh, no bass",
+     1.0,
+     -20
+    ],
+    [
+     1.0,
+     "soft data swish",
+     0.6,
+     -24
+    ],
+    [
+     3.2,
+     "low gentle warning blip, uneasy",
+     0.8,
+     -20
+    ],
+    [
+     6.0,
+     "tense rising riser with a building low drone, no voices",
+     2.8,
+     -20
+    ],
+    [
+     9.7,
+     "server power-down whirr dropping in pitch, then one heavy low impact",
+     1.6,
+     -12
+    ],
+    [
+     11.4,
+     "low empty room drone, then near silence",
+     1.6,
+     -30
+    ]
+   ]
+  },
+  {
+   "id": "controller",
+   "title": "Controller",
+   "accent": "#5aa9ff",
+   "cues": [
+    [
+     "Step 3: *Controller* sirf darwaza hai.",
+     3.0,
+     "[brightening, relieved] Step three: CONTROLLER sirf darwaza hai."
+    ],
+    [
+     "Request lo, *validate* karo, *Service* ko do.",
+     3.8,
+     "[calm, clear] Request lo... VALIDATE karo... SERVICE ko do."
+    ]
+   ],
+   "sfx": [
+    [
+     0.0,
+     "tiny soft UI pop tick",
+     0.2,
+     -24
+    ],
+    [
+     0.1,
+     "satisfying success chime with a soft airy release whoosh",
+     1.4,
+     -14
+    ],
+    [
+     0.3,
+     "smooth lateral swing whoosh, soft",
+     1.0,
+     -20
+    ],
+    [
+     3.2,
+     "soft data swish",
+     0.7,
+     -24
+    ],
+    [
+     4.9,
+     "soft data swish",
+     0.7,
+     -24
+    ],
+    [
+     6.0,
+     "bright short glassy ding",
+     0.5,
+     -16
+    ]
+   ]
+  },
+  {
+   "id": "service",
+   "title": "Service",
+   "accent": "#ffc24a",
+   "cues": [
+    [
+     "Step 4: *Service* mein *business rules*.",
+     3.0,
+     "[confident] Step four: SERVICE mein business RULES."
+    ],
+    [
+     "Roz 5 order ki limit? Yahin *check* hoti hai.",
+     3.6,
+     "[explaining] Roz paanch order ki limit? YAHIN check hoti hai."
+    ],
+    [
+     "Limit 50 karni hai? Sirf *yahan* badlo.",
+     3.0,
+     "[pleased] Limit fifty karni hai? Sirf YAHAN badlo."
+    ]
+   ],
+   "sfx": [
+    [
+     0.0,
+     "tiny soft UI pop tick",
+     0.2,
+     -24
+    ],
+    [
+     0.1,
+     "smooth lateral swing whoosh, soft",
+     1.0,
+     -20
+    ],
+    [
+     3.3,
+     "soft data swish",
+     0.6,
+     -24
+    ],
+    [
+     4.6,
+     "soft data swish",
+     0.6,
+     -24
+    ],
+    [
+     5.8,
+     "bright short glassy ding",
+     0.5,
+     -16
+    ],
+    [
+     6.9,
+     "bright cheerful pop",
+     0.4,
+     -18
+    ]
+   ]
+  },
+  {
+   "id": "repo",
+   "title": "Repository",
+   "accent": "#3ddc97",
+   "cues": [
+    [
+     "Step 5: *Repository* sirf *database* se baat.",
+     3.6,
+     "[matter-of-fact] Step five: REPOSITORY sirf database se baat."
+    ],
+    [
+     "*SQL* sirf yahin likhi jaati hai.",
+     3.0,
+     "[calm] S Q L sirf yahin likhi jaati hai."
+    ],
+    [
+     "Kal *database* badla? Service ko *pata nahi*.",
+     3.8,
+     "[curious] Kal DATABASE badla? Service ko... pata nahi."
+    ]
+   ],
+   "sfx": [
+    [
+     0.0,
+     "tiny soft UI pop tick",
+     0.2,
+     -24
+    ],
+    [
+     0.1,
+     "smooth lateral swing whoosh, soft",
+     1.0,
+     -20
+    ],
+    [
+     0.2,
+     "bright cheerful pop",
+     0.4,
+     -18
+    ],
+    [
+     1.2,
+     "soft data swish",
+     0.6,
+     -24
+    ],
+    [
+     2.3,
+     "soft data swish",
+     0.6,
+     -24
+    ],
+    [
+     4.4,
+     "bright cheerful pop",
+     0.4,
+     -18
+    ],
+    [
+     7.2,
+     "bright cheerful pop, then soft settle",
+     0.8,
+     -18
+    ]
+   ]
+  },
+  {
+   "id": "win",
+   "title": "Easy tests",
+   "accent": "#b49bff",
+   "cues": [
+    [
+     "Step 6: *test* aasaan: Service + *mock* repo.",
+     4.0,
+     "[relieved, warm] Step six: TEST aasaan... Service plus MOCK repository."
+    ],
+    [
+     "Na server, na database. Bas *rule* check.",
+     3.4,
+     "[calm] Na server... na database. Bas RULE check."
+    ],
+    [
+     "Ek layer, *ek kaam*.",
+     3.0,
+     "[satisfied] Ek layer... EK kaam."
+    ]
+   ],
+   "sfx": [
+    [
+     0.0,
+     "tiny soft UI pop tick",
+     0.2,
+     -24
+    ],
+    [
+     0.1,
+     "descending airy pull-back whoosh, no bass",
+     1.0,
+     -20
+    ],
+    [
+     0.2,
+     "soft dull low blip",
+     0.4,
+     -20
+    ],
+    [
+     1.4,
+     "bright cheerful pop",
+     0.4,
+     -18
+    ],
+    [
+     2.2,
+     "soft data swish",
+     0.6,
+     -24
+    ],
+    [
+     4.3,
+     "soft data swish",
+     0.6,
+     -24
+    ],
+    [
+     5.4,
+     "soft data swish",
+     0.6,
+     -24
+    ],
+    [
+     6.4,
+     "satisfying success chime with a soft airy release whoosh",
+     1.4,
+     -14
+    ],
+    [
+     8.1,
+     "bright short glassy ding",
+     0.5,
+     -16
+    ],
+    [
+     8.8,
+     "bright short glassy ding",
+     0.5,
+     -16
+    ],
+    [
+     9.5,
+     "bright short glassy ding",
+     0.5,
+     -16
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "title": "",
+   "accent": "#ffc24a",
+   "cues": [
+    [
+     "Code wahin milta hai, jahan *milna chahiye*.",
+     3.6,
+     "[warm, thoughtful] Code wahin milta hai... jahan MILNA chahiye."
+    ],
+    [
+     "Sabse bada *god class* kaunsa? *Comment* karo.",
+     3.4,
+     "[friendly, inviting] Sabse bada GOD class kaunsa? [smiling] Comment karo."
+    ]
+   ],
+   "sfx": [
+    [
+     0.0,
+     "slow gentle warm settle whoosh",
+     1.2,
+     -22
+    ],
+    [
+     3.75,
+     "single cute bubble pop",
+     0.3,
+     -18
+    ],
+    [
+     3.87,
+     "single cute bubble pop",
+     0.3,
+     -18
+    ],
+    [
+     3.99,
+     "single cute bubble pop",
+     0.3,
+     -18
+    ],
+    [
+     4.11,
+     "single cute bubble pop",
+     0.3,
+     -18
+    ]
+   ]
+  }
+ ]
+}

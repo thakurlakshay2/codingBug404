@@ -1,0 +1,63 @@
+{
+  "fps": 30,
+  "durationSec": 74,
+  "durationInFrames": 2220,
+  "scenes": [
+    {
+      "sceneId": "s01",
+      "startSec": 0,
+      "endSec": 7,
+      "startFrame": 0,
+      "endFrame": 210,
+      "durationFrames": 210
+    },
+    {
+      "sceneId": "s02",
+      "startSec": 7,
+      "endSec": 16,
+      "startFrame": 210,
+      "endFrame": 480,
+      "durationFrames": 270
+    },
+    {
+      "sceneId": "s03",
+      "startSec": 16,
+      "endSec": 27,
+      "startFrame": 480,
+      "endFrame": 810,
+      "durationFrames": 330
+    },
+    {
+      "sceneId": "s04",
+      "startSec": 27,
+      "endSec": 39,
+      "startFrame": 810,
+      "endFrame": 1170,
+      "durationFrames": 360
+    },
+    {
+      "sceneId": "s05",
+      "startSec": 39,
+      "endSec": 53,
+      "startFrame": 1170,
+      "endFrame": 1590,
+      "durationFrames": 420
+    },
+    {
+      "sceneId": "s06",
+      "startSec": 53,
+      "endSec": 65,
+      "startFrame": 1590,
+      "endFrame": 1950,
+      "durationFrames": 360
+    },
+    {
+      "sceneId": "s07",
+      "startSec": 65,
+      "endSec": 74,
+      "startFrame": 1950,
+      "endFrame": 2220,
+      "durationFrames": 270
+    }
+  ]
+}

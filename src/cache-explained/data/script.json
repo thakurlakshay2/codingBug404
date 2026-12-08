@@ -1,0 +1,136 @@
+{
+  "projectSlug": "cache-explained",
+  "language": "Hinglish (Roman script)",
+  "timingStatus": "ESTIMATED",
+  "fps": 30,
+  "beats": [
+    {
+      "id": "b01",
+      "text": "Kal raat Swiggy pe restaurant khola. Aaj phir app khola… aur kuch cheezein fatafat load!",
+      "startSec": 0,
+      "endSec": 7,
+      "timingStatus": "ESTIMATED",
+      "claimIds": [
+        "C01"
+      ],
+      "emphasisWords": [
+        "fatafat"
+      ],
+      "pronunciationNotes": [
+        "Swiggy: SWIG-ee"
+      ],
+      "sceneIds": [
+        "s01"
+      ]
+    },
+    {
+      "id": "b02",
+      "text": "Har baar app ko database se poochna pade, toh time bhi lagega… aur database pe load bhi badhega.",
+      "startSec": 7,
+      "endSec": 16,
+      "timingStatus": "ESTIMATED",
+      "claimIds": [
+        "C02"
+      ],
+      "emphasisWords": [
+        "database",
+        "load"
+      ],
+      "pronunciationNotes": [],
+      "sceneIds": [
+        "s02"
+      ]
+    },
+    {
+      "id": "b03",
+      "text": "Yahin aata hai CACHE. Socho, tum baar-baar dost se same sawaal poochne ke bajaye, answer yaad rakh lo.",
+      "startSec": 16,
+      "endSec": 27,
+      "timingStatus": "ESTIMATED",
+      "claimIds": [
+        "C03"
+      ],
+      "emphasisWords": [
+        "CACHE",
+        "yaad rakh"
+      ],
+      "pronunciationNotes": [],
+      "sceneIds": [
+        "s03"
+      ]
+    },
+    {
+      "id": "b04",
+      "text": "App bhi pehle cache check karta hai. Data mil gaya? Cache hit! Seedha fast response. Nahi mila? Cache miss.",
+      "startSec": 27,
+      "endSec": 39,
+      "timingStatus": "ESTIMATED",
+      "claimIds": [
+        "C04"
+      ],
+      "emphasisWords": [
+        "Cache hit",
+        "Cache miss"
+      ],
+      "pronunciationNotes": [],
+      "sceneIds": [
+        "s04"
+      ]
+    },
+    {
+      "id": "b05",
+      "text": "Miss hua toh database se data aata hai, app usse cache mein rakh deta hai. Agli baar wahi request aaye, toh jaldi mil sakta hai.",
+      "startSec": 39,
+      "endSec": 53,
+      "timingStatus": "ESTIMATED",
+      "claimIds": [
+        "C05"
+      ],
+      "emphasisWords": [
+        "database",
+        "cache"
+      ],
+      "pronunciationNotes": [],
+      "sceneIds": [
+        "s05"
+      ]
+    },
+    {
+      "id": "b06",
+      "text": "Par twist hai: price ya restaurant status change ho gaya, aur cache purana data dikha raha hai? Isliye TTL aur cache invalidation zaroori hain.",
+      "startSec": 53,
+      "endSec": 65,
+      "timingStatus": "ESTIMATED",
+      "claimIds": [
+        "C06"
+      ],
+      "emphasisWords": [
+        "purana data",
+        "TTL",
+        "invalidation"
+      ],
+      "pronunciationNotes": [],
+      "sceneIds": [
+        "s06"
+      ]
+    },
+    {
+      "id": "b07",
+      "text": "Toh cache ka funda: speed badhao, database ka load ghatao… bas freshness ka dhyaan rakho. Backend ka next concept kya samjhein?",
+      "startSec": 65,
+      "endSec": 74,
+      "timingStatus": "ESTIMATED",
+      "claimIds": [
+        "C07"
+      ],
+      "emphasisWords": [
+        "speed",
+        "freshness"
+      ],
+      "pronunciationNotes": [],
+      "sceneIds": [
+        "s07"
+      ]
+    }
+  ]
+}

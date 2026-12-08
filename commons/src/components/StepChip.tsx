@@ -1,0 +1,1 @@
+import React from 'react'; export const StepChip:React.FC<React.PropsWithChildren>=({children})=><span style={{fontFamily:'JetBrains Mono',padding:'8px 12px',border:'1px solid #38E0B5',borderRadius:99}}>{children}</span>;

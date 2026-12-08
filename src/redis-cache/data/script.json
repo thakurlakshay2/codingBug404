@@ -1,0 +1,12 @@
+{
+  "title":"Redis Cache — The Memory That Makes Apps Feel Instant",
+  "language":"Hinglish (Roman)",
+  "beats":[
+    {"beat_id":"B01","start_frame":0,"end_frame":180,"spoken_text":"Tumhara favourite app slow kyun ho jaata hai? Har baar data zero se laana padta hai.","claim_ids":["C01","C02"],"narrative_function":"hook","visual_intent":"slow request leaves phone"},
+    {"beat_id":"B02","start_frame":180,"end_frame":480,"spoken_text":"Socho ek busy restaurant hai. Har customer menu maange… kitchen database tak bhaagta hai. Same menu. Same query. Baar-baar.","claim_ids":["C02"],"narrative_function":"problem","visual_intent":"repeated query travels to primary DB"},
+    {"beat_id":"B03","start_frame":480,"end_frame":780,"spoken_text":"Yahin enter hota hai Redis. Database ke paas ek ultra-fast memory shelf.","claim_ids":["C01"],"narrative_function":"reveal","visual_intent":"Redis memory vault appears"},
+    {"beat_id":"B04","start_frame":780,"end_frame":1170,"spoken_text":"Pehli baar? Cache miss. Database se data lao… aur Redis mein rakh do. Agli baar? Cache hit. Seedha memory se.","claim_ids":["C02"],"narrative_function":"mechanism","visual_intent":"long miss route and short hit route"},
+    {"beat_id":"B05","start_frame":1170,"end_frame":1560,"spoken_text":"Par memory mein purana data reh gaya toh? TTL: data ki expiry timer. Update hua? Cache key invalidate karo.","claim_ids":["C03","C04"],"narrative_function":"limitation","visual_intent":"expiry decay and invalidation pulse"},
+    {"beat_id":"B06","start_frame":1560,"end_frame":1950,"spoken_text":"Redis database ko replace nahi karta. Woh repeated reads ka shortcut banata hai. Less database load. Faster app. That is caching.","claim_ids":["C01","C02"],"narrative_function":"payoff","visual_intent":"show app cache and primary DB together"}
+  ]
+}

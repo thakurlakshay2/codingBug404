@@ -1,0 +1,1 @@
+export const cameraBeats = [{at:0,move:'phone close-up'},{at:7,move:'track to database'},{at:16,move:'reveal cache vault'},{at:27,move:'split hit/miss'},{at:53,move:'macro stale price'},{at:65,move:'pull back architecture'}] as const;

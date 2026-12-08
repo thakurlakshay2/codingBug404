@@ -1,0 +1,81 @@
+{
+  "beats": [
+    {
+      "id": "hook",
+      "title": "",
+      "accent": "#ffc24a",
+      "cues": [
+        ["Sale mein sabne *refresh* dabaya aur site *hang*.", 3.2],
+        ["Gunehgaar? Wahi *cache* jo site ko fast banata hai.", 3.5]
+      ]
+    },
+    {
+      "id": "slow",
+      "title": "Bina cache",
+      "accent": "#5aa9ff",
+      "cues": [
+        ["Step 1: bina cache, har request seedha *database* jaati hai.", 4.0],
+        ["Hazaaron log, wahi sawaal. Maan lo *3 second* lagte hain.", 3.8]
+      ]
+    },
+    {
+      "id": "cache",
+      "title": "Cache shelf",
+      "accent": "#3ddc97",
+      "cues": [
+        ["Step 2: app ke paas ek chhoti *shelf* rakho: *cache*.", 3.5],
+        ["Pehle *shelf* dekho. Mil gaya? Wo *hit*!", 2.7],
+        ["Miss? DB se lo, *TTL* ke saath shelf mein *save* karo.", 3.5]
+      ]
+    },
+    {
+      "id": "ratio",
+      "title": "Hit ratio",
+      "accent": "#ffc24a",
+      "cues": [
+        ["Step 3: *hit ratio* = shelf se kitne jawaab mile.", 3.3],
+        ["Maan lo hit *1 ms*, miss *100 ms*.", 2.3],
+        ["50% hit pe *50 ms*. 99% pe sirf *2 ms*.", 2.6]
+      ]
+    },
+    {
+      "id": "stale",
+      "title": "Stale data",
+      "accent": "#ff6b81",
+      "cues": [
+        ["Step 4: shelf ki *copy* purani ho sakti hai.", 3.0],
+        ["Database mein price *799*, cache mein *999*.", 2.9],
+        ["Fix: pehle *DB update* karo, phir cache *key delete*.", 3.5]
+      ]
+    },
+    {
+      "id": "stampede",
+      "title": "Cache stampede",
+      "accent": "#ff6b81",
+      "cues": [
+        ["Step 5: *TTL* expire, hazaaron requests ek saath *miss*.", 3.7],
+        ["Sab ek saath *database* pe. Wo *dooba*.", 2.6],
+        ["Ye hai *cache stampede*. Site *gir* gayi.", 2.7]
+      ]
+    },
+    {
+      "id": "fix",
+      "title": "Stampede fix",
+      "accent": "#3ddc97",
+      "cues": [
+        ["Step 6: sirf *ek* request rebuild kare, baaki *wait* karein.", 3.8],
+        ["Ya baaki ko thodi *purani copy* de do.", 2.7],
+        ["Aur TTL mein thoda *random jitter* jodo.", 2.8]
+      ]
+    },
+    {
+      "id": "outro",
+      "title": "",
+      "accent": "#ffc24a",
+      "cues": [
+        ["Cache fast banata hai. Par *miss* ke liye bhi *design* karo.", 3.9],
+        ["Kabhi *stale cache* ka bug dekha? *Comment* karo.", 3.2]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,410 @@
+{
+  "scenes": [
+    {
+      "sceneId": "s01",
+      "title": "The repeat order",
+      "learningPurpose": "Hook: familiar app interaction",
+      "startSec": 0,
+      "endSec": 7,
+      "durationSec": 7,
+      "timingStatus": "ESTIMATED",
+      "narrationBeatIds": [
+        "b01"
+      ],
+      "claimIds": [
+        "C01"
+      ],
+      "environment": "POV smartphone floats above a dark delivery-map world; restaurant tile pops in twice.",
+      "objects": [],
+      "camera": {
+        "target": "primary action",
+        "position": "medium portrait framing",
+        "movement": "purposeful push/orbit as specified in scene source",
+        "easing": "easeInOut",
+        "startEnd": [
+          0,
+          7
+        ]
+      },
+      "events": [
+        {
+          "eventId": "s01-e1",
+          "startSec": 0,
+          "endSec": 7,
+          "object": "primary-subject",
+          "action": "The repeat order",
+          "from": "initial",
+          "to": "resolved",
+          "easing": "easeInOut"
+        }
+      ],
+      "paths": [],
+      "lighting": {
+        "key": "soft cool key",
+        "fill": "low navy fill",
+        "rim": "cyan/amber semantic rim"
+      },
+      "overlays": [],
+      "subtitleZone": "lower 22% safe area",
+      "transitionIn": "match-cut or directional wipe",
+      "transitionOut": "motion-led cut",
+      "sfxCueIds": [
+        "s01-fx1"
+      ],
+      "continuityNotes": "A familiar repeat action can be quick without asserting Swiggy’s internal implementation.",
+      "acceptanceChecks": [
+        "single focal point",
+        "phone-legible labels",
+        "no misleading data path"
+      ]
+    },
+    {
+      "sceneId": "s02",
+      "title": "The slow repeated trip",
+      "learningPurpose": "Show repeated origin-database round trips",
+      "startSec": 7,
+      "endSec": 16,
+      "durationSec": 9,
+      "timingStatus": "ESTIMATED",
+      "narrationBeatIds": [
+        "b02"
+      ],
+      "claimIds": [
+        "C02"
+      ],
+      "environment": "Three glowing request packets travel from phone to a distant database cylinder; queue builds.",
+      "objects": [],
+      "camera": {
+        "target": "primary action",
+        "position": "medium portrait framing",
+        "movement": "purposeful push/orbit as specified in scene source",
+        "easing": "easeInOut",
+        "startEnd": [
+          7,
+          16
+        ]
+      },
+      "events": [
+        {
+          "eventId": "s02-e1",
+          "startSec": 7,
+          "endSec": 16,
+          "object": "primary-subject",
+          "action": "The slow repeated trip",
+          "from": "initial",
+          "to": "resolved",
+          "easing": "easeInOut"
+        }
+      ],
+      "paths": [],
+      "lighting": {
+        "key": "soft cool key",
+        "fill": "low navy fill",
+        "rim": "cyan/amber semantic rim"
+      },
+      "overlays": [],
+      "subtitleZone": "lower 22% safe area",
+      "transitionIn": "match-cut or directional wipe",
+      "transitionOut": "motion-led cut",
+      "sfxCueIds": [
+        "s02-fx1"
+      ],
+      "continuityNotes": "Every uncached request follows the slower source path in this simplified example.",
+      "acceptanceChecks": [
+        "single focal point",
+        "phone-legible labels",
+        "no misleading data path"
+      ]
+    },
+    {
+      "sceneId": "s03",
+      "title": "Remember the answer",
+      "learningPurpose": "Introduce cache as nearby fast shelf",
+      "startSec": 16,
+      "endSec": 27,
+      "durationSec": 11,
+      "timingStatus": "ESTIMATED",
+      "narrationBeatIds": [
+        "b03"
+      ],
+      "claimIds": [
+        "C03"
+      ],
+      "environment": "A luminous compact cache vault appears between app and database; first data capsule is copied into it.",
+      "objects": [],
+      "camera": {
+        "target": "primary action",
+        "position": "medium portrait framing",
+        "movement": "purposeful push/orbit as specified in scene source",
+        "easing": "easeInOut",
+        "startEnd": [
+          16,
+          27
+        ]
+      },
+      "events": [
+        {
+          "eventId": "s03-e1",
+          "startSec": 16,
+          "endSec": 27,
+          "object": "primary-subject",
+          "action": "Remember the answer",
+          "from": "initial",
+          "to": "resolved",
+          "easing": "easeInOut"
+        }
+      ],
+      "paths": [],
+      "lighting": {
+        "key": "soft cool key",
+        "fill": "low navy fill",
+        "rim": "cyan/amber semantic rim"
+      },
+      "overlays": [],
+      "subtitleZone": "lower 22% safe area",
+      "transitionIn": "match-cut or directional wipe",
+      "transitionOut": "motion-led cut",
+      "sfxCueIds": [
+        "s03-fx1"
+      ],
+      "continuityNotes": "Friend-memory analogy is only an intuition; cache is software-managed storage.",
+      "acceptanceChecks": [
+        "single focal point",
+        "phone-legible labels",
+        "no misleading data path"
+      ]
+    },
+    {
+      "sceneId": "s04",
+      "title": "Hit vs miss",
+      "learningPurpose": "Contrast two paths",
+      "startSec": 27,
+      "endSec": 39,
+      "durationSec": 12,
+      "timingStatus": "ESTIMATED",
+      "narrationBeatIds": [
+        "b04"
+      ],
+      "claimIds": [
+        "C04"
+      ],
+      "environment": "Split-screen: green short path to cache hit; amber long path to database on miss.",
+      "objects": [],
+      "camera": {
+        "target": "primary action",
+        "position": "medium portrait framing",
+        "movement": "purposeful push/orbit as specified in scene source",
+        "easing": "easeInOut",
+        "startEnd": [
+          27,
+          39
+        ]
+      },
+      "events": [
+        {
+          "eventId": "s04-e1",
+          "startSec": 27,
+          "endSec": 39,
+          "object": "primary-subject",
+          "action": "Hit vs miss",
+          "from": "initial",
+          "to": "resolved",
+          "easing": "easeInOut"
+        }
+      ],
+      "paths": [],
+      "lighting": {
+        "key": "soft cool key",
+        "fill": "low navy fill",
+        "rim": "cyan/amber semantic rim"
+      },
+      "overlays": [],
+      "subtitleZone": "lower 22% safe area",
+      "transitionIn": "match-cut or directional wipe",
+      "transitionOut": "motion-led cut",
+      "sfxCueIds": [
+        "s04-fx1"
+      ],
+      "continuityNotes": "A hit avoids the origin lookup for that request; miss needs fallback.",
+      "acceptanceChecks": [
+        "single focal point",
+        "phone-legible labels",
+        "no misleading data path"
+      ]
+    },
+    {
+      "sceneId": "s05",
+      "title": "Fill the cache",
+      "learningPurpose": "Show miss population",
+      "startSec": 39,
+      "endSec": 53,
+      "durationSec": 14,
+      "timingStatus": "ESTIMATED",
+      "narrationBeatIds": [
+        "b05"
+      ],
+      "claimIds": [
+        "C05"
+      ],
+      "environment": "Amber capsule travels database→app, duplicates into cache; next request takes green shortcut.",
+      "objects": [],
+      "camera": {
+        "target": "primary action",
+        "position": "medium portrait framing",
+        "movement": "purposeful push/orbit as specified in scene source",
+        "easing": "easeInOut",
+        "startEnd": [
+          39,
+          53
+        ]
+      },
+      "events": [
+        {
+          "eventId": "s05-e1",
+          "startSec": 39,
+          "endSec": 53,
+          "object": "primary-subject",
+          "action": "Fill the cache",
+          "from": "initial",
+          "to": "resolved",
+          "easing": "easeInOut"
+        }
+      ],
+      "paths": [],
+      "lighting": {
+        "key": "soft cool key",
+        "fill": "low navy fill",
+        "rim": "cyan/amber semantic rim"
+      },
+      "overlays": [],
+      "subtitleZone": "lower 22% safe area",
+      "transitionIn": "match-cut or directional wipe",
+      "transitionOut": "motion-led cut",
+      "sfxCueIds": [
+        "s05-fx1"
+      ],
+      "continuityNotes": "Cache-aside sequence: check, fetch on miss, populate, return.",
+      "acceptanceChecks": [
+        "single focal point",
+        "phone-legible labels",
+        "no misleading data path"
+      ]
+    },
+    {
+      "sceneId": "s06",
+      "title": "Freshness problem",
+      "learningPurpose": "Show stale data and expiry",
+      "startSec": 53,
+      "endSec": 65,
+      "durationSec": 12,
+      "timingStatus": "ESTIMATED",
+      "narrationBeatIds": [
+        "b06"
+      ],
+      "claimIds": [
+        "C06"
+      ],
+      "environment": "Menu price tag changes at database; cache still shows old price; TTL ring expires and stale capsule dissolves.",
+      "objects": [],
+      "camera": {
+        "target": "primary action",
+        "position": "medium portrait framing",
+        "movement": "purposeful push/orbit as specified in scene source",
+        "easing": "easeInOut",
+        "startEnd": [
+          53,
+          65
+        ]
+      },
+      "events": [
+        {
+          "eventId": "s06-e1",
+          "startSec": 53,
+          "endSec": 65,
+          "object": "primary-subject",
+          "action": "Freshness problem",
+          "from": "initial",
+          "to": "resolved",
+          "easing": "easeInOut"
+        }
+      ],
+      "paths": [],
+      "lighting": {
+        "key": "soft cool key",
+        "fill": "low navy fill",
+        "rim": "cyan/amber semantic rim"
+      },
+      "overlays": [],
+      "subtitleZone": "lower 22% safe area",
+      "transitionIn": "match-cut or directional wipe",
+      "transitionOut": "motion-led cut",
+      "sfxCueIds": [
+        "s06-fx1"
+      ],
+      "continuityNotes": "TTL bounds lifetime but does not guarantee instant freshness; invalidation may be needed.",
+      "acceptanceChecks": [
+        "single focal point",
+        "phone-legible labels",
+        "no misleading data path"
+      ]
+    },
+    {
+      "sceneId": "s07",
+      "title": "Payoff and CTA",
+      "learningPurpose": "Recap speed vs freshness",
+      "startSec": 65,
+      "endSec": 74,
+      "durationSec": 9,
+      "timingStatus": "ESTIMATED",
+      "narrationBeatIds": [
+        "b07"
+      ],
+      "claimIds": [
+        "C07"
+      ],
+      "environment": "Camera pulls back to reveal app→cache→database layered architecture; two concise labels.",
+      "objects": [],
+      "camera": {
+        "target": "primary action",
+        "position": "medium portrait framing",
+        "movement": "purposeful push/orbit as specified in scene source",
+        "easing": "easeInOut",
+        "startEnd": [
+          65,
+          74
+        ]
+      },
+      "events": [
+        {
+          "eventId": "s07-e1",
+          "startSec": 65,
+          "endSec": 74,
+          "object": "primary-subject",
+          "action": "Payoff and CTA",
+          "from": "initial",
+          "to": "resolved",
+          "easing": "easeInOut"
+        }
+      ],
+      "paths": [],
+      "lighting": {
+        "key": "soft cool key",
+        "fill": "low navy fill",
+        "rim": "cyan/amber semantic rim"
+      },
+      "overlays": [],
+      "subtitleZone": "lower 22% safe area",
+      "transitionIn": "match-cut or directional wipe",
+      "transitionOut": "motion-led cut",
+      "sfxCueIds": [
+        "s07-fx1"
+      ],
+      "continuityNotes": "Balanced trade-off; cache is not the source of truth in this example.",
+      "acceptanceChecks": [
+        "single focal point",
+        "phone-legible labels",
+        "no misleading data path"
+      ]
+    }
+  ]
+}
