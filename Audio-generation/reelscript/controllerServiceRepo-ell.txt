@@ -1,0 +1,30 @@
+[energetic, teasing] Ek class mein... SAB kuch?
+[flat, a little tired] Order Controller... H T T P, rules, S Q L.
+[curious, lowering voice] Kal LIMIT badalni padi... to?
+
+[matter-of-fact] Step one: ek class... TEEN kaam.
+[weary, dragging] Request padho... rules lagao... S Q L chalao.
+[explaining] Maan lo... roz ki LIMIT, paanch order.
+
+[slightly worried] Step two: boss bola... limit FIFTY kar do.
+[uneasy] Ek line badli... par SAB kuch hila.
+[panicked, fast] Test likhna hai? POORA database chahiye!
+[gulps] [deflated, quiet] Class... TOOT gayi.
+
+[brightening, relieved] Step three: CONTROLLER sirf darwaza hai.
+[calm, clear] Request lo... VALIDATE karo... SERVICE ko do.
+
+[confident] Step four: SERVICE mein business RULES.
+[explaining] Roz paanch order ki limit? YAHIN check hoti hai.
+[pleased] Limit fifty karni hai? Sirf YAHAN badlo.
+
+[matter-of-fact] Step five: REPOSITORY sirf database se baat.
+[calm] S Q L sirf yahin likhi jaati hai.
+[curious] Kal DATABASE badla? Service ko... pata nahi.
+
+[relieved, warm] Step six: TEST aasaan... Service plus MOCK repository.
+[calm] Na server... na database. Bas RULE check.
+[satisfied] Ek layer... EK kaam.
+
+[warm, thoughtful] Code wahin milta hai... jahan MILNA chahiye.
+[friendly, inviting] Sabse bada GOD class kaunsa? [smiling] Comment karo.

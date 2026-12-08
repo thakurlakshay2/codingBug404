@@ -10,4 +10,3 @@ out/
 .env.*
 !.env.example
 npm-debug.log*
-Audio-generation/generatedAudio/*.mp3
