@@ -1,4 +1,7 @@
 node_modules/
+.venv/
+__pycache__/
+*.py[cod]
 build/
 out/
 .remotion/
@@ -7,3 +10,4 @@ out/
 .env.*
 !.env.example
 npm-debug.log*
+Audio-generation/generatedAudio/*.mp3

@@ -46,6 +46,35 @@ If you change a cue's seconds, the animation timings in `flights.ts` and `World.
 
 Subtitles are burned into the video (kinetic, word by word). `npm run subtitles` also gives a normal SRT for CapCut and a dubbing script with the seconds per line. The SRT follows the same `script.json` the video uses.
 
+## Generate voiceover audio
+
+The standalone ElevenLabs script reads a plain-text voiceover from `Audio-generation/reelscript/` and saves an MP3 with the same base filename in `Audio-generation/generatedAudio/`.
+
+From the project root, install its Python dependencies and create your local environment file:
+
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r Audio-generation/requirements.txt
+cp .env.example .env.local
+```
+
+Set your ElevenLabs API key in `.env.local`:
+
+```text
+ELEVENLABS_API_KEY=your_real_api_key
+```
+
+Put your voiceover text in a file such as `Audio-generation/reelscript/my-reel.txt`, then run:
+
+```sh
+python Audio-generation/generate_audio.py my-reel
+```
+
+You can pass the script name with or without `.txt`. The output will be `Audio-generation/generatedAudio/my-reel.mp3`. Use a filename only (no directory path). The script uses voice ID `21m00Tcm4TlvDq8ikWAM` and model `eleven_v3`.
+
+`.env.local` and generated MP3s are git-ignored; never put a real API key in a committed file.
+
 ## Safe zones (Instagram)
 
 Step chip: top 200 px. Captions: 1130 to 1460 px from the top. The bottom 400 px is kept free for Instagram's own buttons and caption. These numbers are common creator advice, not official figures, so check on your phone.
