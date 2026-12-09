@@ -9,7 +9,7 @@ from elevenlabs.client import ElevenLabs
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 SCRIPT_DIR = Path(__file__).resolve().parent / "reelscript"
 OUTPUT_DIR = Path(__file__).resolve().parent / "generatedAudio"
-VOICE_ID = "21m00Tcm4TlvDq8ikWAM"
+VOICE_ID = "apPbLeQn5RDkLQYRaA6T"
 MODEL_ID = "eleven_v3"
 PLACEHOLDER_API_KEY = "your_elevenlabs_api_key_here"
 

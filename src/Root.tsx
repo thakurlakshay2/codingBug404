@@ -7,6 +7,8 @@ import { projectConfig } from "./cache-explained/project.config";
 import { RedisCacheReel } from "./redis-cache/scenes/RedisCacheReel";
 import { Journey as CacheStampedeReel } from "./Cache-Stampede-reel/Journey";
 import { Journey as ReelControllerRepoReel } from "./reel-controller-service-repo/Journey";
+import { Journey as MessageBrokersArena } from "./message-brokers-arena/Journey";
+import { FPS as ARENA_FPS, H as ARENA_H, W as ARENA_W, framesFor as arenaFramesFor } from "./message-brokers-arena/timeline";
 import {
   PREVIEW_FPS,
   framesFor,
@@ -49,10 +51,18 @@ export const RemotionRoot: React.FC = () => (
     <Composition
       id="ReelControllerRepo"
       component={ReelControllerRepoReel}
-      durationInFrames={framesFor(PREVIEW_FPS)}
+      durationInFrames={4800}
       fps={60}
       width={1080}
       height={1920}
+    />
+    <Composition
+      id="MessageBrokersArena"
+      component={MessageBrokersArena}
+      durationInFrames={arenaFramesFor(ARENA_FPS)}
+      fps={ARENA_FPS}
+      width={ARENA_W}
+      height={ARENA_H}
     />
   </>
 );

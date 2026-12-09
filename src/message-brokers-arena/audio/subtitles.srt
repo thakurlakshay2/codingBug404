@@ -1,0 +1,103 @@
+1
+00:00:00,000 --> 00:00:02,800
+Sale ke din hazaaron orders ek saath aa gaye.
+
+2
+00:00:02,800 --> 00:00:05,300
+Aur tumhara database slow pad gaya!
+
+3
+00:00:05,300 --> 00:00:07,900
+Traffic sambhalega kaun? Message Broker.
+
+4
+00:00:07,900 --> 00:00:10,400
+Producer message bheje. Broker buffer kare.
+
+5
+00:00:10,400 --> 00:00:12,900
+Consumer apni speed se process kare.
+
+6
+00:00:12,900 --> 00:00:15,700
+Services decouple. Retries aur scaling easier.
+
+7
+00:00:15,700 --> 00:00:18,000
+Same order event. Teen contenders.
+
+8
+00:00:18,000 --> 00:00:20,300
+Kafka. Pulsar. Amazon SQS.
+
+9
+00:00:20,300 --> 00:00:22,900
+Kafka ek durable event log hai.
+
+10
+00:00:22,900 --> 00:00:25,900
+Topics ke partitions parallel processing dete hain.
+
+11
+00:00:25,900 --> 00:00:28,900
+Offset rewind? Retained events ko replay karo.
+
+12
+00:00:28,900 --> 00:00:31,900
+Pulsar mein broker aur storage alag hain.
+
+13
+00:00:31,900 --> 00:00:34,700
+Stateless brokers; BookKeeper stores messages.
+
+14
+00:00:34,700 --> 00:00:37,700
+Subscriptions, multi-tenancy, geo-replication built in.
+
+15
+00:00:37,700 --> 00:00:40,300
+SQS ek managed AWS queue hai.
+
+16
+00:00:40,300 --> 00:00:43,300
+Standard: duplicates possible, order guaranteed nahi.
+
+17
+00:00:43,300 --> 00:00:46,300
+Strict order? FIFO, message groups ke andar.
+
+18
+00:00:46,300 --> 00:00:49,100
+Background jobs ke liye simple AWS option.
+
+19
+00:00:49,100 --> 00:00:51,600
+Winner? Koi universal winner nahi.
+
+20
+00:00:51,600 --> 00:00:54,000
+Event log aur replay? Kafka.
+
+21
+00:00:54,000 --> 00:00:56,700
+Flexible messaging architecture? Pulsar.
+
+22
+00:00:56,700 --> 00:00:59,000
+Managed AWS queue? SQS.
+
+23
+00:00:59,000 --> 00:01:02,000
+Kafka = event log. Pulsar = flexible messaging.
+
+24
+00:01:02,000 --> 00:01:04,800
+SQS = managed queue. Choose by workload.
+
+25
+00:01:04,800 --> 00:01:07,600
+Tumhari team: Kafka, Pulsar ya SQS?
+
+26
+00:01:07,600 --> 00:01:10,600
+Next: RabbitMQ vs Kafka. Follow for part two.

@@ -1,0 +1,43 @@
+[The overload]
+00:00:00,000  [urgent] Sale ke din HAZAARON ORDERS ek saath aa gaye.
+00:00:02,800  [panicked] Aur tumhara DATABASE slow pad gaya!
+00:00:05,300  [curious] Traffic sambhalega kaun? MESSAGE BROKER.
+
+[Why a broker?]
+00:00:07,900  [explaining] Producer message bheje. Broker BUFFER kare.
+00:00:10,400  [clear] Consumer apni speed se process kare.
+00:00:12,900  [emphatic] Services DECOUPLE. Retries aur scaling easier.
+
+[Same event, three systems]
+00:00:15,700  [teasing] Same order event. Teen contenders.
+00:00:18,000  [dramatic] Kafka. Pulsar. Amazon S Q S.
+
+[Kafka: the event log]
+00:00:20,300  [confident] Kafka ek DURABLE EVENT LOG hai.
+00:00:22,900  [explaining] Topics ke PARTITIONS parallel processing dete hain.
+00:00:25,900  [excited] Offset rewind? Retained events ko REPLAY karo.
+
+[Pulsar: separate the layers]
+00:00:28,900  [curious] Pulsar mein BROKER aur STORAGE alag hain.
+00:00:31,900  [explaining] Stateless brokers. BOOKKEEPER messages store karta hai.
+00:00:34,700  [confident] Multiple subscriptions, multi-tenancy, geo-replication.
+
+[SQS: managed queue]
+00:00:37,700  [light] S Q S ek MANAGED AWS QUEUE hai.
+00:00:40,300  [clear] Standard mein duplicates possible. Order guaranteed nahi.
+00:00:43,300  [emphatic] Strict order? FIFO, message groups ke andar.
+00:00:46,300  [relieved] Background jobs ke liye simple AWS option.
+
+[No universal winner]
+00:00:49,100  [confident] Winner? Koi UNIVERSAL WINNER nahi.
+00:00:51,600  [decisive] Event log aur replay? KAFKA.
+00:00:54,000  [decisive] Flexible messaging architecture? PULSAR.
+00:00:56,700  [decisive] Managed AWS queue? S Q S.
+
+[Save this decision card]
+00:00:59,000  [calm] Kafka equals event log. Pulsar equals flexible messaging.
+00:01:02,000  [clear] S Q S equals managed queue. Choose by workload.
+
+[Vote + next episode]
+00:01:04,800  [friendly] Tumhari team? Kafka, Pulsar ya S Q S?
+00:01:07,600  [teasing] Next, RABBIT M Q versus Kafka. Follow for part two.

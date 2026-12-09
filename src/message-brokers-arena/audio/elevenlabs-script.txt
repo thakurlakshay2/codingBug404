@@ -1,0 +1,43 @@
+## The overload
+[urgent] Sale ke din HAZAARON ORDERS ek saath aa gaye.
+[panicked] Aur tumhara DATABASE slow pad gaya!
+[curious] Traffic sambhalega kaun? MESSAGE BROKER.
+
+## Why a broker?
+[explaining] Producer message bheje. Broker BUFFER kare.
+[clear] Consumer apni speed se process kare.
+[emphatic] Services DECOUPLE. Retries aur scaling easier.
+
+## Same event, three systems
+[teasing] Same order event. Teen contenders.
+[dramatic] Kafka. Pulsar. Amazon S Q S.
+
+## Kafka: the event log
+[confident] Kafka ek DURABLE EVENT LOG hai.
+[explaining] Topics ke PARTITIONS parallel processing dete hain.
+[excited] Offset rewind? Retained events ko REPLAY karo.
+
+## Pulsar: separate the layers
+[curious] Pulsar mein BROKER aur STORAGE alag hain.
+[explaining] Stateless brokers. BOOKKEEPER messages store karta hai.
+[confident] Multiple subscriptions, multi-tenancy, geo-replication.
+
+## SQS: managed queue
+[light] S Q S ek MANAGED AWS QUEUE hai.
+[clear] Standard mein duplicates possible. Order guaranteed nahi.
+[emphatic] Strict order? FIFO, message groups ke andar.
+[relieved] Background jobs ke liye simple AWS option.
+
+## No universal winner
+[confident] Winner? Koi UNIVERSAL WINNER nahi.
+[decisive] Event log aur replay? KAFKA.
+[decisive] Flexible messaging architecture? PULSAR.
+[decisive] Managed AWS queue? S Q S.
+
+## Save this decision card
+[calm] Kafka equals event log. Pulsar equals flexible messaging.
+[clear] S Q S equals managed queue. Choose by workload.
+
+## Vote + next episode
+[friendly] Tumhari team? Kafka, Pulsar ya S Q S?
+[teasing] Next, RABBIT M Q versus Kafka. Follow for part two.

@@ -1,0 +1,241 @@
+{
+  "topic": "Message Brokers: Kafka vs Pulsar vs SQS",
+  "form": "arena",
+  "accent": "#38D6C6",
+  "progress": "scoreboard",
+  "brand": {
+    "Kafka": null,
+    "Pulsar": null,
+    "Amazon SQS": null
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "title": "The overload",
+      "accent": "#38D6C6",
+      "cues": [
+        [
+          "Sale ke din *hazaaron orders* ek saath aa gaye.",
+          2.8,
+          "[urgent] Sale ke din HAZAARON ORDERS ek saath aa gaye.",
+          2.8
+        ],
+        [
+          "Aur tumhara *database* slow pad gaya!",
+          2.5,
+          "[panicked] Aur tumhara DATABASE slow pad gaya!",
+          2.5
+        ],
+        [
+          "Traffic sambhalega kaun? *Message Broker.*",
+          2.6,
+          "[curious] Traffic sambhalega kaun? MESSAGE BROKER.",
+          2.6
+        ]
+      ],
+      "sfx": []
+    },
+    {
+      "id": "why",
+      "title": "Why a broker?",
+      "accent": "#38D6C6",
+      "cues": [
+        [
+          "Producer message bheje. Broker *buffer* kare.",
+          2.5,
+          "[explaining] Producer message bheje. Broker BUFFER kare.",
+          2.5
+        ],
+        [
+          "Consumer apni speed se process kare.",
+          2.5,
+          "[clear] Consumer apni speed se process kare.",
+          2.5
+        ],
+        [
+          "Services decouple. *Retries* aur scaling easier.",
+          2.8,
+          "[emphatic] Services DECOUPLE. Retries aur scaling easier.",
+          2.8
+        ]
+      ],
+      "sfx": []
+    },
+    {
+      "id": "arena",
+      "title": "Same event, three systems",
+      "accent": "#38D6C6",
+      "cues": [
+        [
+          "Same order event. Teen contenders.",
+          2.3,
+          "[teasing] Same order event. Teen contenders.",
+          2.3
+        ],
+        [
+          "Kafka. Pulsar. Amazon *SQS*.",
+          2.3,
+          "[dramatic] Kafka. Pulsar. Amazon S Q S.",
+          2.3
+        ]
+      ],
+      "sfx": []
+    },
+    {
+      "id": "kafka",
+      "title": "Kafka: the event log",
+      "accent": "#38D6C6",
+      "cues": [
+        [
+          "Kafka ek *durable event log* hai.",
+          2.6,
+          "[confident] Kafka ek DURABLE EVENT LOG hai.",
+          2.6
+        ],
+        [
+          "Topics ke *partitions* parallel processing dete hain.",
+          3.0,
+          "[explaining] Topics ke PARTITIONS parallel processing dete hain.",
+          3.0
+        ],
+        [
+          "Offset rewind? Retained events ko *replay* karo.",
+          3.0,
+          "[excited] Offset rewind? Retained events ko REPLAY karo.",
+          3.0
+        ]
+      ],
+      "sfx": []
+    },
+    {
+      "id": "pulsar",
+      "title": "Pulsar: separate the layers",
+      "accent": "#38D6C6",
+      "cues": [
+        [
+          "Pulsar mein *broker aur storage alag* hain.",
+          3.0,
+          "[curious] Pulsar mein BROKER aur STORAGE alag hain.",
+          3.0
+        ],
+        [
+          "Stateless brokers; *BookKeeper* stores messages.",
+          2.8,
+          "[explaining] Stateless brokers. BOOKKEEPER messages store karta hai.",
+          2.8
+        ],
+        [
+          "Subscriptions, multi-tenancy, geo-replication built in.",
+          3.0,
+          "[confident] Multiple subscriptions, multi-tenancy, geo-replication.",
+          3.0
+        ]
+      ],
+      "sfx": []
+    },
+    {
+      "id": "sqs",
+      "title": "SQS: managed queue",
+      "accent": "#38D6C6",
+      "cues": [
+        [
+          "SQS ek *managed AWS queue* hai.",
+          2.6,
+          "[light] S Q S ek MANAGED AWS QUEUE hai.",
+          2.6
+        ],
+        [
+          "Standard: duplicates possible, order guaranteed nahi.",
+          3.0,
+          "[clear] Standard mein duplicates possible. Order guaranteed nahi.",
+          3.0
+        ],
+        [
+          "Strict order? *FIFO*, message groups ke andar.",
+          3.0,
+          "[emphatic] Strict order? FIFO, message groups ke andar.",
+          3.0
+        ],
+        [
+          "Background jobs ke liye simple AWS option.",
+          2.8,
+          "[relieved] Background jobs ke liye simple AWS option.",
+          2.8
+        ]
+      ],
+      "sfx": []
+    },
+    {
+      "id": "verdict",
+      "title": "No universal winner",
+      "accent": "#38D6C6",
+      "cues": [
+        [
+          "Winner? *Koi universal winner nahi.*",
+          2.5,
+          "[confident] Winner? Koi UNIVERSAL WINNER nahi.",
+          2.5
+        ],
+        [
+          "Event log aur replay? *Kafka.*",
+          2.4,
+          "[decisive] Event log aur replay? KAFKA.",
+          2.4
+        ],
+        [
+          "Flexible messaging architecture? *Pulsar.*",
+          2.7,
+          "[decisive] Flexible messaging architecture? PULSAR.",
+          2.7
+        ],
+        [
+          "Managed AWS queue? *SQS.*",
+          2.3,
+          "[decisive] Managed AWS queue? S Q S.",
+          2.3
+        ]
+      ],
+      "sfx": []
+    },
+    {
+      "id": "keeper",
+      "title": "Save this decision card",
+      "accent": "#38D6C6",
+      "cues": [
+        [
+          "Kafka = event log. Pulsar = flexible messaging.",
+          3.0,
+          "[calm] Kafka equals event log. Pulsar equals flexible messaging.",
+          3.0
+        ],
+        [
+          "SQS = managed queue. Choose by workload.",
+          2.8,
+          "[clear] S Q S equals managed queue. Choose by workload.",
+          2.8
+        ]
+      ],
+      "sfx": []
+    },
+    {
+      "id": "ask",
+      "title": "Vote + next episode",
+      "accent": "#38D6C6",
+      "cues": [
+        [
+          "Tumhari team: *Kafka, Pulsar ya SQS?*",
+          2.8,
+          "[friendly] Tumhari team? Kafka, Pulsar ya S Q S?",
+          2.8
+        ],
+        [
+          "Next: *RabbitMQ vs Kafka*. Follow for part two.",
+          3.0,
+          "[teasing] Next, RABBIT M Q versus Kafka. Follow for part two.",
+          3.0
+        ]
+      ],
+      "sfx": []
+    }
+  ]
+}

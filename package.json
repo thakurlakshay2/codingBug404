@@ -10,7 +10,10 @@
     "render:4k30": "remotion render src/index.ts Journey30 out/reel-4k30.mp4 --scale=2 --concurrency=1 --gl=angle",
     "render:preview": "remotion render src/index.ts Preview out/reel-preview.mp4 --scale=0.5 --concurrency=2 --gl=angle",
     "render:1080p30": "remotion render src/index.ts Preview out/reel-1080p30.mp4 --concurrency=2 --gl=angle",
-    "subtitles": "node scripts/make-subtitles.mjs"
+    "subtitles": "node scripts/make-subtitles.mjs",
+    "reel:message-brokers": "remotion studio src/index.ts --browser-executable \"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\"",
+    "render:message-brokers": "remotion render src/index.ts MessageBrokersArena out/message-brokers-arena.mp4 --gl=angle --browser-executable \"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\"",
+    "still:message-brokers": "remotion still src/index.ts MessageBrokersArena out/message-brokers-arena-still.png --gl=angle --frame=2100 --browser-executable \"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\""
   },
   "dependencies": {
     "@fontsource/bricolage-grotesque": "^5.3.0",
