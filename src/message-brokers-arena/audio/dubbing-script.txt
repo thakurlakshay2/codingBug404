@@ -1,43 +1,22 @@
-[The overload]
-00:00:00,000  [urgent] Sale ke din HAZAARON ORDERS ek saath aa gaye.
-00:00:02,800  [panicked] Aur tumhara DATABASE slow pad gaya!
-00:00:05,300  [curious] Traffic sambhalega kaun? MESSAGE BROKER.
-
-[Why a broker?]
-00:00:07,900  [explaining] Producer message bheje. Broker BUFFER kare.
-00:00:10,400  [clear] Consumer apni speed se process kare.
-00:00:12,900  [emphatic] Services DECOUPLE. Retries aur scaling easier.
-
-[Same event, three systems]
-00:00:15,700  [teasing] Same order event. Teen contenders.
-00:00:18,000  [dramatic] Kafka. Pulsar. Amazon S Q S.
-
-[Kafka: the event log]
-00:00:20,300  [confident] Kafka ek DURABLE EVENT LOG hai.
-00:00:22,900  [explaining] Topics ke PARTITIONS parallel processing dete hain.
-00:00:25,900  [excited] Offset rewind? Retained events ko REPLAY karo.
-
-[Pulsar: separate the layers]
-00:00:28,900  [curious] Pulsar mein BROKER aur STORAGE alag hain.
-00:00:31,900  [explaining] Stateless brokers. BOOKKEEPER messages store karta hai.
-00:00:34,700  [confident] Multiple subscriptions, multi-tenancy, geo-replication.
-
-[SQS: managed queue]
-00:00:37,700  [light] S Q S ek MANAGED AWS QUEUE hai.
-00:00:40,300  [clear] Standard mein duplicates possible. Order guaranteed nahi.
-00:00:43,300  [emphatic] Strict order? FIFO, message groups ke andar.
-00:00:46,300  [relieved] Background jobs ke liye simple AWS option.
-
-[No universal winner]
-00:00:49,100  [confident] Winner? Koi UNIVERSAL WINNER nahi.
-00:00:51,600  [decisive] Event log aur replay? KAFKA.
-00:00:54,000  [decisive] Flexible messaging architecture? PULSAR.
-00:00:56,700  [decisive] Managed AWS queue? S Q S.
-
-[Save this decision card]
-00:00:59,000  [calm] Kafka equals event log. Pulsar equals flexible messaging.
-00:01:02,000  [clear] S Q S equals managed queue. Choose by workload.
-
-[Vote + next episode]
-00:01:04,800  [friendly] Tumhari team? Kafka, Pulsar ya S Q S?
-00:01:07,600  [teasing] Next, RABBIT M Q versus Kafka. Follow for part two.
+00:00:00,000  Imagine karo... sale ka din hai.
+00:00:02,600  Hazaaron orders ek saath. Database slow... requests wait kar rahi hain.
+00:00:06,800  Yahin message broker help karta hai.
+00:00:09,500  Producer event bhejta hai. Broker usse buffer karta hai.
+00:00:12,900  Consumer apni capacity se process karta hai.
+00:00:16,100  Producer ko wait nahi karna padta. That's decoupling.
+00:00:19,500  Kafka, Pulsar, Amazon SQS. Same problem, different architectures.
+00:00:22,900  Kafka ek event-streaming platform hai.
+00:00:26,100  Events topics ke partitions mein append hote hain.
+00:00:29,600  Consumer offset track karta hai. Retained events ko replay kar sakta hai.
+00:00:33,400  Pulsar mein broker aur storage separate hain.
+00:00:36,600  Broker dispatch handle karta hai. BookKeeper persistent storage deta hai.
+00:00:40,600  SQS AWS ki fully managed queue hai.
+00:00:43,600  Standard: at-least-once delivery. Duplicate possible, strict order guaranteed nahi.
+00:00:47,600  FIFO order preserve karta hai... message group ke andar.
+00:00:51,000  Visibility timeout message ko temporarily hide karta hai — delete nahi.
+00:00:55,000  Universal winner? Nahi.
+00:00:57,400  Kafka: event log and replay. Pulsar: flexible messaging.
+00:01:01,000  SQS: managed AWS queue. Workload dekh kar choose karo.
+00:01:04,600  Ordering, retention aur operations bhi compare karo.
+00:01:08,000  Tumhari team kya use karti hai?
+00:01:10,800  Next: RabbitMQ versus Kafka. Milte hain.

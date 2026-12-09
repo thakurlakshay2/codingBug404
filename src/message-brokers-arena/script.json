@@ -1,13 +1,7 @@
 {
-  "topic": "Message Brokers: Kafka vs Pulsar vs SQS",
-  "form": "arena",
+  "topic": "Message Brokers: Kafka vs Pulsar vs Amazon SQS",
+  "form": "story-journey",
   "accent": "#38D6C6",
-  "progress": "scoreboard",
-  "brand": {
-    "Kafka": null,
-    "Pulsar": null,
-    "Amazon SQS": null
-  },
   "beats": [
     {
       "id": "hook",
@@ -15,22 +9,16 @@
       "accent": "#38D6C6",
       "cues": [
         [
-          "Sale ke din *hazaaron orders* ek saath aa gaye.",
-          2.8,
-          "[urgent] Sale ke din HAZAARON ORDERS ek saath aa gaye.",
-          2.8
-        ],
-        [
-          "Aur tumhara *database* slow pad gaya!",
-          2.5,
-          "[panicked] Aur tumhara DATABASE slow pad gaya!",
-          2.5
-        ],
-        [
-          "Traffic sambhalega kaun? *Message Broker.*",
-          2.6,
-          "[curious] Traffic sambhalega kaun? MESSAGE BROKER.",
+          "Imagine karo... *sale ka din hai.*",
           2.6
+        ],
+        [
+          "Hazaaron orders ek saath. Database slow... requests wait kar rahi hain.",
+          4.2
+        ],
+        [
+          "Yahin *message broker* help karta hai.",
+          2.7
         ]
       ],
       "sfx": []
@@ -41,22 +29,16 @@
       "accent": "#38D6C6",
       "cues": [
         [
-          "Producer message bheje. Broker *buffer* kare.",
-          2.5,
-          "[explaining] Producer message bheje. Broker BUFFER kare.",
-          2.5
+          "Producer event bhejta hai. Broker usse *buffer* karta hai.",
+          3.4
         ],
         [
-          "Consumer apni speed se process kare.",
-          2.5,
-          "[clear] Consumer apni speed se process kare.",
-          2.5
+          "Consumer apni capacity se process karta hai.",
+          3.2
         ],
         [
-          "Services decouple. *Retries* aur scaling easier.",
-          2.8,
-          "[emphatic] Services DECOUPLE. Retries aur scaling easier.",
-          2.8
+          "Producer ko wait nahi karna padta. That's *decoupling*.",
+          3.4
         ]
       ],
       "sfx": []
@@ -67,16 +49,8 @@
       "accent": "#38D6C6",
       "cues": [
         [
-          "Same order event. Teen contenders.",
-          2.3,
-          "[teasing] Same order event. Teen contenders.",
-          2.3
-        ],
-        [
-          "Kafka. Pulsar. Amazon *SQS*.",
-          2.3,
-          "[dramatic] Kafka. Pulsar. Amazon S Q S.",
-          2.3
+          "Kafka, Pulsar, Amazon SQS. *Same problem, different architectures.*",
+          3.4
         ]
       ],
       "sfx": []
@@ -87,22 +61,16 @@
       "accent": "#38D6C6",
       "cues": [
         [
-          "Kafka ek *durable event log* hai.",
-          2.6,
-          "[confident] Kafka ek DURABLE EVENT LOG hai.",
-          2.6
+          "Kafka ek *event-streaming platform* hai.",
+          3.2
         ],
         [
-          "Topics ke *partitions* parallel processing dete hain.",
-          3.0,
-          "[explaining] Topics ke PARTITIONS parallel processing dete hain.",
-          3.0
+          "Events topics ke partitions mein append hote hain.",
+          3.5
         ],
         [
-          "Offset rewind? Retained events ko *replay* karo.",
-          3.0,
-          "[excited] Offset rewind? Retained events ko REPLAY karo.",
-          3.0
+          "Consumer offset track karta hai. Retained events ko *replay* kar sakta hai.",
+          3.8
         ]
       ],
       "sfx": []
@@ -113,22 +81,12 @@
       "accent": "#38D6C6",
       "cues": [
         [
-          "Pulsar mein *broker aur storage alag* hain.",
-          3.0,
-          "[curious] Pulsar mein BROKER aur STORAGE alag hain.",
-          3.0
+          "Pulsar mein *broker aur storage separate* hain.",
+          3.2
         ],
         [
-          "Stateless brokers; *BookKeeper* stores messages.",
-          2.8,
-          "[explaining] Stateless brokers. BOOKKEEPER messages store karta hai.",
-          2.8
-        ],
-        [
-          "Subscriptions, multi-tenancy, geo-replication built in.",
-          3.0,
-          "[confident] Multiple subscriptions, multi-tenancy, geo-replication.",
-          3.0
+          "Broker dispatch handle karta hai. BookKeeper persistent storage deta hai.",
+          4.0
         ]
       ],
       "sfx": []
@@ -139,28 +97,20 @@
       "accent": "#38D6C6",
       "cues": [
         [
-          "SQS ek *managed AWS queue* hai.",
-          2.6,
-          "[light] S Q S ek MANAGED AWS QUEUE hai.",
-          2.6
-        ],
-        [
-          "Standard: duplicates possible, order guaranteed nahi.",
-          3.0,
-          "[clear] Standard mein duplicates possible. Order guaranteed nahi.",
+          "SQS AWS ki *fully managed queue* hai.",
           3.0
         ],
         [
-          "Strict order? *FIFO*, message groups ke andar.",
-          3.0,
-          "[emphatic] Strict order? FIFO, message groups ke andar.",
-          3.0
+          "Standard: at-least-once delivery. Duplicate possible, strict order guaranteed nahi.",
+          4.0
         ],
         [
-          "Background jobs ke liye simple AWS option.",
-          2.8,
-          "[relieved] Background jobs ke liye simple AWS option.",
-          2.8
+          "FIFO order preserve karta hai... *message group ke andar.*",
+          3.4
+        ],
+        [
+          "Visibility timeout message ko temporarily hide karta hai — delete nahi.",
+          4.0
         ]
       ],
       "sfx": []
@@ -171,28 +121,16 @@
       "accent": "#38D6C6",
       "cues": [
         [
-          "Winner? *Koi universal winner nahi.*",
-          2.5,
-          "[confident] Winner? Koi UNIVERSAL WINNER nahi.",
-          2.5
-        ],
-        [
-          "Event log aur replay? *Kafka.*",
-          2.4,
-          "[decisive] Event log aur replay? KAFKA.",
+          "Universal winner? *Nahi.*",
           2.4
         ],
         [
-          "Flexible messaging architecture? *Pulsar.*",
-          2.7,
-          "[decisive] Flexible messaging architecture? PULSAR.",
-          2.7
+          "Kafka: event log and replay. Pulsar: flexible messaging.",
+          3.6
         ],
         [
-          "Managed AWS queue? *SQS.*",
-          2.3,
-          "[decisive] Managed AWS queue? S Q S.",
-          2.3
+          "SQS: managed AWS queue. Workload dekh kar choose karo.",
+          3.6
         ]
       ],
       "sfx": []
@@ -203,16 +141,8 @@
       "accent": "#38D6C6",
       "cues": [
         [
-          "Kafka = event log. Pulsar = flexible messaging.",
-          3.0,
-          "[calm] Kafka equals event log. Pulsar equals flexible messaging.",
-          3.0
-        ],
-        [
-          "SQS = managed queue. Choose by workload.",
-          2.8,
-          "[clear] S Q S equals managed queue. Choose by workload.",
-          2.8
+          "Ordering, retention aur operations bhi compare karo.",
+          3.4
         ]
       ],
       "sfx": []
@@ -223,16 +153,12 @@
       "accent": "#38D6C6",
       "cues": [
         [
-          "Tumhari team: *Kafka, Pulsar ya SQS?*",
-          2.8,
-          "[friendly] Tumhari team? Kafka, Pulsar ya S Q S?",
+          "Tumhari team kya use karti hai?",
           2.8
         ],
         [
-          "Next: *RabbitMQ vs Kafka*. Follow for part two.",
-          3.0,
-          "[teasing] Next, RABBIT M Q versus Kafka. Follow for part two.",
-          3.0
+          "Next: RabbitMQ versus Kafka. Milte hain.",
+          2.8
         ]
       ],
       "sfx": []

@@ -1,43 +1,45 @@
-## The overload
-[urgent] Sale ke din HAZAARON ORDERS ek saath aa gaye.
-[panicked] Aur tumhara DATABASE slow pad gaya!
-[curious] Traffic sambhalega kaun? MESSAGE BROKER.
+[conversational, setting a scene] Imagine karo... sale ka din hai.
 
-## Why a broker?
-[explaining] Producer message bheje. Broker BUFFER kare.
-[clear] Consumer apni speed se process kare.
-[emphatic] Services DECOUPLE. Retries aur scaling easier.
+[slightly urgent] Hazaaron orders ek saath. Database slow... requests wait kar rahi hain.
 
-## Same event, three systems
-[teasing] Same order event. Teen contenders.
-[dramatic] Kafka. Pulsar. Amazon S Q S.
+[thoughtful] Yahin message broker help karta hai.
 
-## Kafka: the event log
-[confident] Kafka ek DURABLE EVENT LOG hai.
-[explaining] Topics ke PARTITIONS parallel processing dete hain.
-[excited] Offset rewind? Retained events ko REPLAY karo.
+[calm, explaining] Producer event bhejta hai. Broker usse buffer karta hai.
 
-## Pulsar: separate the layers
-[curious] Pulsar mein BROKER aur STORAGE alag hain.
-[explaining] Stateless brokers. BOOKKEEPER messages store karta hai.
-[confident] Multiple subscriptions, multi-tenancy, geo-replication.
+[reassuring] Consumer apni capacity se process karta hai. Producer ko wait nahi karna padta. That's decoupling.
 
-## SQS: managed queue
-[light] S Q S ek MANAGED AWS QUEUE hai.
-[clear] Standard mein duplicates possible. Order guaranteed nahi.
-[emphatic] Strict order? FIFO, message groups ke andar.
-[relieved] Background jobs ke liye simple AWS option.
+[short pause]
 
-## No universal winner
-[confident] Winner? Koi UNIVERSAL WINNER nahi.
-[decisive] Event log aur replay? KAFKA.
-[decisive] Flexible messaging architecture? PULSAR.
-[decisive] Managed AWS queue? S Q S.
+[curious] Kafka, Pulsar, Amazon S Q S. Same problem... different architectures.
 
-## Save this decision card
-[calm] Kafka equals event log. Pulsar equals flexible messaging.
-[clear] S Q S equals managed queue. Choose by workload.
+[confident, measured] Kafka ek event-streaming platform hai. Events topics ke partitions mein append hote hain.
 
-## Vote + next episode
-[friendly] Tumhari team? Kafka, Pulsar ya S Q S?
-[teasing] Next, RABBIT M Q versus Kafka. Follow for part two.
+[explaining] Consumer offset track karta hai. Retained events ko dobara replay kar sakta hai.
+
+[short pause]
+
+[curious] Pulsar mein broker aur storage separate hain.
+
+[measured] Broker dispatch handle karta hai. BookKeeper persistent storage deta hai.
+
+[short pause]
+
+[practical, calm] S Q S AWS ki fully managed queue hai.
+
+[explaining] Standard queue at-least-once delivery deti hai. Duplicate possible hai... strict order guaranteed nahi.
+
+[slight emphasis] FIFO order preserve karta hai... message group ke andar.
+
+[slow, precise] Visibility timeout message ko temporarily hide karta hai — delete nahi.
+
+[short pause]
+
+[confident, relaxed] Universal winner? Nahi.
+
+[decisive, measured] Kafka: event log and replay. Pulsar: flexible messaging. S Q S: managed AWS queue.
+
+[thoughtful] Workload, ordering, retention aur operations dekh kar choose karo.
+
+[friendly] Is decision card ko save kar lo. Tumhari team kya use karti hai?
+
+[light, inviting] Next: Rabbit M Q versus Kafka. Milte hain.

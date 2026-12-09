@@ -1,0 +1,45 @@
+[conversational, setting a scene] Imagine karo... sale ka din hai.
+
+[slightly urgent] Hazaaron orders ek saath. Database slow... requests wait kar rahi hain.
+
+[thoughtful] Yahin message broker help karta hai.
+
+[calm, explaining] Producer event bhejta hai. Broker usse buffer karta hai.
+
+[reassuring] Consumer apni capacity se process karta hai. Producer ko wait nahi karna padta. That's decoupling.
+
+[short pause]
+
+[curious] Kafka, Pulsar, Amazon S Q S. Same problem... different architectures.
+
+[confident, measured] Kafka ek event-streaming platform hai. Events topics ke partitions mein append hote hain.
+
+[explaining] Consumer offset track karta hai. Retained events ko dobara replay kar sakta hai.
+
+[short pause]
+
+[curious] Pulsar mein broker aur storage separate hain.
+
+[measured] Broker dispatch handle karta hai. BookKeeper persistent storage deta hai.
+
+[short pause]
+
+[practical, calm] S Q S AWS ki fully managed queue hai.
+
+[explaining] Standard queue at-least-once delivery deti hai. Duplicate possible hai... strict order guaranteed nahi.
+
+[slight emphasis] FIFO order preserve karta hai... message group ke andar.
+
+[slow, precise] Visibility timeout message ko temporarily hide karta hai — delete nahi.
+
+[short pause]
+
+[confident, relaxed] Universal winner? Nahi.
+
+[decisive, measured] Kafka: event log and replay. Pulsar: flexible messaging. S Q S: managed AWS queue.
+
+[thoughtful] Workload, ordering, retention aur operations dekh kar choose karo.
+
+[friendly] Is decision card ko save kar lo. Tumhari team kya use karti hai?
+
+[light, inviting] Next: Rabbit M Q versus Kafka. Milte hain.

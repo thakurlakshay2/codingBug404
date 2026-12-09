@@ -1,72 +1,82 @@
-# DIRECTION: Message Brokers — Kafka vs Pulsar vs Amazon SQS
+# DIRECTION: Kafka vs Pulsar vs SQS — Visual Redesign v3
 **Date:** 9 Dec 2026  
 **Series:** Backend Systems, Part 01
 
-**Value:** Keep: a decision card mapping Kafka / Pulsar / SQS to their strongest fit. | Send: to the teammate who says “Kafka for everything”. | Follow: Part 02, RabbitMQ vs Kafka; then delivery semantics and DLQs.
+**Value:** Keep: a decision card mapping Kafka / Pulsar / SQS to their strongest fit. Send: to a teammate who says “Kafka for everything”. Follow: Part 02, RabbitMQ vs Kafka; then delivery semantics and DLQs.
 
-**Form:** `arena`. Three lanes receive the same order event; a scoreboard fills as each system is tested. `decision` lost because the visual contest makes the differences easier to compare. `journey` lost because this is not one request path; it is a choice among three systems.
+**Form:** `arena`. One order event is staged across three architecture lanes. Progress: `scoreboard`; the verdict beat fills three workload-fit rows in narration order. The actual system explanations are then shown in dedicated close-ups. `decision` was rejected because a scoreboard alone would flatten the architecture; `journey` was rejected because the reel is a workload comparison, not one request path.
 
-**Feeling:** the viewer moves from “I need a broker” anxiety to “I can choose based on workload” clarity.
+**Feeling:** overload anxiety → relief through decoupling → curiosity about the three designs → clarity on the trade-offs.
 
-**Signature moment:** one glowing order packet splits into three lanes; Kafka stores it as an offset-addressable log, Pulsar routes it through a broker over separate BookKeeper storage, and SQS hides it from other workers during visibility timeout.
+**Signature moment:** the same order packet branches into three visually different physical systems: a retained Kafka log, Pulsar brokers above separate BookKeeper storage, and an SQS message temporarily hidden during visibility timeout.
 
-**Accent:** `#38D6C6` (mood accent, not a claimed brand colour). Three lane tints are visual identifiers only, not official brand colours: Kafka blue `#5AA9FF`, Pulsar violet `#B49BFF`, SQS amber `#FFC24A`. Keep amber on a rim/chip because it approaches the semantic caution colour.
+**Accent:** `#38d6c6` (mood/signature choice, not a claimed product brand colour). Kafka blue `#5aa9ff`, Pulsar violet `#b49bff`, and SQS amber `#ffc24a` are editorial lane identifiers only. Amber is restricted to SQS edges and packets so it does not redefine the semantic caution token.
 
 ## Keep / Send / Follow
-- **Keep:** Screenshot the final decision card.
-- **Send:** Send to a teammate choosing a broker without understanding the workload.
-- **Follow:** “Backend Systems” series; next episode RabbitMQ vs Kafka.
+- **Keep:** Screenshot the decision card.
+- **Send:** Send to a teammate selecting a broker without comparing workload and operational requirements.
+- **Follow:** Backend Systems series; next episode RabbitMQ vs Kafka.
 
 ## Emotion map
 | Beat | Feeling | Intensity | Turn |
 |---|---|---:|---|
-| Hook | urgency | 5 | overloaded database |
-| Why | relief / understanding | 2 | decoupling shown |
-| Arena | curiosity | 3 | three lanes appear |
-| Kafka | confidence | 4 | replay by offset |
-| Pulsar | curiosity / awe | 4 | broker-storage split |
-| SQS | relief | 3 | managed queue |
-| Verdict | aha | 5 | no universal winner |
-| Keeper | clarity | 2 | save card held |
-| Ask | warmth | 2 | audience vote + teaser |
+| Hook | urgency | 5 | database visibly saturates |
+| Why | relief | 2 | broker absorbs the burst |
+| Arena | curiosity | 3 | one event branches into three lanes |
+| Kafka | confidence | 4 | offset replay becomes tangible |
+| Pulsar | curiosity / awe | 4 | broker and storage are visibly separate |
+| SQS | relief | 3 | visibility timeout is shown as temporary |
+| Verdict | aha | 5 | workload determines the fit |
+| Keeper | clarity | 2 | card holds for screenshot |
+| Ask | warmth | 2 | vote and next topic |
 
-## Three hook candidates
-1. **Selected — pain / cold open:** “Sale ke din hazaaron orders aa gaye. Aur tumhara database handle hi nahi kar paa raha!”
-2. **Question:** “Agar tumhare 3 microservices ek hi event chahte hain, kya tum 3 direct API calls likhoge?”
-3. **Verdict:** “Kafka, Pulsar aur SQS same cheez nahi hain — aur galat choice ops ka headache ban sakti hai.”
+## Candidate directions (scores 1–5)
+| Candidate | Emotional fit | Distinct | Buildable | Legible muted | Total |
+|---|---:|---:|---:|---:|---:|
+| **Selected: industrial product-film arena** — machined systems on raised platforms, physical message packets, close-up architecture reveals | 5 | 5 | 4 | 5 | **19** |
+| Futuristic hologram comparison — floating glass panels and UI overlays | 3 | 3 | 5 | 3 | 14 |
+| Abstract network constellation — dots, lines and data streams | 3 | 4 | 4 | 2 | 13 |
+
+The selected direction is more tactile and more legible than the hologram/network options. It uses existing Drei `RoundedBox` and Three.js primitives, with no new assets or dependencies.
 
 ## Direction cards
-| Beat | Shot / staging | Light / grade | Motion | Sound / voice |
-|---|---|---|---|---|
-| Hook | Extreme close-up on one database cylinder; order packets slam into it | warm amber turns to warning red | overload gauge rises, camera snap-pulls back | low thuds, rising rush; urgent |
-| Why | One producer dock, one broker hub, three independent consumer workstations | neutral teal relief | producer releases packet; broker buffers; consumers move independently | soft swish + landing ticks; explanatory |
-| Arena | Three parallel elevated lanes in a dark industrial void | blue / violet / amber lane rims | same packet duplicates into three lanes | three distinct soft launch sounds |
-| Kafka | A long segmented rail / append-only log, offset markers | cool blue | records append; partition lanes; camera tracks to offset rewind | ticking data swishes; confident |
-| Pulsar | Floating stateless broker nodes above separate storage cylinders | violet | broker dispatches while BookKeeper cylinders persist; subscription paths branch | airy split whoosh; curious |
-| SQS | Clean AWS-neutral queue chamber, worker doors | amber rim, dark body | message becomes translucent/invisible to other workers; FIFO group moves sequentially | queue click, confirmation ding; relieved |
-| Verdict | Three lanes lock into a three-column scoreboard | teal signature accent | only the best-fit row lights per scenario; no winner crown | three restrained confirmation tones |
-| Keeper | Flat, screenshot-readable decision card over dimmed 3D world | high contrast | camera settles; hold >=2.5s | near-silence under voice |
-| Ask | Three glowing vote pills; distant RabbitMQ silhouette / abstract queue icon | warm finish | pills pop in, next-topic teaser resolves | four quiet bubble pops |
+| Beat | Shot / staging | Light / grade | Motion / object behaviour |
+|---|---|---|---|
+| Hook | Oblique macro on a detailed four-bay server rack; customer silhouettes recede behind it | cool navy metal; HIGH warning edge only at overload | packets converge; load gauge rises; one restrained rack shudder at peak |
+| Why | Producer terminal left, broker chassis centre, three consumer workstations right | teal rim as relief; neutral metal bodies | producer sends; broker buffer fills; consumers drain at independent rates |
+| Arena | Three separated raised lanes | blue / violet / amber edge identifiers | same packet branches into three distinct system paths |
+| Kafka | Three append-only rails made from individual retained records | cool blue | records append; offset marker moves; replay packet travels back across retained records |
+| Pulsar | Broker nodes on upper tier; BookKeeper storage drums on lower tier | violet rim and storage glints | packets descend from broker layer to persistent storage layer |
+| SQS | Queue chamber, message packets and worker terminal | dark neutral body; amber rim | Standard may duplicate; FIFO shows separate message-group lanes; a received message becomes translucent during visibility timeout; acknowledgement completes it |
+| Verdict | Three compact miniatures on separate plinths | teal signature accent | no podium or universal winner; camera settles |
+| Keeper | Screenshot-readable decision card in isolated stage band | high-contrast dark panel | no competing movement; hold for reading |
+| Ask | Three vote chips and next-topic tag | warm neutral release | chips enter once, then hold |
+
+## Layout and collision contract
+- Topic strip: y=90–150.
+- Chapter title/description: y=218–300.
+- 3D stage: y=360–1120, clipped to its own 1080×760 canvas.
+- Captions: y=1160–1460.
+- Bottom UI-safe area: y=1460–1920.
+- No 3D geometry, packet trail or glow may cross the stage boundary. The verdict scoreboard fills as Kafka, Pulsar and SQS are named. If the hero is cropped, change camera distance or object scale; do not move the caption band.
 
 ## Truth check / simplifications
-- “Broker” is a simplified umbrella term. Kafka is described by its current docs as an event-streaming platform; Pulsar as a distributed messaging and streaming platform; SQS is a managed queue service. They overlap but are not identical product categories.
-- Kafka ordering is per partition, not a total order across all partitions. Keyed events are routed to the same partition.
-- Kafka replay is possible while retained records remain available; offsets control consumer position.
-- Pulsar's brokers and BookKeeper storage are separate architectural layers. Do not imply every Pulsar deployment requires the same metadata-store setup; supported backends and deployment choices vary.
-- Pulsar subscription types differ. Shared subscriptions do not guarantee ordering; Key_Shared preserves same-key routing semantics.
-- SQS Standard is at-least-once and may duplicate or reorder messages. FIFO preserves order within each message group; message groups enable parallelism across groups.
-- SQS visibility timeout makes a received message temporarily invisible; it does not mean the message has been deleted.
-- “SQS is easier” is shorthand for AWS operating the queue service, not a claim that application design, retries, idempotency, monitoring or DLQs disappear.
-- The e-commerce flood is illustrative, not a measured traffic figure.
+- Customer silhouettes and order packets are illustrative, not measured traffic data.
+- Kafka ordering is per partition; replay is possible only while records remain retained.
+- Pulsar's brokers and BookKeeper storage are separate architectural layers; the visual is simplified.
+- SQS Standard can duplicate/reorder; FIFO preserves order within a message group.
+- Visibility timeout temporarily hides a received message; it does not delete it.
+- No throughput, latency or cost ranking is claimed.
 
-## Buildability
-- **Verified in existing repo:** Remotion 4, ThreeCanvas, camera rig, text overlays, 60fps Journey composition, controller/service/repository tower donor.
-- **Untested:** lanes / arena layout, three simultaneous visual systems, per-lane packet routing, new scoreboard, new colour treatment.
-- **Fallback:** use a 2D three-column scoreboard overlay with a single 3D hero packet if 3D lanes fail legibility.
+## Buildability and validation
+- **Verified in branch:** Remotion 4, ThreeCanvas, React Three Fiber, Drei, fonts, and MessageBrokersArena registration.
+- **Implemented but untested in this environment:** bevelled 3D props, physical material pass, new camera staging, separate stage viewport, cue-anchored packet paths.
+- **Fallback:** reduce simultaneous geometry and keep one hero object per beat; do not revert to flat CSS cards as the primary scene.
+- Run `node scripts/validate-message-brokers-frames.mjs`, inspect every still against `FRAME-QA-CHECKLIST.md`, fix collisions/crops/flat forms, then run typecheck and full render.
 
-## Direction ledger proposal
+## Direction ledger row
 | Reel | Layout | Opening | Camera | Grade | Signature | Packets | Transition | Form | Progress |
 |---|---|---|---|---|---|---|---|---|---|
-| Message Brokers | three parallel lanes | overloaded database macro | top-down crane + fast lateral track | blue/violet/amber lane rims, teal accent | one packet branches into three architectures | same packet cloned into three visual behaviours | hard match-cut into lanes | arena | scoreboard |
+| Message Brokers v3 | isolated 3D stage + three architecture lanes | oblique server-rack macro | macro pullback, lateral log track, vertical broker/storage reveal | navy metal, teal signature, semantic lane identifiers | one order event branches into three physical architectures | cue-anchored beveled packet cubes with trails | match cut from overload to buffer, then lane split | arena | scoreboard |
 
-**Differences vs last ledgered reel (controller/service/repository):** layout, opening, camera language, grade, signature moment, packet behaviour, transitions, form, progress UI. 9/10 dimensions change. Brand core remains unchanged.
+**Differences vs the last ledgered controller/service/repository reel:** layout, opening, camera language, grade, signature moment, packet behaviour, transition, form and progress. 9/10 dimensions change; brand core and typography remain stable.

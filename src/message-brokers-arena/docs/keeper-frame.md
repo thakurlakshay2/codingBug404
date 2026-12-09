@@ -2,15 +2,15 @@
 
 ## WHICH ONE SHOULD YOU PICK?
 
-**KAFKA**  
-Durable event log · partitions · replay
+**KAFKA**
+Retained event log · replay by offset
 
-**PULSAR**  
-Messaging + streaming · flexible subscriptions · separated storage
+**PULSAR**
+Messaging + streaming · split storage
 
-**AMAZON SQS**  
-Managed AWS queue · background jobs · simple service decoupling
+**AMAZON SQS**
+Managed queue · AWS-native workloads
 
-**Rule:** Choose by workload, ordering, replay and operations — not hype.
+**Rule:** Choose by workload, ordering, retention, delivery semantics and operations — not hype.
 
-*Not a universal winner comparison. Validate delivery, retry, idempotency and retention requirements before choosing.*
+*Not a universal winner comparison. Validate delivery, retry, idempotency, DLQ and retention requirements before choosing.*

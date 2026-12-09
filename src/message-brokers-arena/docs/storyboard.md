@@ -1,23 +1,36 @@
-# Storyboard — Message Brokers
-**Format:** 9:16, 1080x1920 authored / 2160x3840 4K master, 60fps  
-**Estimated duration:** ~67 seconds before voice sync. Final duration is determined by generated clips.
+# Storyboard — Kafka vs Pulsar vs SQS (Visual Redesign v3)
 
-| Beat | Approx. start | Camera / shot | Objects and action | Overlay | SFX |
-|---|---:|---|---|---|---|
-| Hook | 0s | macro push-in on database | Order packets slam into one cylinder; gauge climbs; screen tremor | “DATABASE OVERLOADED” | packet rush, low impact, warning pulse |
-| Why | 9s | pull-back to reveal system | producer -> broker buffer -> three consumer workstations; consumer pace differs | “DECOUPLING” | launch swish, three soft landings |
-| Arena | 18s | crane / top-down | one order packet splits into three identical packets, one per lane | “SAME EVENT. 3 SYSTEMS.” | three launches |
-| Kafka | 22s | lateral track | segmented append-only log; partition labels P0/P1/P2; same-key packets follow same lane; offset marker rewinds | “DURABLE LOG / PARTITIONS / REPLAY” | ticks, rail glide, rewind whoosh |
-| Pulsar | 34s | orbit / slight dolly | stateless broker nodes dispatch packets to separate BookKeeper storage cylinders; subscription paths branch | “BROKER ≠ STORAGE” | split whoosh, storage hum |
-| SQS | 45s | stable frontal | managed queue chamber; worker receives message; message dims while invisible; FIFO group advances in sequence | “STANDARD / FIFO / VISIBILITY TIMEOUT” | queue click, confirmation ding |
-| Verdict | 55s | wide symmetrical | three lanes align; scoreboard lights “fit” by use case, no winner podium | “NO UNIVERSAL WINNER” | three restrained dings |
-| Keeper | 61s | locked, flat readable | dim 3D world behind card | three-line decision card | near silence under voice |
-| Ask | 65s | gentle push to vote pills | Kafka / Pulsar / SQS pills; next episode teaser | “RABBITMQ vs KAFKA NEXT” | soft bubble pops |
+**Format:** 9:16, 1080×1920 authored / 2160×3840 4K master, 60fps  
+**Cue timeline:** 73.6 seconds + 1.2-second tail. Exact starts are derived from `script.json`, not hand-maintained here.
 
-## Visual truth rules
-- Kafka is a log: show appended records and offsets, not messages disappearing after consumption.
-- Kafka ordering visual applies per partition only; do not show a global single-file order across all partitions.
-- Pulsar storage separation is represented by broker nodes above distinct BookKeeper cylinders; this is a simplified architecture metaphor.
-- SQS visibility timeout is a temporary invisibility state, not deletion.
-- FIFO order is shown within one message group; separate groups can move in parallel.
-- All numbers in the opening are illustrative; avoid numeric traffic labels unless prefaced with “maan lo”.
+| Beat | Shot / camera | Objects and action | Screen-space overlay | Narration anchor |
+|---|---|---|---|---|
+| Hook | Oblique macro on server rack, ease back | Customer silhouettes behind rack; packets converge; overload gauge rises; one restrained shudder | Title above stage; subtitles below stage | `hook[1]` for incoming order burst |
+| Why | Stable three-quarter wide | Producer terminal → broker buffer → three independent consumer terminals; different drain rates | Chapter title; no in-scene labels | `why[0]` producer/buffer; `why[1]` consumer throughput |
+| Arena | Elevated three-quarter view | One event branches into three separated raised lanes | Three lanes stay inside stage bounds | `arena[0]` same event / three systems |
+| Kafka | Lateral close-up | Three retained partition rails; records append; offset marker moves; replay packet travels backwards | Title identifies append/retain/replay | `kafka[1]` append; `kafka[2]` offset and replay |
+| Pulsar | Front three-quarter view | Broker nodes occupy upper tier; BookKeeper storage drums sit below; packets descend between layers | Title identifies broker/storage split | `pulsar[1]` dispatch and persistence |
+| SQS | Side angle, queue and worker in one shot | Managed queue, message becomes translucent during visibility timeout, then acknowledgement completes it | Title states visibility timeout is not deletion | `sqs[3]` hide/visibility action |
+| Verdict | Calm symmetrical wide | Three compact system miniatures behind a dark scoreboard; Kafka, Pulsar and SQS rows light as each fit is narrated; no winner crown | No universal winner | `verdict[1]` and `verdict[2]` use-case summary |
+| Keeper | Locked stage | 3D scene dims; decision card occupies the stage | Screenshot-friendly comparison card | `keeper[0]` ordering, retention and operations |
+| Ask | Locked stage, minimal backdrop | Vote chips resolve and hold; next-topic tag appears | Three choices + RabbitMQ vs Kafka | `ask[0]` vote; `ask[1]` next episode |
+
+## Stage layout
+
+| Zone | Pixel range | Rule |
+|---|---:|---|
+| Topic | 90–150 | Persistent topic strip |
+| Chapter | 218–300 | Title + one short explanatory line |
+| 3D stage | 360–1120 | All world geometry clipped to this band |
+| Captions | 1160–1460 | One full cue line; no 3D objects behind it |
+| Bottom safe area | 1460–1920 | Quiet for Instagram UI |
+
+## Shot QA points
+
+- Hook: packet arrivals land on the rack, not behind the title; server front and side planes must both read.
+- Why: producer, broker and consumers are visually separated; packet route is continuous.
+- Arena: lanes do not intersect; three packet copies arrive at their own architecture.
+- Kafka: retained records remain visible after append; offset replay is not shown as deletion.
+- Pulsar: broker tier and storage tier are visibly separate.
+- SQS: message translucency is temporary and visibly distinct from deletion/acknowledgement.
+- Verdict/keeper/ask: no object intrudes into text or vote-chip bounds.
