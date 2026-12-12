@@ -1,0 +1,43 @@
+[urgent] Sale live. Thousands of orders hit ONE backend.
+
+Database choke ho raha hai. Orders line mein atak gaye.
+
+[relieved] Enter: the MESSAGE BROKER.
+
+Producer event bhejta hai. Broker usse accept karke buffer karta hai.
+
+Consumer apni speed se process karta hai. Dono DECOUPLED.
+
+Ab same order ko bhejte hain Kafka, Pulsar aur S Q S mein.
+
+Kafka event ko topic ke PARTITIONED LOG mein append karta hai.
+
+Har record ka offset. Consumer apni position track karta hai.
+
+Peeche jao, purane retained events ko REPLAY karo.
+
+Pulsar ka interesting part: broker aur storage alag layers hain.
+
+Broker dispatch karta hai. BookKeeper durable messages store karta hai.
+
+S Q S mein AWS queue infrastructure manage karta hai.
+
+Message receive hua? Visibility timeout usse temporarily hide karta hai.
+
+Process karke delete karo. Nahi toh timeout ke baad wapas visible.
+
+Kafka: retained stream aur replay. Pulsar: separated serving and storage.
+
+S Q S: managed queue, less infrastructure to operate.
+
+Winner nahi. Workload aur operating model decide karte hain.
+
+Replay-heavy event streams? Kafka ko evaluate karo.
+
+Separate serving and storage? Pulsar ko dekho.
+
+AWS-native managed queue? S Q S se start karo.
+
+[warm] Tumhari team kya use karti hai — Kafka, Pulsar ya S Q S?
+
+Comment karo. Next: Rabbit M Q versus Kafka.

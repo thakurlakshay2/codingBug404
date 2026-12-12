@@ -1,0 +1,38 @@
+{
+  "topic": "MESSAGE BROKERS / KAFKA vs PULSAR vs SQS",
+  "form": "three-architecture-case-study",
+  "accent": "#48D9CF",
+  "beats": [
+    {"id":"hook","title":"11:59 PM. SALE LIVE.","cues":[
+      ["Sale live. Thousands of orders hit ONE backend.",3.4,"[urgent] Sale live. Thousands of orders hit ONE backend."],
+      ["Database choke ho raha hai. Orders line mein atak gaye.",3.5,"Database choke ho raha hai. Orders line mein atak gaye."],
+      ["Enter: the *message broker*.",2.4,"[relieved] Enter: the MESSAGE BROKER."]]},
+    {"id":"buffer","title":"THE BUFFER BETWEEN WORLDS","cues":[
+      ["Producer event bhejta hai. Broker usse accept karke buffer karta hai.",4.0,"Producer event bhejta hai. Broker usse accept karke buffer karta hai."],
+      ["Consumer apni speed se process karta hai. Dono *decoupled*.",4.0,"Consumer apni speed se process karta hai. Dono DECOUPLED."]]},
+    {"id":"split","title":"ONE ORDER. THREE ARCHITECTURES.","cues":[
+      ["Ab same order ko bhejte hain Kafka, Pulsar aur S Q S mein.",3.5,"Ab same order ko bhejte hain Kafka, Pulsar aur S Q S mein."]]},
+    {"id":"kafka","title":"KAFKA / THE RETAINED LOG","cues":[
+      ["Kafka event ko topic ke *partitioned log* mein append karta hai.",3.8,"Kafka event ko topic ke PARTITIONED LOG mein append karta hai."],
+      ["Har record ka offset. Consumer apni position track karta hai.",3.5,"Har record ka offset. Consumer apni position track karta hai."],
+      ["Peeche jao, purane retained events ko *replay* karo.",3.3,"Peeche jao, purane retained events ko REPLAY karo."]]},
+    {"id":"pulsar","title":"PULSAR / TWO SEPARATE LAYERS","cues":[
+      ["Pulsar ka interesting part: broker aur storage alag layers hain.",3.8,"Pulsar ka interesting part: broker aur storage alag layers hain."],
+      ["Broker dispatch karta hai. BookKeeper durable messages store karta hai.",4.0,"Broker dispatch karta hai. BookKeeper durable messages store karta hai."]]},
+    {"id":"sqs","title":"SQS / MANAGED QUEUE","cues":[
+      ["S Q S mein AWS queue infrastructure manage karta hai.",3.4,"S Q S mein AWS queue infrastructure manage karta hai."],
+      ["Message receive hua? Visibility timeout usse temporarily hide karta hai.",4.0,"Message receive hua? Visibility timeout usse temporarily hide karta hai."],
+      ["Process karke delete karo. Nahi toh timeout ke baad wapas visible.",4.0,"Process karke delete karo. Nahi toh timeout ke baad wapas visible."]]},
+    {"id":"choice","title":"THE REAL TRADE-OFF","cues":[
+      ["Kafka: retained stream aur replay. Pulsar: separated serving and storage.",4.0,"Kafka: retained stream aur replay. Pulsar: separated serving and storage."],
+      ["S Q S: managed queue, less infrastructure to operate.",3.5,"S Q S: managed queue, less infrastructure to operate."],
+      ["Winner nahi. Workload aur operating model decide karte hain.",3.4,"Winner nahi. Workload aur operating model decide karte hain."]]},
+    {"id":"keeper","title":"SAVE THIS / QUICK DECISION CARD","cues":[
+      ["Replay-heavy event streams? Kafka ko evaluate karo.",2.7,"Replay-heavy event streams? Kafka ko evaluate karo."],
+      ["Separate serving and storage? Pulsar ko dekho.",2.7,"Separate serving and storage? Pulsar ko dekho."],
+      ["AWS-native managed queue? S Q S se start karo.",2.7,"AWS-native managed queue? S Q S se start karo."]]},
+    {"id":"ask","title":"YOUR TURN","cues":[
+      ["Tumhari team kya use karti hai — Kafka, Pulsar ya S Q S?",3.4,"[warm] Tumhari team kya use karti hai — Kafka, Pulsar ya S Q S?"],
+      ["Comment karo. Next: Rabbit M Q versus Kafka.",2.8,"Comment karo. Next: Rabbit M Q versus Kafka."]]}
+  ]
+}

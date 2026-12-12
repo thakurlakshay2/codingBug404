@@ -9,6 +9,8 @@ import { Journey as CacheStampedeReel } from "./Cache-Stampede-reel/Journey";
 import { Journey as ReelControllerRepoReel } from "./reel-controller-service-repo/Journey";
 import { Journey as MessageBrokersArena } from "./message-brokers-arena/Journey";
 import { FPS as ARENA_FPS, H as ARENA_H, W as ARENA_W, framesFor as arenaFramesFor } from "./message-brokers-arena/timeline";
+import { Journey as MessageBrokersRebuild } from "./message-brokers-rebuild/Journey";
+import { FPS as MBR_FPS, W as MBR_W, H as MBR_H, framesFor as mbrFramesFor } from "./message-brokers-rebuild/timeline";
 import {
   PREVIEW_FPS,
   framesFor,
@@ -63,6 +65,14 @@ export const RemotionRoot: React.FC = () => (
       fps={ARENA_FPS}
       width={ARENA_W}
       height={ARENA_H}
+    />
+    <Composition
+      id="MessageBrokersRebuild"
+      component={MessageBrokersRebuild}
+      durationInFrames={mbrFramesFor(MBR_FPS)}
+      fps={MBR_FPS}
+      width={MBR_W}
+      height={MBR_H}
     />
   </>
 );

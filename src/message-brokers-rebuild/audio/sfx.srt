@@ -1,0 +1,35 @@
+1
+00:00:00,500 --> 00:00:01,300
+SFX (0.8 s, -20 dB vs voice): tense rising crowd rush with a building low drone, no voices
+
+2
+00:00:06,000 --> 00:00:06,500
+SFX (0.5 s, -18 dB vs voice): low gentle warning blip, uneasy
+
+3
+00:00:08,500 --> 00:00:09,200
+SFX (0.7 s, -12 dB vs voice): one heavy low impact with a short power-down whirr
+
+4
+00:00:17,700 --> 00:00:18,400
+SFX (0.7 s, -22 dB vs voice): three soft data launch swishes, staggered
+
+5
+00:00:22,000 --> 00:00:22,600
+SFX (0.6 s, -24 dB vs voice): crisp mechanical record append ticks
+
+6
+00:00:32,000 --> 00:00:32,700
+SFX (0.7 s, -22 dB vs voice): soft data pulses travelling from broker nodes to storage bookies
+
+7
+00:00:43,000 --> 00:00:43,600
+SFX (0.6 s, -20 dB vs voice): quiet latch closing, then a soft return blip
+
+8
+00:00:51,000 --> 00:00:51,700
+SFX (0.7 s, -20 dB vs voice): descending airy camera pull-back whoosh, no bass
+
+9
+00:01:10,000 --> 00:01:10,600
+SFX (0.6 s, -18 dB vs voice): three gentle comment bubble pops

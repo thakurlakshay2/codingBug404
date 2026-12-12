@@ -1,0 +1,22 @@
+[00:00:00,000 - 00:00:03,400] Sale live. Thousands of orders hit ONE backend.
+[00:00:03,400 - 00:00:06,900] Database choke ho raha hai. Orders line mein atak gaye.
+[00:00:06,900 - 00:00:09,300] Enter: the message broker.
+[00:00:09,300 - 00:00:13,300] Producer event bhejta hai. Broker usse accept karke buffer karta hai.
+[00:00:13,300 - 00:00:17,300] Consumer apni speed se process karta hai. Dono decoupled.
+[00:00:17,300 - 00:00:20,800] Ab same order ko bhejte hain Kafka, Pulsar aur S Q S mein.
+[00:00:20,800 - 00:00:24,600] Kafka event ko topic ke partitioned log mein append karta hai.
+[00:00:24,600 - 00:00:28,100] Har record ka offset. Consumer apni position track karta hai.
+[00:00:28,100 - 00:00:31,400] Peeche jao, purane retained events ko replay karo.
+[00:00:31,400 - 00:00:35,200] Pulsar ka interesting part: broker aur storage alag layers hain.
+[00:00:35,200 - 00:00:39,200] Broker dispatch karta hai. BookKeeper durable messages store karta hai.
+[00:00:39,200 - 00:00:42,600] S Q S mein AWS queue infrastructure manage karta hai.
+[00:00:42,600 - 00:00:46,600] Message receive hua? Visibility timeout usse temporarily hide karta hai.
+[00:00:46,600 - 00:00:50,600] Process karke delete karo. Nahi toh timeout ke baad wapas visible.
+[00:00:50,600 - 00:00:54,600] Kafka: retained stream aur replay. Pulsar: separated serving and storage.
+[00:00:54,600 - 00:00:58,100] S Q S: managed queue, less infrastructure to operate.
+[00:00:58,100 - 00:01:01,500] Winner nahi. Workload aur operating model decide karte hain.
+[00:01:01,500 - 00:01:04,200] Replay-heavy event streams? Kafka ko evaluate karo.
+[00:01:04,200 - 00:01:06,900] Separate serving and storage? Pulsar ko dekho.
+[00:01:06,900 - 00:01:09,600] AWS-native managed queue? S Q S se start karo.
+[00:01:09,600 - 00:01:13,000] Tumhari team kya use karti hai — Kafka, Pulsar ya S Q S?
+[00:01:13,000 - 00:01:15,800] Comment karo. Next: Rabbit M Q versus Kafka.
