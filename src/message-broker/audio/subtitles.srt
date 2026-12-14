@@ -1,0 +1,147 @@
+1
+00:00:00,000 --> 00:00:02,300
+Paise kat gaye... par order FAIL.
+
+2
+00:00:02,300 --> 00:00:04,300
+Ye dard pehchaante ho?
+
+3
+00:00:04,300 --> 00:00:06,600
+Asli gunehgaar? Ek gayab cheez.
+
+4
+00:00:06,600 --> 00:00:09,200
+Sale ki raat. Tumne Pay dabaya.
+
+5
+00:00:09,200 --> 00:00:12,900
+Order service sabko ek-ek karke call karti hai.
+
+6
+00:00:12,900 --> 00:00:15,000
+Payment, stock, SMS, email...
+
+7
+00:00:15,000 --> 00:00:17,300
+aur tum? Bas spinner dekhte raho.
+
+8
+00:00:17,300 --> 00:00:19,900
+Phir email server so gaya.
+
+9
+00:00:19,900 --> 00:00:23,200
+Ek email ki wajah se poora order gira.
+
+10
+00:00:23,200 --> 00:00:25,300
+Ise kehte hain tight coupling.
+
+11
+00:00:25,300 --> 00:00:28,300
+Entry: Message Broker. Beech ka post office.
+
+12
+00:00:28,300 --> 00:00:30,600
+Chitthi daalo, aur aage badho.
+
+13
+00:00:30,600 --> 00:00:33,900
+Email so raha hai? Message wait karega.
+
+14
+00:00:33,900 --> 00:00:37,000
+Utha, aur saara kaam nipta diya.
+
+15
+00:00:37,000 --> 00:00:40,500
+Decoupling: koi kisi pe atka nahi.
+
+16
+00:00:40,500 --> 00:00:43,100
+Buffer: traffic ka toofan line mein.
+
+17
+00:00:43,100 --> 00:00:45,100
+Fan-out: ek event, kai teams.
+
+18
+00:00:45,100 --> 00:00:48,900
+Ab teen khiladi. Pehla: Amazon SQS.
+
+19
+00:00:48,900 --> 00:00:51,900
+Worker message le, kaam kare, phir delete.
+
+20
+00:00:51,900 --> 00:00:55,600
+Server AWS sambhale. Max 14 din storage.
+
+21
+00:00:55,600 --> 00:00:58,900
+Sabko copy chahiye? Aage SNS lagao.
+
+22
+00:00:58,900 --> 00:01:01,700
+Doosra: Kafka. Ek lambi diary, yaani log.
+
+23
+00:01:01,700 --> 00:01:04,700
+Padhne se message delete nahi hota.
+
+24
+00:01:04,700 --> 00:01:07,700
+Har team ka bookmark. Peeche jao, replay karo.
+
+25
+00:01:07,700 --> 00:01:10,500
+Ab share groups se queue wala kaam bhi.
+
+26
+00:01:10,500 --> 00:01:13,100
+Teesra: Pulsar. Iska twist? Do manzil.
+
+27
+00:01:13,100 --> 00:01:15,900
+Upar brokers, jo data nahi rakhte.
+
+28
+00:01:15,900 --> 00:01:18,200
+Neeche BookKeeper, asli godown.
+
+29
+00:01:18,200 --> 00:01:21,800
+Broker gira? Doosra sambhale. Data safe.
+
+30
+00:01:21,800 --> 00:01:23,800
+Queue bhi, stream bhi, kai teams saath.
+
+31
+00:01:23,800 --> 00:01:26,100
+Kaunsa chunein? Ye card SAVE karo.
+
+32
+00:01:26,100 --> 00:01:28,700
+Simple kaam, zero server: SQS.
+
+33
+00:01:28,700 --> 00:01:30,800
+Replay aur bada stream: Kafka.
+
+34
+00:01:30,800 --> 00:01:32,800
+Kai teams, kai regions: Pulsar.
+
+35
+00:01:32,800 --> 00:01:36,100
+Par ruko... wahi payment do baar aa gaya toh?
+
+36
+00:01:36,100 --> 00:01:38,500
+Paise do baar katenge?
+
+37
+00:01:38,500 --> 00:01:40,800
+Jawab next reel mein. Follow karo!

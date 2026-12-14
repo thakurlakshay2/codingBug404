@@ -1,0 +1,139 @@
+1
+00:00:00,800 --> 00:00:01,600
+SFX (0.8 s, -12 dB vs voice): hard digital error buzz with a glass crack
+
+2
+00:00:01,700 --> 00:00:02,300
+SFX (0.6 s, -18 dB vs voice): low suspense hit
+
+3
+00:00:06,700 --> 00:00:07,000
+SFX (0.3 s, -16 dB vs voice): phone tap click
+
+4
+00:00:08,900 --> 00:00:09,800
+SFX (0.9 s, -20 dB vs voice): descending airy pull-back whoosh, no bass
+
+5
+00:00:12,900 --> 00:00:13,300
+SFX (0.4 s, -24 dB vs voice): soft data swish
+
+6
+00:00:13,600 --> 00:00:16,600
+SFX (3.0 s, -22 dB vs voice): slow ticking clock
+
+7
+00:00:17,600 --> 00:00:18,100
+SFX (0.5 s, -18 dB vs voice): dull soft error buzz
+
+8
+00:00:20,200 --> 00:00:21,800
+SFX (1.6 s, -12 dB vs voice): server power-down whirr dropping in pitch, then one heavy low impact
+
+9
+00:00:23,300 --> 00:00:24,200
+SFX (0.9 s, -16 dB vs voice): metal chains clank shut
+
+10
+00:00:25,400 --> 00:00:26,600
+SFX (1.2 s, -14 dB vs voice): cinematic whoosh down then bright warm impact
+
+11
+00:00:28,400 --> 00:00:28,800
+SFX (0.4 s, -18 dB vs voice): bright cheerful pop
+
+12
+00:00:31,000 --> 00:00:32,500
+SFX (1.5 s, -26 dB vs voice): soft snoring, comic
+
+13
+00:00:33,900 --> 00:00:35,100
+SFX (1.2 s, -16 dB vs voice): fast rising chime cascade
+
+14
+00:00:37,900 --> 00:00:38,500
+SFX (0.6 s, -18 dB vs voice): chain snapping apart
+
+15
+00:00:40,700 --> 00:00:42,700
+SFX (2.0 s, -20 dB vs voice): tense rising crowd rush with a low drone, no voices
+
+16
+00:00:43,500 --> 00:00:44,200
+SFX (0.7 s, -18 dB vs voice): triple laser split zap
+
+17
+00:00:45,100 --> 00:00:45,800
+SFX (0.7 s, -20 dB vs voice): smooth lateral swing whoosh
+
+18
+00:00:48,700 --> 00:00:51,200
+SFX (2.5 s, -28 dB vs voice): conveyor belt hum
+
+19
+00:00:49,500 --> 00:00:50,000
+SFX (0.5 s, -18 dB vs voice): paper shredder zip, short
+
+20
+00:00:56,500 --> 00:00:57,200
+SFX (0.7 s, -20 dB vs voice): triple pop
+
+21
+00:00:58,900 --> 00:00:59,600
+SFX (0.7 s, -20 dB vs voice): smooth lateral swing whoosh
+
+22
+00:00:59,200 --> 00:01:00,600
+SFX (1.4 s, -20 dB vs voice): fast paper tiles clattering into place
+
+23
+00:01:06,200 --> 00:01:07,600
+SFX (1.4 s, -16 dB vs voice): tape rewind scrub
+
+24
+00:01:08,100 --> 00:01:08,700
+SFX (0.6 s, -22 dB vs voice): quick triple click
+
+25
+00:01:10,500 --> 00:01:11,300
+SFX (0.8 s, -20 dB vs voice): descending airy pull-back whoosh
+
+26
+00:01:18,350 --> 00:01:19,350
+SFX (1.0 s, -14 dB vs voice): electric power-down and glass burst
+
+27
+00:01:19,300 --> 00:01:20,200
+SFX (0.9 s, -16 dB vs voice): magnetic snap connect then soft success chime
+
+28
+00:01:24,000 --> 00:01:24,600
+SFX (0.6 s, -16 dB vs voice): crisp card slide and bookmark click
+
+29
+00:01:26,200 --> 00:01:26,500
+SFX (0.3 s, -20 dB vs voice): bright cheerful pop
+
+30
+00:01:28,800 --> 00:01:29,100
+SFX (0.3 s, -20 dB vs voice): bright cheerful pop
+
+31
+00:01:30,900 --> 00:01:31,200
+SFX (0.3 s, -20 dB vs voice): bright cheerful pop
+
+32
+00:01:34,200 --> 00:01:34,600
+SFX (0.4 s, -16 dB vs voice): coin drop clink
+
+33
+00:01:35,450 --> 00:01:35,850
+SFX (0.4 s, -14 dB vs voice): coin drop clink
+
+34
+00:01:35,550 --> 00:01:36,550
+SFX (1.0 s, -12 dB vs voice): alarm sting then glass crack
+
+35
+00:01:38,800 --> 00:01:39,200
+SFX (0.4 s, -18 dB vs voice): single cute bubble pop

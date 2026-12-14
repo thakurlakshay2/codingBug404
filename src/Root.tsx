@@ -7,6 +7,14 @@ import { projectConfig } from "./cache-explained/project.config";
 import { RedisCacheReel } from "./redis-cache/scenes/RedisCacheReel";
 import { Journey as CacheStampedeReel } from "./Cache-Stampede-reel/Journey";
 import { Journey as ReelControllerRepoReel } from "./reel-controller-service-repo/Journey";
+import { Journey as MessageBrokerJourney } from "./message-broker/Journey";
+import {
+  FPS as MESSAGE_BROKER_FPS,
+  H as MESSAGE_BROKER_H,
+  PREVIEW_FPS as MESSAGE_BROKER_PREVIEW_FPS,
+  W as MESSAGE_BROKER_W,
+  framesFor as messageBrokerFramesFor,
+} from "./message-broker/timeline";
 import {
   PREVIEW_FPS,
   framesFor,
@@ -53,6 +61,22 @@ export const RemotionRoot: React.FC = () => (
       fps={60}
       width={1080}
       height={1920}
+    />
+    <Composition
+      id="MessageBroker"
+      component={MessageBrokerJourney}
+      durationInFrames={messageBrokerFramesFor(MESSAGE_BROKER_FPS)}
+      fps={MESSAGE_BROKER_FPS}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="MessageBrokerPreview"
+      component={MessageBrokerJourney}
+      durationInFrames={messageBrokerFramesFor(MESSAGE_BROKER_PREVIEW_FPS)}
+      fps={MESSAGE_BROKER_PREVIEW_FPS}
+      width={MESSAGE_BROKER_W}
+      height={MESSAGE_BROKER_H}
     />
   </>
 );
