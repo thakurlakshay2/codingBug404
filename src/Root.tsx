@@ -7,6 +7,22 @@ import { projectConfig } from "./cache-explained/project.config";
 import { RedisCacheReel } from "./redis-cache/scenes/RedisCacheReel";
 import { Journey as CacheStampedeReel } from "./Cache-Stampede-reel/Journey";
 import { Journey as ReelControllerRepoReel } from "./reel-controller-service-repo/Journey";
+import { Journey as OSIModelJourney } from "./osi/Journey";
+import {
+  FPS as OSI_FPS,
+  H as OSI_H,
+  PREVIEW_FPS as OSI_PREVIEW_FPS,
+  W as OSI_W,
+  framesFor as osiFramesFor,
+} from "./osi/timeline";
+import { Journey as LLD1Journey } from "./LLD1/src/Journey";
+import {
+  FPS as LLD1_FPS,
+  H as LLD1_H,
+  PREVIEW_FPS as LLD1_PREVIEW_FPS,
+  W as LLD1_W,
+  framesFor as lld1FramesFor,
+} from "./LLD1/src/timeline";
 import { Journey as MessageBrokerJourney } from "./message-broker/Journey";
 import {
   FPS as MESSAGE_BROKER_FPS,
@@ -63,20 +79,36 @@ export const RemotionRoot: React.FC = () => (
       height={1920}
     />
     <Composition
+      id="OSIModel"
+      component={OSIModelJourney}
+      durationInFrames={osiFramesFor(OSI_FPS)}
+      fps={OSI_FPS}
+      width={OSI_W}
+      height={OSI_H}
+    />
+    <Composition
+      id="OSIModelPreview"
+      component={OSIModelJourney}
+      durationInFrames={osiFramesFor(OSI_PREVIEW_FPS)}
+      fps={OSI_PREVIEW_FPS}
+      width={OSI_W}
+      height={OSI_H}
+    />
+    <Composition
+      id="LLD1"
+      component={LLD1Journey}
+      durationInFrames={lld1FramesFor(LLD1_FPS)}
+      fps={LLD1_FPS}
+      width={LLD1_W}
+      height={LLD1_H}
+    />
+    <Composition
       id="MessageBroker"
       component={MessageBrokerJourney}
       durationInFrames={messageBrokerFramesFor(MESSAGE_BROKER_FPS)}
       fps={MESSAGE_BROKER_FPS}
       width={1080}
       height={1920}
-    />
-    <Composition
-      id="MessageBrokerPreview"
-      component={MessageBrokerJourney}
-      durationInFrames={messageBrokerFramesFor(MESSAGE_BROKER_PREVIEW_FPS)}
-      fps={MESSAGE_BROKER_PREVIEW_FPS}
-      width={MESSAGE_BROKER_W}
-      height={MESSAGE_BROKER_H}
     />
   </>
 );

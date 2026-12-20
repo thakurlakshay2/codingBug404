@@ -1,0 +1,238 @@
+{
+  "style": "Clean, modern, slightly futuristic tech-explainer sound design. Soft, rounded, no harsh high frequencies, no real-world noise, no music, no voices, no melody. Every clip: 48 kHz stereo WAV, trimmed tight, no reverb tail longer than 0.3 s unless stated, peak at -3 dBFS before mixing.",
+  "sounds": {
+    "ui.typing": {
+      "layer": "UI",
+      "level": -22,
+      "prompt": "ten soft mechanical phone-keyboard taps, evenly spaced about 0.17 s apart, light and rounded, no echo",
+      "fade": [
+        0,
+        0.05
+      ]
+    },
+    "ui.press": {
+      "layer": "UI",
+      "level": -16,
+      "prompt": "one soft confident key press with a tiny bright click on top, dry",
+      "fade": [
+        0,
+        0.05
+      ]
+    },
+    "ui.tick": {
+      "layer": "UI",
+      "level": -24,
+      "prompt": "tiny soft UI tick, like a light switch on a glass panel, very short",
+      "fade": [
+        0,
+        0.02
+      ]
+    },
+    "ui.chip": {
+      "layer": "UI",
+      "level": -24,
+      "prompt": "tiny soft UI pop tick, rounded, a label sliding into place",
+      "fade": [
+        0,
+        0.03
+      ]
+    },
+    "ui.sweep": {
+      "layer": "UI",
+      "level": -22,
+      "prompt": "short airy upward shimmer sweep, like colors filling a screen, soft, no bass",
+      "fade": [
+        0.05,
+        0.2
+      ]
+    },
+    "ui.warn": {
+      "layer": "UI",
+      "level": -20,
+      "prompt": "low gentle warning blip, two soft descending notes, uneasy but quiet",
+      "fade": [
+        0,
+        0.1
+      ]
+    },
+    "ui.bubble": {
+      "layer": "UI",
+      "level": -18,
+      "prompt": "single cute bubble pop, round and bright, very short",
+      "fade": [
+        0,
+        0.03
+      ]
+    },
+    "obj.pop": {
+      "layer": "OBJECT",
+      "level": -18,
+      "prompt": "bright cheerful pop with a tiny springy wobble, an object appearing",
+      "fade": [
+        0,
+        0.08
+      ]
+    },
+    "obj.pop.big": {
+      "layer": "OBJECT",
+      "level": -16,
+      "prompt": "bigger bright pop with a short low thump underneath and a springy wobble, a large object appearing",
+      "fade": [
+        0,
+        0.1
+      ]
+    },
+    "cam.swing": {
+      "layer": "CAMERA",
+      "level": -20,
+      "prompt": "smooth lateral swing whoosh, soft, air moving left to right, no bass",
+      "fade": [
+        0.1,
+        0.3
+      ]
+    },
+    "cam.pull": {
+      "layer": "CAMERA",
+      "level": -20,
+      "prompt": "descending airy pull-back whoosh, smooth, no bass",
+      "fade": [
+        0.1,
+        0.3
+      ]
+    },
+    "cam.push": {
+      "layer": "CAMERA",
+      "level": -20,
+      "prompt": "soft rising push-in whoosh, short, ending in a tiny soft settle",
+      "fade": [
+        0.1,
+        0.2
+      ]
+    },
+    "pkt.fly": {
+      "layer": "PACKET",
+      "level": -24,
+      "prompt": "soft data swish, a small glowing object gliding through the air with a faint digital sparkle trail",
+      "fade": [
+        0.05,
+        0.2
+      ]
+    },
+    "pkt.answer": {
+      "layer": "PACKET",
+      "level": -24,
+      "prompt": "soft data swish returning, slightly higher in pitch than a request, faint sparkle trail",
+      "fade": [
+        0.05,
+        0.2
+      ]
+    },
+    "pkt.secure": {
+      "layer": "PACKET",
+      "level": -22,
+      "prompt": "soft data swish with a faint metallic scrambled chirp inside, a locked packet flying",
+      "fade": [
+        0.05,
+        0.2
+      ]
+    },
+    "pkt.land": {
+      "layer": "PACKET",
+      "level": -20,
+      "prompt": "soft dull low blip, neutral arrival, very short",
+      "fade": [
+        0,
+        0.08
+      ]
+    },
+    "pkt.success": {
+      "layer": "PACKET",
+      "level": -16,
+      "prompt": "bright short glassy ding, clean, one note",
+      "fade": [
+        0,
+        0.25
+      ]
+    },
+    "fx.ring": {
+      "layer": "IMPACT",
+      "level": -20,
+      "prompt": "expanding ring pulse, soft airy whoomp that opens outward with a faint shimmer",
+      "fade": [
+        0,
+        0.3
+      ]
+    },
+    "fx.lock": {
+      "layer": "IMPACT",
+      "level": -16,
+      "prompt": "a glassy tube drawing itself with a rising shimmer, ending in a solid metallic padlock click",
+      "fade": [
+        0.05,
+        0.15
+      ]
+    },
+    "fx.work": {
+      "layer": "OBJECT",
+      "level": -24,
+      "prompt": "short low server processing hum with two quick relay clicks, calm",
+      "fade": [
+        0.1,
+        0.2
+      ]
+    },
+    "fx.success": {
+      "layer": "IMPACT",
+      "level": -14,
+      "prompt": "satisfying success chime with a soft airy release whoosh and a gentle sparkle",
+      "fade": [
+        0,
+        0.5
+      ]
+    },
+    "trans.riser": {
+      "layer": "IMPACT",
+      "level": -22,
+      "prompt": "short suspense riser, soft synth swell ending in one soft low hit",
+      "fade": [
+        0.2,
+        0.1
+      ]
+    },
+    "cam.rise": {
+      "layer": "CAMERA",
+      "level": -20,
+      "prompt": "soft rising upward glide whoosh, airy, a camera climbing, no bass, ending in a tiny settle",
+      "fade": [
+        0.1,
+        0.3
+      ]
+    },
+    "ui.spin": {
+      "layer": "UI",
+      "level": -26,
+      "prompt": "faint evenly spaced soft loading ticks, like a quiet spinner turning, very light, no echo",
+      "fade": [
+        0.05,
+        0.2
+      ]
+    },
+    "fx.break": {
+      "layer": "IMPACT",
+      "level": -12,
+      "prompt": "short electrical power-down zap dropping in pitch, a glassy crack on top, then one heavy low impact and a sudden hush",
+      "fade": [
+        0,
+        0.5
+      ]
+    }
+  },
+  "beds": {
+    "default": "very quiet low synth pad with a faint digital shimmer, slow and steady, no beat",
+    "hook": "very quiet curious pad with a slow soft pulse, building slightly",
+    "calm": "quiet warm pad, steady, soft shimmer on top",
+    "tense": "quiet low drone with a slow heartbeat-like pulse, uneasy",
+    "bright": "quiet bright pad, hopeful, slow rising shimmer",
+    "outro": "warm quiet pad that opens up and settles, friendly"
+  }
+}
