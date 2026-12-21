@@ -1,0 +1,655 @@
+{
+ "topic": "OSI Model",
+ "beats": [
+  {
+   "id": "hook",
+   "title": "",
+   "accent": "#ffc24a",
+   "bed": "hook",
+   "cues": [
+    [
+     "WiFi *full*, par reel *load nahi* ho rahi!",
+     4.2,
+     "[annoyed] WiFi FULL, par reel LOAD nahi ho rahi!"
+    ],
+    [
+     "*7 floor*, bug kisi ek par. Chalo, *chadhte* hain!",
+     3.4,
+     "[curious] Seven floor, bug kisi ek par... chalo, chadhte hain!"
+    ]
+   ],
+   "events": [
+    {
+     "id": "bars",
+     "at": 0.3,
+     "dur": 0.8,
+     "sound": "ui.sweep",
+     "what": "wifi bars on the phone fill up to full signal",
+     "pan": -0.3
+    },
+    {
+     "id": "spin",
+     "at": "w:load",
+     "dur": 2,
+     "sound": "ui.spin",
+     "what": "the loading spinner keeps turning on the phone screen",
+     "pan": -0.3
+    },
+    {
+     "id": "hook.riser",
+     "at": "w:chadhte-0.6",
+     "dur": 0.9,
+     "sound": "trans.riser",
+     "what": "suspense riser as the tower is promised",
+     "pan": 0
+    },
+    {
+     "id": "cam.hook",
+     "at": "c:2",
+     "dur": 1.2,
+     "sound": "cam.swing",
+     "what": "camera swings from the phone toward the base of the tower",
+     "pan": 0
+    }
+   ]
+  },
+  {
+   "id": "l1",
+   "title": "Signal aa raha hai?",
+   "accent": "#5aa9ff",
+   "bed": "calm",
+   "cues": [
+    [
+     "*Physical*: WiFi ya cable, yaani *sadak*.",
+     3.75,
+     "PHYSICAL: WiFi ya cable, yaani SADAK."
+    ],
+    [
+     "Bars full. Layer 1 *pass*.",
+     1.95,
+     "Bars full... PASS."
+    ]
+   ],
+   "events": [
+    {
+     "id": "cam.l1",
+     "at": 0,
+     "dur": 1.2,
+     "sound": "cam.rise",
+     "what": "camera glides up to floor 1",
+     "pan": 0
+    },
+    {
+     "id": "floor.1",
+     "at": -0.4,
+     "dur": 0.5,
+     "sound": "obj.pop",
+     "what": "floor 1 springs into view",
+     "pan": 0.3,
+     "level": -20
+    },
+    {
+     "id": "hop.1",
+     "at": "c:1+0.2",
+     "dur": 1.2,
+     "sound": "pkt.fly",
+     "what": "check orb flies to floor 1",
+     "pan": 0.2,
+     "level": -24
+    },
+    {
+     "id": "pass.1",
+     "at": "w:pass+0.45",
+     "dur": 0.4,
+     "sound": "pkt.success",
+     "what": "floor 1 turns green with a check ring",
+     "pan": 0.3,
+     "level": -20
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "title": "Phone ki pehchaan?",
+   "accent": "#5aa9ff",
+   "bed": "calm",
+   "cues": [
+    [
+     "*Data Link*: har phone ka *MAC address*.",
+     4.2,
+     "DATA LINK: har phone ka M A C address."
+    ],
+    [
+     "Ye phone ka *ID card*. *Pass*.",
+     3.5,
+     "Ye phone ka ID CARD. PASS."
+    ]
+   ],
+   "events": [
+    {
+     "id": "cam.l2",
+     "at": 0,
+     "dur": 1.2,
+     "sound": "cam.rise",
+     "what": "camera glides up to floor 2",
+     "pan": 0
+    },
+    {
+     "id": "floor.2",
+     "at": -0.4,
+     "dur": 0.5,
+     "sound": "obj.pop",
+     "what": "floor 2 springs into view",
+     "pan": 0.3,
+     "level": -20
+    },
+    {
+     "id": "hop.2",
+     "at": "c:1+0.2",
+     "dur": 1.2,
+     "sound": "pkt.fly",
+     "what": "check orb flies to floor 2",
+     "pan": 0.2,
+     "level": -24
+    },
+    {
+     "id": "pass.2",
+     "at": "w:pass+0.45",
+     "dur": 0.4,
+     "sound": "pkt.success",
+     "what": "floor 2 turns green with a check ring",
+     "pan": 0.3,
+     "level": -20
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "title": "Pata sahi hai?",
+   "accent": "#5aa9ff",
+   "bed": "calm",
+   "cues": [
+    [
+     "*Network*: *IP address* matlab ghar ka pata.",
+     3.05,
+     "NETWORK: I P address matlab ghar ka pata."
+    ],
+    [
+     "Router *post office* hai. *Pass*.",
+     2.55,
+     "Router POST OFFICE hai. PASS."
+    ]
+   ],
+   "events": [
+    {
+     "id": "cam.l3",
+     "at": 0,
+     "dur": 1.2,
+     "sound": "cam.rise",
+     "what": "camera glides up to floor 3",
+     "pan": 0
+    },
+    {
+     "id": "floor.3",
+     "at": -0.4,
+     "dur": 0.5,
+     "sound": "obj.pop",
+     "what": "floor 3 springs into view",
+     "pan": 0.3,
+     "level": -20
+    },
+    {
+     "id": "hop.3",
+     "at": "c:1+0.2",
+     "dur": 1.2,
+     "sound": "pkt.fly",
+     "what": "check orb flies to floor 3",
+     "pan": 0.2,
+     "level": -24
+    },
+    {
+     "id": "pass.3",
+     "at": "w:pass+0.45",
+     "dur": 0.4,
+     "sound": "pkt.success",
+     "what": "floor 3 turns green with a check ring",
+     "pan": 0.3,
+     "level": -20
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "title": "Data poora pahuncha?",
+   "accent": "#5aa9ff",
+   "bed": "calm",
+   "cues": [
+    [
+     "*Transport*: *TCP* matlab registered post.",
+     3.05,
+     "TRANSPORT: T C P matlab registered post."
+    ],
+    [
+     "Gum hua to *dobara* bhejta hai. *Pass*.",
+     3.25,
+     "Gum hua to DOBARA bhejta hai. PASS."
+    ]
+   ],
+   "events": [
+    {
+     "id": "cam.l4",
+     "at": 0,
+     "dur": 1.2,
+     "sound": "cam.rise",
+     "what": "camera glides up to floor 4",
+     "pan": 0
+    },
+    {
+     "id": "floor.4",
+     "at": -0.4,
+     "dur": 0.5,
+     "sound": "obj.pop",
+     "what": "floor 4 springs into view",
+     "pan": 0.3,
+     "level": -20
+    },
+    {
+     "id": "hop.4",
+     "at": "c:1+0.2",
+     "dur": 1.2,
+     "sound": "pkt.fly",
+     "what": "check orb flies to floor 4",
+     "pan": 0.2,
+     "level": -24
+    },
+    {
+     "id": "pass.4",
+     "at": "w:pass+0.45",
+     "dur": 0.4,
+     "sound": "pkt.success",
+     "what": "floor 4 turns green with a check ring",
+     "pan": 0.3,
+     "level": -20
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "title": "Call chalu hai?",
+   "accent": "#5aa9ff",
+   "bed": "tense",
+   "cues": [
+    [
+     "*Session*: jab tak baat, tab tak *line khuli*.",
+     3.25,
+     "SESSION: jab tak baat, tab tak LINE khuli."
+    ],
+    [
+     "Sab *pass*... phir bug kahan hai?",
+     2.9,
+     "[uneasy] Sab PASS... phir bug kahan hai?"
+    ]
+   ],
+   "events": [
+    {
+     "id": "cam.l5",
+     "at": 0,
+     "dur": 1.2,
+     "sound": "cam.rise",
+     "what": "camera glides up to floor 5",
+     "pan": 0
+    },
+    {
+     "id": "floor.5",
+     "at": -0.4,
+     "dur": 0.5,
+     "sound": "obj.pop",
+     "what": "floor 5 springs into view",
+     "pan": 0.3,
+     "level": -20
+    },
+    {
+     "id": "hop.5",
+     "at": "c:1+0.2",
+     "dur": 1.2,
+     "sound": "pkt.fly",
+     "what": "check orb flies to floor 5",
+     "pan": 0.2,
+     "level": -24
+    },
+    {
+     "id": "pass.5",
+     "at": "w:pass+0.45",
+     "dur": 0.4,
+     "sound": "pkt.success",
+     "what": "floor 5 turns green with a check ring",
+     "pan": 0.3,
+     "level": -20
+    },
+    {
+     "id": "doubt",
+     "at": "w:bug",
+     "dur": 0.6,
+     "sound": "ui.warn",
+     "what": "a doubt: everything passed but the reel still spins",
+     "pan": 0
+    }
+   ]
+  },
+  {
+   "id": "l6",
+   "title": "Ye safe hai?",
+   "accent": "#ff6b81",
+   "bed": "tense",
+   "cues": [
+    [
+     "*Presentation*: yahan *certificate* check.",
+     2.8,
+     "[tense] PRESENTATION: yahan CERTIFICATE check."
+    ],
+    [
+     "Website ka *ID proof*, aur uski *date*.",
+     4.2,
+     "Website ka ID PROOF, aur uski DATE."
+    ],
+    [
+     "Par phone ki *apni date* galat thi!",
+     4.1,
+     "[alarmed] Par phone ki APNI date... GALAT thi!"
+    ],
+    [
+     "Certificate *invalid* lagi. *FAIL*.",
+     3.6,
+     "[deflated] Certificate INVALID lagi... FAIL."
+    ]
+   ],
+   "events": [
+    {
+     "id": "cam.l6",
+     "at": 0,
+     "dur": 1.2,
+     "sound": "cam.pull",
+     "what": "camera glides up to floor 6",
+     "pan": 0
+    },
+    {
+     "id": "floor.6",
+     "at": -0.4,
+     "dur": 0.5,
+     "sound": "obj.pop",
+     "what": "floor 6 springs into view",
+     "pan": 0.3,
+     "level": -20
+    },
+    {
+     "id": "hop.6",
+     "at": "c:1+0.2",
+     "dur": 1.2,
+     "sound": "pkt.fly",
+     "what": "check orb flies to floor 6",
+     "pan": 0.2,
+     "level": -24
+    },
+    {
+     "id": "beam",
+     "at": "w:apni",
+     "dur": 1,
+     "sound": "ui.warn",
+     "what": "a red beam draws from the phone clock up to floor 6: the phone's own date is the suspect",
+     "pan": -0.2
+    },
+    {
+     "id": "break",
+     "at": "w:galat",
+     "dur": 1,
+     "sound": "fx.break",
+     "what": "floor 6 flashes red, camera shakes, the sky turns crimson, then near silence",
+     "pan": 0,
+     "level": -12
+    },
+    {
+     "id": "fail.tag",
+     "at": "w:FAIL",
+     "dur": 0.5,
+     "sound": "ui.tick",
+     "what": "FAIL tag lands on floor 6",
+     "pan": 0.3
+    }
+   ]
+  },
+  {
+   "id": "l7",
+   "title": "App ne kya kaha?",
+   "accent": "#3ddc97",
+   "bed": "bright",
+   "cues": [
+    [
+     "Date *auto* par. Layer 6 *pass*.",
+     3.4,
+     "[relieved] Date AUTO par... layer six, PASS."
+    ],
+    [
+     "*Application*: reel *chal padi*!",
+     3.1,
+     "APPLICATION: reel CHAL padi! [short pause]"
+    ]
+   ],
+   "events": [
+    {
+     "id": "fix",
+     "at": "w:auto",
+     "dur": 1,
+     "sound": "ui.sweep",
+     "what": "the phone date flips to AUTO, the beam turns green, the sky clears",
+     "pan": -0.2,
+     "level": -22
+    },
+    {
+     "id": "pass.6",
+     "at": "w:pass+0.45",
+     "dur": 0.4,
+     "sound": "pkt.success",
+     "what": "floor 6 turns green",
+     "pan": 0.3,
+     "level": -20
+    },
+    {
+     "id": "cam.l7",
+     "at": "c:2-0.1",
+     "dur": 1.2,
+     "sound": "cam.rise",
+     "what": "camera climbs to the top floor",
+     "pan": 0
+    },
+    {
+     "id": "floor.7",
+     "at": "c:2-0.45",
+     "dur": 0.5,
+     "sound": "obj.pop.big",
+     "what": "floor 7 springs into view",
+     "pan": 0.3,
+     "level": -20
+    },
+    {
+     "id": "hop.7",
+     "at": "c:2+0.1",
+     "dur": 1.1,
+     "sound": "pkt.fly",
+     "what": "check orb flies to floor 7",
+     "pan": 0.2,
+     "level": -24
+    },
+    {
+     "id": "loaded",
+     "at": "w:padi+0.7",
+     "dur": 0.55,
+     "sound": "fx.success",
+     "what": "green flash, the reel finally plays",
+     "pan": 0
+    },
+    {
+     "id": "pass.7",
+     "at": "w:padi+0.7",
+     "dur": 0.4,
+     "sound": "fx.ring",
+     "what": "floor 7 turns green with a big ring",
+     "pan": 0.3
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "title": "",
+   "accent": "#ffc24a",
+   "bed": "outro",
+   "cues": [
+    [
+     "Request *upar se neeche*, debug *neeche se upar*.",
+     3.85,
+     "[calm] Request UPAR se neeche... debug NEECHE se upar."
+    ],
+    [
+     "Real net par *TCP/IP*. OSI hai *naksha*.",
+     4.2,
+     "Real net par T C P I P. O S I hai NAKSHA."
+    ],
+    [
+     "Agla topic? *Comment* karo.",
+     2.1,
+     "[friendly] Agla topic? COMMENT karo."
+    ]
+   ],
+   "events": [
+    {
+     "id": "cam.outro",
+     "at": 0,
+     "dur": 1.2,
+     "sound": "cam.pull",
+     "what": "slow wide pull-back to show the whole tower",
+     "pan": 0
+    },
+    {
+     "id": "drop",
+     "at": "w:upar",
+     "dur": 2,
+     "sound": "pkt.secure",
+     "what": "a packet falls from floor 7 to floor 1 gaining a wrapper on the way",
+     "pan": 0,
+     "level": -22
+    },
+    {
+     "id": "shell.7",
+     "at": "w:upar+0.1",
+     "dur": 0.25,
+     "sound": "ui.tick",
+     "what": "wrapper 1 of 7 snaps on at floor 7",
+     "pan": 0.3,
+     "level": -24
+    },
+    {
+     "id": "shell.6",
+     "at": "w:upar+0.38",
+     "dur": 0.25,
+     "sound": "ui.tick",
+     "what": "wrapper 2 of 7 snaps on at floor 6",
+     "pan": 0.3,
+     "level": -24
+    },
+    {
+     "id": "shell.5",
+     "at": "w:upar+0.66",
+     "dur": 0.25,
+     "sound": "ui.tick",
+     "what": "wrapper 3 of 7 snaps on at floor 5",
+     "pan": 0.3,
+     "level": -24
+    },
+    {
+     "id": "shell.4",
+     "at": "w:upar+0.94",
+     "dur": 0.25,
+     "sound": "ui.tick",
+     "what": "wrapper 4 of 7 snaps on at floor 4",
+     "pan": 0.3,
+     "level": -24
+    },
+    {
+     "id": "shell.3",
+     "at": "w:upar+1.22",
+     "dur": 0.25,
+     "sound": "ui.tick",
+     "what": "wrapper 5 of 7 snaps on at floor 3",
+     "pan": 0.3,
+     "level": -24
+    },
+    {
+     "id": "shell.2",
+     "at": "w:upar+1.5",
+     "dur": 0.25,
+     "sound": "ui.tick",
+     "what": "wrapper 6 of 7 snaps on at floor 2",
+     "pan": 0.3,
+     "level": -24
+    },
+    {
+     "id": "shell.1",
+     "at": "w:upar+1.78",
+     "dur": 0.25,
+     "sound": "ui.tick",
+     "what": "wrapper 7 of 7 snaps on at floor 1",
+     "pan": 0.3,
+     "level": -24
+    },
+    {
+     "id": "climb",
+     "at": "w:debug+0.2",
+     "dur": 1.2,
+     "sound": "pkt.answer",
+     "what": "check orb climbs from floor 1 to floor 7 for debugging",
+     "pan": 0.2,
+     "level": -24
+    },
+    {
+     "id": "pill.1",
+     "at": "c:3+0.3",
+     "dur": 0.3,
+     "sound": "ui.bubble",
+     "what": "TCP pill pops",
+     "pan": -0.45
+    },
+    {
+     "id": "pill.2",
+     "at": "c:3+0.42",
+     "dur": 0.3,
+     "sound": "ui.bubble",
+     "what": "DNS pill pops",
+     "pan": -0.15
+    },
+    {
+     "id": "pill.3",
+     "at": "c:3+0.54",
+     "dur": 0.3,
+     "sound": "ui.bubble",
+     "what": "HTTPS pill pops",
+     "pan": 0.15
+    },
+    {
+     "id": "pill.4",
+     "at": "c:3+0.66",
+     "dur": 0.3,
+     "sound": "ui.bubble",
+     "what": "API pill pops",
+     "pan": 0.45
+    },
+    {
+     "id": "cam.cta",
+     "at": "c:3-0.15",
+     "dur": 1.2,
+     "sound": "cam.pull",
+     "what": "camera drifts back so the tower sits clear under the comment prompt",
+     "pan": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,490 @@
+{
+ "topic": "Message Brokers",
+ "beats": [
+  {
+   "id": "hook",
+   "title": "",
+   "accent": "#ff6b81",
+   "cues": [
+    [
+     "Paise *kat* gaye... par order *FAIL*.",
+     2.3,
+     "[shocked] Paise KAT gaye... par order - FAIL."
+    ],
+    [
+     "Ye dard *pehchaante* ho?",
+     2.0,
+     "[knowing, softer] Ye dard PEHCHAANTE ho?"
+    ],
+    [
+     "Asli gunehgaar? Ek *gayab* cheez.",
+     2.3,
+     "[curious, lowering voice] Asli gunehgaar? ... Ek GAYAB cheez."
+    ]
+   ],
+   "sfx": [
+    [
+     0.8,
+     "hard digital error buzz with a glass crack",
+     0.8,
+     -12
+    ],
+    [
+     1.7,
+     "low suspense hit",
+     0.6,
+     -18
+    ]
+   ]
+  },
+  {
+   "id": "chain",
+   "title": "Bina broker",
+   "accent": "#5aa9ff",
+   "cues": [
+    [
+     "Sale ki raat. Tumne *Pay* dabaya.",
+     2.6,
+     "[storytelling] Sale ki raat. Tumne PAY dabaya."
+    ],
+    [
+     "Order service sabko *ek-ek* karke call karti hai.",
+     3.7,
+     "Order service sabko EK-EK karke call karti hai."
+    ],
+    [
+     "Payment, stock, SMS, email...",
+     2.1,
+     "[counting, a bit tired] Payment... stock... S M S... email..."
+    ],
+    [
+     "aur tum? Bas *spinner* dekhte raho.",
+     2.3,
+     "[bored, sighs] aur tum? Bas SPINNER dekhte raho."
+    ]
+   ],
+   "sfx": [
+    [
+     0.1,
+     "phone tap click",
+     0.3,
+     -16
+    ],
+    [
+     2.3,
+     "descending airy pull-back whoosh, no bass",
+     0.9,
+     -20
+    ],
+    [
+     6.3,
+     "soft data swish",
+     0.4,
+     -24
+    ],
+    [
+     7.0,
+     "slow ticking clock",
+     3.0,
+     -22
+    ]
+   ]
+  },
+  {
+   "id": "crash",
+   "title": "Sab gir gaya",
+   "accent": "#ff6b81",
+   "cues": [
+    [
+     "Phir email server *so* gaya.",
+     2.6,
+     "[uneasy] [heartbeat] Phir email server SO gaya."
+    ],
+    [
+     "Ek email ki wajah se *poora order* gira.",
+     3.3,
+     "[panicked] Ek email ki wajah se... POORA ORDER gira!"
+    ],
+    [
+     "Ise kehte hain *tight coupling*.",
+     2.1,
+     "[deflated, quiet] Ise kehte hain TIGHT COUPLING."
+    ]
+   ],
+   "sfx": [
+    [
+     0.3,
+     "dull soft error buzz",
+     0.5,
+     -18
+    ],
+    [
+     2.9,
+     "server power-down whirr dropping in pitch, then one heavy low impact",
+     1.6,
+     -12
+    ],
+    [
+     6.0,
+     "metal chains clank shut",
+     0.9,
+     -16
+    ]
+   ]
+  },
+  {
+   "id": "broker",
+   "title": "Message Broker",
+   "accent": "#ffc24a",
+   "cues": [
+    [
+     "Entry: *Message Broker*. Beech ka post office.",
+     3.0,
+     "[brightening, heroic] Entry... MESSAGE BROKER. Beech ka post office."
+    ],
+    [
+     "Chitthi *daalo*, aur aage badho.",
+     2.3,
+     "Chitthi DAALO, aur aage badho."
+    ],
+    [
+     "Email so raha hai? Message *wait* karega.",
+     3.3,
+     "Email so raha hai? Message WAIT karega."
+    ],
+    [
+     "Utha, aur saara kaam *nipta* diya.",
+     3.1,
+     "[pleased] [bell ringing] Utha, aur saara kaam NIPTA diya."
+    ]
+   ],
+   "sfx": [
+    [
+     0.1,
+     "cinematic whoosh down then bright warm impact",
+     1.2,
+     -14
+    ],
+    [
+     3.1,
+     "bright cheerful pop",
+     0.4,
+     -18
+    ],
+    [
+     5.7,
+     "soft snoring, comic",
+     1.5,
+     -26
+    ],
+    [
+     8.6,
+     "fast rising chime cascade",
+     1.2,
+     -16
+    ]
+   ]
+  },
+  {
+   "id": "why",
+   "title": "3 superpowers",
+   "accent": "#3ddc97",
+   "cues": [
+    [
+     "*Decoupling*: koi kisi pe atka nahi.",
+     3.5,
+     "[confident] Number one. DECOUPLING... koi kisi pe atka nahi."
+    ],
+    [
+     "*Buffer*: traffic ka toofan line mein.",
+     2.6,
+     "BUFFER... traffic ka toofan, line mein."
+    ],
+    [
+     "*Fan-out*: ek event, kai teams.",
+     2.0,
+     "[excited] FAN OUT... ek event, kai teams."
+    ]
+   ],
+   "sfx": [
+    [
+     0.9,
+     "chain snapping apart",
+     0.6,
+     -18
+    ],
+    [
+     3.7,
+     "tense rising crowd rush with a low drone, no voices",
+     2.0,
+     -20
+    ],
+    [
+     6.5,
+     "triple laser split zap",
+     0.7,
+     -18
+    ]
+   ]
+  },
+  {
+   "id": "sqs",
+   "title": "Amazon SQS",
+   "accent": "#ffc24a",
+   "cues": [
+    [
+     "Ab teen khiladi. Pehla: *Amazon SQS*.",
+     3.8,
+     "[announcer] [drum roll] Ab teen khiladi. Pehla... Amazon S Q S."
+    ],
+    [
+     "Worker message le, kaam kare, phir *delete*.",
+     3.0,
+     "Worker message le, kaam kare, phir DELETE."
+    ],
+    [
+     "Server AWS sambhale. Max *14 din* storage.",
+     3.7,
+     "Server A W S sambhale. Max CHAUDAH din storage."
+    ],
+    [
+     "Sabko copy chahiye? Aage *SNS* lagao.",
+     3.3,
+     "Sabko copy chahiye? Aage S N S lagao."
+    ]
+   ],
+   "sfx": [
+    [
+     0.0,
+     "smooth lateral swing whoosh",
+     0.7,
+     -20
+    ],
+    [
+     3.6,
+     "conveyor belt hum",
+     2.5,
+     -28
+    ],
+    [
+     4.4,
+     "paper shredder zip, short",
+     0.5,
+     -18
+    ],
+    [
+     11.4,
+     "triple pop",
+     0.7,
+     -20
+    ]
+   ]
+  },
+  {
+   "id": "kafka",
+   "title": "Apache Kafka",
+   "accent": "#5aa9ff",
+   "cues": [
+    [
+     "Doosra: *Kafka*. Ek lambi diary, yaani *log*.",
+     2.8,
+     "[announcer] Doosra... KAFKA. Ek lambi diary, yaani LOG."
+    ],
+    [
+     "Padhne se message *delete nahi* hota.",
+     3.0,
+     "Padhne se message DELETE NAHI hota."
+    ],
+    [
+     "Har team ka *bookmark*. Peeche jao, *replay* karo.",
+     3.0,
+     "[amazed] Har team ka BOOKMARK. Peeche jao... REPLAY karo."
+    ],
+    [
+     "Ab *share groups* se queue wala kaam bhi.",
+     2.8,
+     "Aur ab SHARE GROUPS se, queue wala kaam bhi."
+    ]
+   ],
+   "sfx": [
+    [
+     0.0,
+     "smooth lateral swing whoosh",
+     0.7,
+     -20
+    ],
+    [
+     0.3,
+     "fast paper tiles clattering into place",
+     1.4,
+     -20
+    ],
+    [
+     7.3,
+     "tape rewind scrub",
+     1.4,
+     -16
+    ],
+    [
+     9.2,
+     "quick triple click",
+     0.6,
+     -22
+    ]
+   ]
+  },
+  {
+   "id": "pulsar",
+   "title": "Apache Pulsar",
+   "accent": "#b49bff",
+   "cues": [
+    [
+     "Teesra: *Pulsar*. Iska twist? Do manzil.",
+     2.6,
+     "[announcer] Teesra... PULSAR. Iska twist? Do manzil."
+    ],
+    [
+     "Upar *brokers*, jo data nahi rakhte.",
+     2.8,
+     "Upar BROKERS, jo data nahi rakhte."
+    ],
+    [
+     "Neeche *BookKeeper*, asli godown.",
+     2.3,
+     "Neeche BOOK KEEPER, asli godown."
+    ],
+    [
+     "Broker gira? Doosra sambhale. Data *safe*.",
+     3.6,
+     "[tense] Broker gira? [short pause] [relieved] Doosra sambhale. Data SAFE."
+    ],
+    [
+     "Queue bhi, stream bhi, kai teams saath.",
+     2.0,
+     "Queue bhi, stream bhi... kai teams saath."
+    ]
+   ],
+   "sfx": [
+    [
+     0.0,
+     "descending airy pull-back whoosh",
+     0.8,
+     -20
+    ],
+    [
+     7.85,
+     "electric power-down and glass burst",
+     1.0,
+     -14
+    ],
+    [
+     8.8,
+     "magnetic snap connect then soft success chime",
+     0.9,
+     -16
+    ]
+   ]
+  },
+  {
+   "id": "verdict",
+   "title": "Save this",
+   "accent": "#ffc24a",
+   "cues": [
+    [
+     "Kaunsa chunein? Ye card *SAVE* karo.",
+     2.3,
+     "[friendly, direct] Kaunsa chunein? Ye card SAVE karo."
+    ],
+    [
+     "Simple kaam, zero server: *SQS*.",
+     2.6,
+     "Simple kaam, zero server... S Q S."
+    ],
+    [
+     "Replay aur bada stream: *Kafka*.",
+     2.1,
+     "Replay aur bada stream... KAFKA."
+    ],
+    [
+     "Kai teams, kai regions: *Pulsar*.",
+     2.0,
+     "Kai teams, kai regions... PULSAR."
+    ]
+   ],
+   "sfx": [
+    [
+     0.2,
+     "crisp card slide and bookmark click",
+     0.6,
+     -16
+    ],
+    [
+     2.4,
+     "bright cheerful pop",
+     0.3,
+     -20
+    ],
+    [
+     5.0,
+     "bright cheerful pop",
+     0.3,
+     -20
+    ],
+    [
+     7.1,
+     "bright cheerful pop",
+     0.3,
+     -20
+    ]
+   ]
+  },
+  {
+   "id": "cliff",
+   "title": "",
+   "accent": "#ff6b81",
+   "cues": [
+    [
+     "Par ruko... wahi payment *do baar* aa gaya toh?",
+     3.3,
+     "[whispering, suspense] Par ruko... wahi payment DO BAAR aa gaya toh?"
+    ],
+    [
+     "Paise do baar *katenge*?",
+     2.4,
+     "[heartbeat] Paise do baar KATENGE?"
+    ],
+    [
+     "Jawab next reel mein. *Follow* karo!",
+     2.3,
+     "[smiling, energetic] Jawab next reel mein. FOLLOW karo!"
+    ]
+   ],
+   "sfx": [
+    [
+     1.4,
+     "coin drop clink",
+     0.4,
+     -16
+    ],
+    [
+     2.65,
+     "coin drop clink",
+     0.4,
+     -14
+    ],
+    [
+     2.75,
+     "alarm sting then glass crack",
+     1.0,
+     -12
+    ],
+    [
+     6.0,
+     "single cute bubble pop",
+     0.4,
+     -18
+    ]
+   ]
+  }
+ ]
+}

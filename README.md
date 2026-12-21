@@ -46,6 +46,23 @@ If you change a cue's seconds, the animation timings in `flights.ts` and `World.
 
 Subtitles are burned into the video (kinetic, word by word). `npm run subtitles` also gives a normal SRT for CapCut and a dubbing script with the seconds per line. The SRT follows the same `script.json` the video uses.
 
+## Additional composition: message broker
+
+The separate Message Broker story lives under `src/message-broker/`, with its
+scene helpers, script, documentation, and audio files kept in that namespace.
+Its fonts and supplied preview are under `public/message-broker/`; subtitle
+generation is isolated in `scripts/message-broker/`. Nothing in the original
+Internet Journey reel is replaced.
+
+Run `npm run studio` and select `MessageBroker` (60 fps) or
+`MessageBrokerPreview` (30 fps). Dedicated commands:
+
+```sh
+npm run subtitles:message-broker
+npm run render:message-broker:preview
+npm run render:message-broker:master
+```
+
 ## Generate voiceover audio
 
 The standalone ElevenLabs script reads a plain-text voiceover from `Audio-generation/reelscript/` and saves an MP3 with the same base filename in `Audio-generation/generatedAudio/`.

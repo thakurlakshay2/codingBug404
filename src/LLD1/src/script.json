@@ -1,0 +1,662 @@
+{
+ "topic": "LLD Interview",
+ "signature": "dup",
+ "lens": {
+  "vignette": 0.42,
+  "grain": 0.05
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "title": "",
+   "accent": "#ffc24a",
+   "bed": "hook",
+   "cues": [
+    [
+     "Interview: *EV charging station* design karo.",
+     3.25,
+     "[curious] Interview: EV charging station design karo."
+    ],
+    [
+     "Seedha class nahi. *4 patterns* bolo. Chautha *trap* hai.",
+     5.2,
+     "[low, teasing] Seedha class nahi. FOUR patterns bolo. Chautha - TRAP hai."
+    ]
+   ],
+   "events": [
+    {
+     "id": "cable.drop",
+     "at": 0.3,
+     "dur": 0.5,
+     "sound": "obj.pop",
+     "what": "three plug cables swing down from the charger",
+     "pan": 0
+    },
+    {
+     "id": "plugs",
+     "at": 1.6,
+     "dur": 1.6,
+     "sound": "pkt.fly",
+     "what": "three unknown plug types (CCS2, Type 2, GB/T) float up around the charger",
+     "pan": 0.2
+    },
+    {
+     "id": "locked.pulse",
+     "at": "w:trap-0.4",
+     "dur": 0.6,
+     "sound": "ui.warn",
+     "what": "the fourth slot in the progress bar flashes red with a question mark",
+     "pan": 0
+    },
+    {
+     "id": "hook.riser",
+     "at": "w:patterns-0.2",
+     "dur": 1.1,
+     "sound": "trans.riser",
+     "what": "tension builds before the first pattern",
+     "pan": 0
+    }
+   ]
+  },
+  {
+   "id": "fac",
+   "title": "Factory",
+   "accent": "#5aa9ff",
+   "bed": "calm",
+   "cues": [
+    [
+     "Pattern 1: kaunsa *plug*? CCS2 ya Type 2?",
+     4.45,
+     "Pattern one: kaunsa PLUG? C C S two ya Type two?"
+    ],
+    [
+     "Har type pe *if-else*? Interview khatam.",
+     3.75,
+     "[deadpan] Har type pe IF-ELSE? Interview khatam."
+    ],
+    [
+     "Bolo *Factory*: type do, *connector* lo.",
+     3.05,
+     "[confident] Bolo FACTORY: type do, CONNECTOR lo."
+    ]
+   ],
+   "events": [
+    {
+     "id": "cam.fac",
+     "at": 0,
+     "dur": 1.2,
+     "sound": "cam.swing",
+     "what": "camera swings to frame the charger and the factory",
+     "pan": 0
+    },
+    {
+     "id": "factory.pop",
+     "at": -0.2,
+     "dur": 0.5,
+     "sound": "obj.pop",
+     "what": "the factory machine springs into view",
+     "pan": -0.3
+    },
+    {
+     "id": "car.req",
+     "at": "w:plug",
+     "dur": 1.5,
+     "sound": "pkt.fly",
+     "what": "request packet CCS2 flies charger to factory",
+     "pan": -0.2
+    },
+    {
+     "id": "fac.work",
+     "at": "c:2",
+     "dur": 1,
+     "sound": "fx.work",
+     "what": "factory gears whir while the if-else jungle is dismissed",
+     "pan": -0.3
+    },
+    {
+     "id": "conn.out",
+     "at": "w:type-0.2",
+     "dur": 1.6,
+     "sound": "pkt.answer",
+     "what": "a green finished connector flies factory to charger",
+     "pan": 0.2
+    },
+    {
+     "id": "conn.land",
+     "at": "w:lo",
+     "dur": 0.25,
+     "sound": "pkt.success",
+     "what": "connector clicks into the charger",
+     "pan": 0.1
+    },
+    {
+     "id": "code.fac",
+     "at": "w:connector",
+     "dur": 0.3,
+     "sound": "ui.tick",
+     "what": "one line of code appears under the factory",
+     "pan": 0
+    },
+    {
+     "id": "fac.stop",
+     "at": "w:Interview",
+     "dur": 0.8,
+     "sound": "fx.work",
+     "what": "the factory gear stutters and stops: the if-else jungle ends the interview",
+     "pan": -0.3
+    }
+   ]
+  },
+  {
+   "id": "pay",
+   "title": "Strategy",
+   "accent": "#3ddc97",
+   "bed": "calm",
+   "cues": [
+    [
+     "Pattern 2: payment. *UPI*, card, wallet.",
+     2.8,
+     "Pattern two: payment. U P I, card, wallet."
+    ],
+    [
+     "Naya method aaye, code *chhedna* pade? Nahi.",
+     2.55,
+     "[annoyed] Naya method aaye, code CHHEDNA pade? Nahi."
+    ],
+    [
+     "Bolo *Strategy*: payment *swappable* hai.",
+     2.8,
+     "[confident] Bolo STRATEGY: payment SWAPPABLE hai."
+    ]
+   ],
+   "events": [
+    {
+     "id": "cam.pay",
+     "at": 0,
+     "dur": 1.2,
+     "sound": "cam.pull",
+     "what": "camera glides back to the charger, payment dock on its top",
+     "pan": 0
+    },
+    {
+     "id": "pay.upi",
+     "at": "w:UPI",
+     "dur": 0.9,
+     "sound": "ui.swap",
+     "what": "UPI chip slides into the charger's payment slot",
+     "pan": -0.2
+    },
+    {
+     "id": "pay.card",
+     "at": "w:card,",
+     "dur": 0.9,
+     "sound": "ui.swap",
+     "what": "UPI pops out, card chip slides in",
+     "pan": 0
+    },
+    {
+     "id": "pay.wallet",
+     "at": "w:wallet,",
+     "dur": 0.9,
+     "sound": "ui.swap",
+     "what": "card pops out, wallet chip slides in",
+     "pan": 0.2
+    },
+    {
+     "id": "pay.bad",
+     "at": "w:chhedna",
+     "dur": 0.7,
+     "sound": "ui.warn",
+     "what": "the slot flashes red: one more if-else would be needed",
+     "pan": 0
+    },
+    {
+     "id": "pay.swap",
+     "at": "w:swappable",
+     "dur": 1,
+     "sound": "ui.swap",
+     "what": "all three chips orbit and swap in and out freely",
+     "pan": 0
+    },
+    {
+     "id": "code.pay",
+     "at": "w:swappable+0.3",
+     "dur": 0.3,
+     "sound": "ui.tick",
+     "what": "one line of code appears under the charger",
+     "pan": 0
+    },
+    {
+     "id": "pay.glow",
+     "at": "w:Strategy+0.3",
+     "dur": 0.8,
+     "sound": "fx.work",
+     "what": "the charger glows: one slot, any payment module fits",
+     "pan": 0
+    }
+   ]
+  },
+  {
+   "id": "obs",
+   "title": "Observer",
+   "accent": "#b49bff",
+   "bed": "calm",
+   "cues": [
+    [
+     "Pattern 3: charge *full*. User ko kaun batayega?",
+     3.75,
+     "Pattern three: charge FULL. User ko kaun batayega?"
+    ],
+    [
+     "App, SMS, WhatsApp... alag call? Code *jam*.",
+     3.6,
+     "[tired] App, S M S, WhatsApp... alag call? Code JAM."
+    ],
+    [
+     "Bolo *Observer*: ek *event*, sab *sun* lete hain.",
+     4.2,
+     "[confident] Bolo OBSERVER: ek EVENT, sab SUN lete hain."
+    ],
+    [
+     "Teen down. Ab *chautha*.",
+     1.6,
+     "[lower, serious] Teen down. Ab CHAUTHA."
+    ]
+   ],
+   "events": [
+    {
+     "id": "cam.obs",
+     "at": 0,
+     "dur": 1.2,
+     "sound": "cam.swing",
+     "what": "camera crosses to the notifier tower",
+     "pan": 0
+    },
+    {
+     "id": "notifier.pop",
+     "at": -0.2,
+     "dur": 0.5,
+     "sound": "obj.pop",
+     "what": "the notifier bell tower and three receivers spring in",
+     "pan": 0.4
+    },
+    {
+     "id": "full",
+     "at": "w:full+0.45",
+     "dur": 0.8,
+     "sound": "fx.success",
+     "what": "charger flashes green, battery full",
+     "pan": -0.3,
+     "level": -16
+    },
+    {
+     "id": "ping.1",
+     "at": "w:App,",
+     "dur": 0.5,
+     "sound": "obj.pop",
+     "what": "app receiver lights up",
+     "pan": 0.2
+    },
+    {
+     "id": "ping.2",
+     "at": "w:SMS,",
+     "dur": 0.5,
+     "sound": "obj.pop",
+     "what": "SMS receiver lights up",
+     "pan": 0.4
+    },
+    {
+     "id": "ping.3",
+     "at": "w:WhatsApp...",
+     "dur": 0.5,
+     "sound": "obj.pop",
+     "what": "WhatsApp receiver lights up",
+     "pan": 0.6
+    },
+    {
+     "id": "tangle",
+     "at": "w:jam",
+     "dur": 0.8,
+     "sound": "ui.warn",
+     "what": "three direct wires tangle and flicker red",
+     "pan": 0
+    },
+    {
+     "id": "notify",
+     "at": "w:ek",
+     "dur": 0.28,
+     "sound": "fx.bell",
+     "what": "bell rings, one pulse fans out to all three receivers",
+     "pan": 0.2
+    },
+    {
+     "id": "sub.1",
+     "at": "w:ek+0.45",
+     "dur": 1.3,
+     "sound": "pkt.fly",
+     "what": "pulse flies tower to app receiver",
+     "pan": 0.2
+    },
+    {
+     "id": "sub.2",
+     "at": "w:ek+0.55",
+     "dur": 1.3,
+     "sound": "pkt.fly",
+     "what": "pulse flies tower to SMS receiver",
+     "pan": 0.4
+    },
+    {
+     "id": "sub.3",
+     "at": "w:ek+0.65",
+     "dur": 1.3,
+     "sound": "pkt.fly",
+     "what": "pulse flies tower to WhatsApp receiver",
+     "pan": 0.6
+    },
+    {
+     "id": "code.obs",
+     "at": "w:sun",
+     "dur": 0.3,
+     "sound": "ui.tick",
+     "what": "one line of code appears under the tower",
+     "pan": 0
+    }
+   ]
+  },
+  {
+   "id": "trap",
+   "title": "Singleton",
+   "accent": "#ffc24a",
+   "bed": "tense",
+   "cues": [
+    [
+     "Pattern 4: *Singleton*. Poore network mein ek *PriceManager*.",
+     4.45,
+     "[low] Pattern four: SINGLETON. Poore network mein EK PriceManager."
+    ],
+    [
+     "Easy lagta hai? Yahin log *fail* hote hain.",
+     3.5,
+     "[ominous] Easy lagta hai? Yahin log FAIL hote hain."
+    ]
+   ],
+   "events": [
+    {
+     "id": "cam.core",
+     "at": 0,
+     "dur": 1.4,
+     "sound": "cam.push",
+     "what": "camera pushes in on the lone crystal at the end of the corridor",
+     "pan": 0
+    },
+    {
+     "id": "core.pop",
+     "at": 0.15,
+     "dur": 0.6,
+     "sound": "obj.pop.big",
+     "what": "the single golden crystal appears",
+     "pan": -0.3
+    },
+    {
+     "id": "code.core",
+     "at": "w:PriceManager+0.2",
+     "dur": 0.3,
+     "sound": "ui.tick",
+     "what": "one line of code appears under the crystal",
+     "pan": 0
+    },
+    {
+     "id": "core.glint",
+     "at": "c:2",
+     "dur": 0.6,
+     "sound": "fx.work",
+     "what": "a bright glint runs across the lone crystal: it looks perfect",
+     "pan": 0.1
+    },
+    {
+     "id": "core.warn",
+     "at": "w:fail",
+     "dur": 0.5,
+     "sound": "fx.ring",
+     "what": "the crystal flickers red once: something is wrong",
+     "pan": 0
+    }
+   ]
+  },
+  {
+   "id": "race",
+   "title": "Singleton",
+   "accent": "#ff6b81",
+   "bed": "tense",
+   "cues": [
+    [
+     "Do *threads* ek saath *getInstance()* bulate hain.",
+     2.55,
+     "[quick, tense] Do THREADS ek saath get instance bulate hain."
+    ],
+    [
+     "Dono ko *null* dikha. Dono ne naya bana diya!",
+     4,
+     "[urgent] Dono ko NULL dikha. Dono ne naya bana diya!"
+    ],
+    [
+     "Ek sach, ab do. *Race condition*.",
+     3.4,
+     "[stunned] Ek sach... ab DO. RACE condition."
+    ]
+   ],
+   "events": [
+    {
+     "id": "thread.a",
+     "at": "w:threads",
+     "dur": 1.4,
+     "sound": "pkt.fly",
+     "what": "amber Thread A flies toward the crystal",
+     "pan": -0.4
+    },
+    {
+     "id": "thread.b",
+     "at": "w:threads+0.16",
+     "dur": 1.24,
+     "sound": "pkt.fly",
+     "what": "blue Thread B flies toward the crystal at the same moment",
+     "pan": 0.4
+    },
+    {
+     "id": "both.null",
+     "at": "c:2",
+     "dur": 0.5,
+     "sound": "ui.warn",
+     "what": "both threads freeze at the crystal, both read null",
+     "pan": 0
+    },
+    {
+     "id": "dup",
+     "at": "w:diya!",
+     "dur": 0.9,
+     "sound": "fx.crack",
+     "what": "a second crystal splits out of the first, both crack red, screen flashes",
+     "pan": 0.1,
+     "level": -10,
+     "hush": true
+    },
+    {
+     "id": "race.tag",
+     "at": "w:race+0.2",
+     "dur": 0.3,
+     "sound": "ui.tick",
+     "what": "the name RACE CONDITION is stamped on screen",
+     "pan": 0
+    }
+   ]
+  },
+  {
+   "id": "fix",
+   "title": "Singleton",
+   "accent": "#3ddc97",
+   "bed": "bright",
+   "cues": [
+    [
+     "Fix: *lock*, *eager init*, ya *holder*.",
+     3.75,
+     "[relieved] Fix: LOCK, EAGER init, ya HOLDER."
+    ],
+    [
+     "Interview mein *trade-off* bolo, tum pass.",
+     4.7,
+     "[warm] Interview mein TRADE-OFF bolo, tum PASS."
+    ]
+   ],
+   "events": [
+    {
+     "id": "cam.fix",
+     "at": 0,
+     "dur": 1,
+     "sound": "cam.pull",
+     "what": "camera eases back and steadies on the crystal",
+     "pan": 0
+    },
+    {
+     "id": "lock",
+     "at": "w:Fix+0.1",
+     "dur": 1.2,
+     "sound": "fx.lock",
+     "what": "a green padlock snaps shut around the crystal, the extra crystal dissolves",
+     "pan": 0,
+     "level": -20
+    },
+    {
+     "id": "thread.c",
+     "at": "w:eager",
+     "dur": 1.3,
+     "sound": "pkt.secure",
+     "what": "blue thread waits then passes through the lock, one crystal remains",
+     "pan": 0.3
+    },
+    {
+     "id": "fixed",
+     "at": "w:pass",
+     "dur": 1.4,
+     "sound": "fx.success",
+     "what": "the lone crystal glows green, the corridor is calm",
+     "pan": 0,
+     "hush": true
+    },
+    {
+     "id": "fix.glint",
+     "at": "w:trade-off",
+     "dur": 0.8,
+     "sound": "fx.work",
+     "what": "the single crystal pulses green: the trade-off is the answer",
+     "pan": 0
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "title": "",
+   "accent": "#ffc24a",
+   "bed": "outro",
+   "cues": [
+    [
+     "Ab charging station bole: *pattern* bolna.",
+     2.8,
+     "[warm] Ab charging station bole: PATTERN bolna."
+    ],
+    [
+     "Ye sab interview mein *poochte* hain.",
+     2.1,
+     "[friendly] Ye sab interview mein POOCHTE hain."
+    ],
+    [
+     "Poori list chahiye? *Comment* karo *LLD*.",
+     3.4,
+     "[friendly, smiling] Poori list chahiye? COMMENT karo... L L D."
+    ]
+   ],
+   "events": [
+    {
+     "id": "cam.outro",
+     "at": 0,
+     "dur": 1.4,
+     "sound": "cam.pull",
+     "what": "slow wide settle on the whole corridor",
+     "pan": 0
+    },
+    {
+     "id": "pill.1",
+     "at": "c:2+0.05",
+     "dur": 0.3,
+     "sound": "ui.bubble",
+     "what": "Factory pill pops",
+     "pan": -0.45
+    },
+    {
+     "id": "pill.2",
+     "at": "c:2+0.16",
+     "dur": 0.3,
+     "sound": "ui.bubble",
+     "what": "Abstract Factory pill pops",
+     "pan": -0.3
+    },
+    {
+     "id": "pill.3",
+     "at": "c:2+0.27",
+     "dur": 0.3,
+     "sound": "ui.bubble",
+     "what": "Builder pill pops",
+     "pan": -0.15
+    },
+    {
+     "id": "pill.4",
+     "at": "c:2+0.38",
+     "dur": 0.3,
+     "sound": "ui.bubble",
+     "what": "Singleton pill pops",
+     "pan": 0
+    },
+    {
+     "id": "pill.5",
+     "at": "c:2+0.49",
+     "dur": 0.3,
+     "sound": "ui.bubble",
+     "what": "Strategy pill pops",
+     "pan": 0.15
+    },
+    {
+     "id": "pill.6",
+     "at": "c:2+0.60",
+     "dur": 0.3,
+     "sound": "ui.bubble",
+     "what": "Observer pill pops",
+     "pan": 0.3
+    },
+    {
+     "id": "pill.7",
+     "at": "c:2+0.71",
+     "dur": 0.3,
+     "sound": "ui.bubble",
+     "what": "Decorator pill pops",
+     "pan": 0.4
+    },
+    {
+     "id": "pill.8",
+     "at": "c:2+0.82",
+     "dur": 0.3,
+     "sound": "ui.bubble",
+     "what": "Adapter pill pops",
+     "pan": 0.45
+    },
+    {
+     "id": "cta.pop",
+     "at": "c:3+0.5",
+     "dur": 0.5,
+     "sound": "fx.success",
+     "what": "COMMENT LLD badge pops in",
+     "pan": 0,
+     "level": -18
+    }
+   ]
+  }
+ ]
+}
