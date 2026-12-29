@@ -1,0 +1,8 @@
+# FACTS (as of 20-21 Dec 2026; story developing). Tags: Reported = news/PTI, Police = said by Pune Police, Analysis = opinion
+- Fraud window 14-17 Dec 2026 (Police). Bank detected 18 Dec, FIR early 19 Dec at Pune Cyber Police Station on the bank's CGM (IT) complaint (Reported: Tribune/PTI, Business Standard).
+- Rs 92,54,71,502 (about Rs 92.54 cr), 1,113 transactions, beneficiary accounts in 57 banks (Reported: Tribune/PTI, Free Press Journal). CONFLICT: some outlets say "about 1,100 accounts" / "57 accounts"; 57 is banks.
+- Police: maker-checker system and OTP facility "tampered with"; maker/checker administrative roles altered (Police via PTI/Tribune/dtnext/Business Standard). Exact entry path NOT known. Reported suspicion: MahaPay corporate portal servers (IANS/Outlook, not confirmed).
+- Targets (Police): BCCI (Rs 3.5 cr per police, Rs 3.92 cr per BCCI statement) and Mukhyamantri Gram Sadak Yojana (Rs 88 cr per police; Rs 86.14 cr credited back per Rural Development Dept). CONFLICT: 2 vs 3 corporate accounts (Outlook adds Sumit Facilities). Gap 92.54 vs 90.06 cr restored is unexplained in sources: not asserted.
+- Bank credited back the amounts (BCCI statement 20 Dec; Rural Dev Secretary via PTI). About Rs 17 cr "frozen or recovered" (Reported, Indian Express via secondary outlets; ambiguous wording).
+- No arrests reported as of 20 Dec; a search on 21 Dec found none either (Untested beyond that).
+- Business Upturn: "an approval rule anyone with admin access can rewrite is not a second pair of eyes" = ANALYSIS, used in the lesson line as a general point, not as a police finding.

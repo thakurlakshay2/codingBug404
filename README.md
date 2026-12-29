@@ -63,6 +63,17 @@ npm run render:message-broker:preview
 npm run render:message-broker:master
 ```
 
+## Additional composition: Maharashtra Hack
+
+The Bank of Maharashtra story is isolated under `src/maharashtra-hack/`, with
+its creative notes in `src/maharashtra-hack/docs/`. Select `MaharashtraHack`
+(60 fps) or `MaharashtraHackPreview` (30 fps) in Remotion Studio. To render a
+preview:
+
+```sh
+npx remotion render src/index.ts MaharashtraHackPreview out/maharashtra-hack-preview.mp4 --scale=0.5 --gl=angle
+```
+
 ## Generate voiceover audio
 
 The standalone ElevenLabs script reads a plain-text voiceover from `Audio-generation/reelscript/` and saves an MP3 with the same base filename in `Audio-generation/generatedAudio/`.

@@ -31,6 +31,14 @@ import {
   W as MESSAGE_BROKER_W,
   framesFor as messageBrokerFramesFor,
 } from "./message-broker/timeline";
+import { Journey as MaharashtraHackJourney } from "./maharashtra-hack/Journey";
+import {
+  FPS as MAHARASHTRA_HACK_FPS,
+  H as MAHARASHTRA_HACK_H,
+  PREVIEW_FPS as MAHARASHTRA_HACK_PREVIEW_FPS,
+  W as MAHARASHTRA_HACK_W,
+  framesFor as maharashtraHackFramesFor,
+} from "./maharashtra-hack/timeline";
 import {
   PREVIEW_FPS,
   framesFor,
@@ -109,6 +117,22 @@ export const RemotionRoot: React.FC = () => (
       fps={MESSAGE_BROKER_FPS}
       width={1080}
       height={1920}
+    />
+    <Composition
+      id="MaharashtraHack"
+      component={MaharashtraHackJourney}
+      durationInFrames={maharashtraHackFramesFor(MAHARASHTRA_HACK_FPS)}
+      fps={MAHARASHTRA_HACK_FPS}
+      width={MAHARASHTRA_HACK_W}
+      height={MAHARASHTRA_HACK_H}
+    />
+    <Composition
+      id="MaharashtraHackPreview"
+      component={MaharashtraHackJourney}
+      durationInFrames={maharashtraHackFramesFor(MAHARASHTRA_HACK_PREVIEW_FPS)}
+      fps={MAHARASHTRA_HACK_PREVIEW_FPS}
+      width={MAHARASHTRA_HACK_W}
+      height={MAHARASHTRA_HACK_H}
     />
   </>
 );

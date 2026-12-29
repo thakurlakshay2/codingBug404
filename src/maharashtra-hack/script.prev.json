@@ -1,0 +1,104 @@
+{
+  "topic": "Maker-checker fail",
+  "signature": "checker.flip",
+  "lens": {"vignette":0.42,"grain":0.05},
+  "beats": [
+    {"id": "hook", "title": "", "accent": "#ffc24a", "bed": "hook",
+      "cues": [
+        ["Police ke mutabik, *chaar din* mein *92 crore* nikle.",4.8,"[serious] Police ke mutabik... chaar din mein, ninety-two crore nikal gaye."],
+        ["Par har payment ke liye *do log* ki approval thi.",3.85,"Par har payment ke liye... DO log ki approval thi."],
+        ["Phir bhi *taala* khul gaya. Kaise?",2.45,"[curious] Phir bhi... taala khul gaya. Kaise?"]
+      ],
+      "events": [
+        {"id":"count","at":0.3,"dur":2.4,"sound":"ui.typing","what":"Rs figure counts up to 92.54 crore at the top","pan":0},
+        {"id":"drain","at":"w:nikle-0.4","dur":1.6,"sound":"pkt.fly","what":"gold money slabs lift off the vault and stream up and away","pan":0,"level":-20},
+        {"id":"maker.pop","at":"c:2","dur":0.5,"sound":"obj.pop","what":"MAKER figure springs up at the left of the vault","pan":-0.4},
+        {"id":"checker.pop","at":"c:2+0.7","dur":0.5,"sound":"obj.pop","what":"CHECKER figure springs up at the right of the vault","pan":0.4},
+        {"id":"hook.riser","at":"w:kaise-0.9","dur":0.9,"sound":"trans.riser","what":"the question hangs, tension before the case file opens","pan":0}
+      ]},
+    {"id": "scale", "title": "Kitna gaya?", "accent": "#ff6b81", "bed": "tense",
+      "cues": [
+        ["*14 se 17 Dec*: *1,113* transfers, *57 banks* mein.",5.9,"Chauda se satrah December... ek hazaar ek sau terah transfers... pachpan banks mein."],
+        ["Police: nishane par *BCCI* aur *sadak yojana* ke accounts.",5.05,"[serious] Police: nishane par... BCCI aur sadak yojana ke accounts."]
+      ],
+      "events": [
+        {"id":"cam.scale","at":0,"dur":1.4,"sound":"cam.pull","what":"camera pulls back from the vault to show the ring of bank dots","pan":0},
+        {"id":"scatter","at":"c:1+1.4","dur":2.2,"sound":"pkt.fly","what":"about 28 small red packets fly from the vault to dots around the ring","pan":0.2},
+        {"id":"scatter.land","at":"c:1+3.6","dur":0.4,"sound":"pkt.land","what":"the packets land on the outside bank dots","pan":0.3,"level":-24},
+        {"id":"targets","at":"w:BCCI-0.1","dur":1.2,"sound":"fx.ring","what":"two outer dots flash amber: the two named client accounts","pan":0.1}
+      ]},
+    {"id": "mc", "title": "Maker-checker kya hai?", "accent": "#b49bff", "bed": "calm",
+      "cues": [
+        ["*Maker* payment banata hai. *Checker* usse *approve* karta hai.",5.3,"MAKER payment banata hai... CHECKER usse approve karta hai."],
+        ["Dono alag log. Ek akela paisa nahi nikal sakta.",4.55,"Dono alag log. Ek akela... paisa nahi nikal sakta."]
+      ],
+      "events": [
+        {"id":"cam.mc","at":0,"dur":1.3,"sound":"cam.push","what":"camera glides in to frame maker and checker side by side","pan":0},
+        {"id":"mk.pay","at":"w:Maker","dur":1.5,"sound":"pkt.fly","what":"sample payment slip flies from the maker to the checker","pan":0,"level":-22},
+        {"id":"ck.ok","at":"w:approve+0.1","dur":0.6,"sound":"pkt.success","what":"green ring at the checker: approved","pan":0.3},
+        {"id":"two.glow","at":"c:2","dur":1.3,"sound":"ui.tick","what":"maker and checker glow together: two keys, two people","pan":0}
+      ]},
+    {"id": "otp", "title": "OTP kyun?", "accent": "#ffc24a", "bed": "calm",
+      "cues": [
+        ["Upar se *OTP*: ek baar chalne wala code.",3.6,"Upar se OTP... ek baar chalne wala code."],
+        ["Matlab sahi insaan hi *confirm* kar raha hai.",3.6,"Matlab... sahi insaan hi confirm kar raha hai."]
+      ],
+      "events": [
+        {"id":"cam.otp","at":0,"dur":1.2,"sound":"cam.swing","what":"camera swings to the OTP gate behind the vault","pan":0},
+        {"id":"otp.pop","at":-0.2,"dur":0.5,"sound":"obj.pop","what":"amber OTP gate rises behind the vault","pan":0},
+        {"id":"otp.in","at":"w:OTP+0.2","dur":1.4,"sound":"pkt.fly","what":"approved payment flies from the checker to the OTP gate","pan":0.1,"level":-22},
+        {"id":"otp.out","at":"w:confirm-0.3","dur":1.3,"sound":"pkt.secure","what":"OTP gate passes it on to the vault","pan":0},
+        {"id":"vault.open","at":"w:confirm+0.9","dur":0.9,"sound":"fx.lock","what":"vault door ring turns and the slabs light up","pan":0}
+      ]},
+    {"id": "break", "title": "Toot kahan gaya?", "accent": "#ff6b81", "bed": "tense",
+      "cues": [
+        ["Police: *maker-checker* aur *OTP* se chhedchhaad hui.",3.85,"[serious] Police: maker-checker aur OTP se... chhedchhaad hui."],
+        ["Agar *role* hi *badal* jaye, to do-chaabi ka matlab kya?",5.9,"[concerned] Agar ROLE hi... BADAL jaye... to do-chaabi ka matlab kya?"],
+        ["Exact tareeka *abhi jaanch* mein hai.",2.9,"Exact tareeka... abhi jaanch mein hai."]
+      ],
+      "events": [
+        {"id":"cam.break","at":0,"dur":1.2,"sound":"cam.pull","what":"camera pulls wide and tilts, the sky turns dark crimson","pan":0},
+        {"id":"atk.in","at":"c:1+0.1","dur":1.4,"sound":"pkt.fly","what":"red shard flies in from off-screen toward the checker","pan":-0.5,"level":-20},
+        {"id":"otp.crack","at":"w:OTP","dur":0.8,"sound":"ui.warn","what":"the OTP gate turns red and its two halves split apart","pan":0},
+        {"id":"checker.flip","at":"w:badal+0.1","dur":1,"sound":"fx.lock","what":"the CHECKER flips from violet to red, the key turns red, flash","pan":0.3,"level":-12,"hush":true},
+        {"id":"fk.a","at":"w:badal+1.1","dur":0.9,"sound":"pkt.fly","what":"red fake slip maker to checker","pan":-0.2,"level":-26},
+        {"id":"fk.b","at":"w:badal+1.9","dur":0.9,"sound":"pkt.fly","what":"red fake slip checker to OTP gate","pan":0.1,"level":-26},
+        {"id":"fk.c","at":"w:badal+2.7","dur":0.9,"sound":"pkt.fly","what":"red fake slip OTP gate to the vault","pan":0,"level":-26},
+        {"id":"spill","at":"c:3-0.2","dur":1.8,"sound":"pkt.fly","what":"red packets spill from the vault outward again","pan":0.2,"level":-22},
+        {"id":"unknown","at":"c:3","dur":1.6,"sound":"ui.bubble","what":"a question tag rises over the OTP gate: how exactly is still unknown","pan":0}
+      ]},
+    {"id": "after", "title": "Ab kya hua?", "accent": "#3ddc97", "bed": "calm",
+      "cues": [
+        ["Bank ne *19 Dec* ko FIR karwayi, Pune Cyber Police mein.",5.3,"Bank ne unnees December ko FIR karwayi... Pune Cyber Police mein."],
+        ["*17 crore* freeze ya recover, clients ko *wapas credit*.",6,"Report ke mutabik satrah crore freeze ya recover... clients ko paisa wapas credit."],
+        ["*20 Dec* tak koi *giraftari* report nahi.",3.85,"Bees December tak... koi giraftari report nahi."]
+      ],
+      "events": [
+        {"id":"cam.after","at":0,"dur":1.3,"sound":"cam.swing","what":"camera swings back to the front of the vault, the sky clears a little","pan":0},
+        {"id":"fir","at":"c:1+0.8","dur":0.8,"sound":"ui.press","what":"blue stamp ring pulses on the vault: the FIR","pan":0},
+        {"id":"freeze","at":"c:2+0.2","dur":1.5,"sound":"fx.ring","what":"some outer bank dots freeze icy blue","pan":0.2},
+        {"id":"refund","at":"w:wapas-0.3","dur":1.8,"sound":"pkt.success","what":"green packets fly back from the dots to the vault: credited back","pan":0,"level":-18},
+        {"id":"refund.land","at":"w:wapas+1.5","dur":0.4,"sound":"pkt.land","what":"the vault slabs return and the vault turns green again","pan":0},
+        {"id":"noarrest","at":"c:3","dur":1,"sound":"ui.tick","what":"a quiet note: no arrests reported","pan":0}
+      ]},
+    {"id": "lesson", "title": "Seekh kya hai?", "accent": "#b49bff", "bed": "calm",
+      "cues": [
+        ["*Do-chaabi* tab safe, jab *roles* alag aur locked hon.",3.85,"Do-chaabi tab safe... jab roles alag aur locked hon."],
+        ["Warna jo *roles* badal sake, wo *teesri chaabi* hai.",4.45,"Warna... jo roles badal sake... wo TEESRI chaabi hai."]
+      ],
+      "events": [
+        {"id":"cam.lesson","at":0,"dur":1.3,"sound":"cam.push","what":"camera pushes in toward the checker and the key","pan":0},
+        {"id":"seal","at":"c:1+0.6","dur":1.2,"sound":"fx.lock","what":"maker, checker and OTP rings lock green, each with its own seal","pan":0,"level":-18},
+        {"id":"third","at":"w:teesri-0.2","dur":1.4,"sound":"fx.work","what":"a third glowing key, admin, appears above the checker","pan":0.2}
+      ]},
+    {"id": "cta", "title": "", "accent": "#ffc24a", "bed": "outro",
+      "cues": [
+        ["Tumhe kya lagta hai: kamzori *system* mein thi ya *process* mein?",4.7,"[curious] Tumhe kya lagta hai... kamzori SYSTEM mein thi... ya PROCESS mein?"],
+        ["*Comment* mein batao. Agla topic?",2.3,"Comment mein batao. Agla topic?"]
+      ],
+      "events": [
+        {"id":"cam.cta","at":0,"dur":1.5,"sound":"cam.pull","what":"camera pulls wide, the world settles and calms","pan":0},
+        {"id":"pill.1","at":"c:2","dur":0.4,"sound":"ui.bubble","what":"topic pills pop in one by one","pan":0}
+      ]}
+  ]
+}
