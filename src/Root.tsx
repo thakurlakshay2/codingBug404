@@ -43,6 +43,14 @@ import {
   PREVIEW_FPS,
   framesFor,
 } from "./reel-controller-service-repo/timeline";
+import { Journey as MicrosoftOutageJourney } from "./microsoft-outage/Journey";
+import {
+  FPS as MICROSOFT_OUTAGE_FPS,
+  H as MICROSOFT_OUTAGE_H,
+  PREVIEW_FPS as MICROSOFT_OUTAGE_PREVIEW_FPS,
+  W as MICROSOFT_OUTAGE_W,
+  framesFor as microsoftOutageFramesFor,
+} from "./microsoft-outage/timeline";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -133,6 +141,22 @@ export const RemotionRoot: React.FC = () => (
       fps={MAHARASHTRA_HACK_PREVIEW_FPS}
       width={MAHARASHTRA_HACK_W}
       height={MAHARASHTRA_HACK_H}
+    />
+    <Composition
+      id="MicrosoftOutage"
+      component={MicrosoftOutageJourney}
+      durationInFrames={microsoftOutageFramesFor(MICROSOFT_OUTAGE_FPS)}
+      fps={MICROSOFT_OUTAGE_FPS}
+      width={MICROSOFT_OUTAGE_W}
+      height={MICROSOFT_OUTAGE_H}
+    />
+    <Composition
+      id="MicrosoftOutagePreview"
+      component={MicrosoftOutageJourney}
+      durationInFrames={microsoftOutageFramesFor(MICROSOFT_OUTAGE_PREVIEW_FPS)}
+      fps={MICROSOFT_OUTAGE_PREVIEW_FPS}
+      width={MICROSOFT_OUTAGE_W}
+      height={MICROSOFT_OUTAGE_H}
     />
   </>
 );

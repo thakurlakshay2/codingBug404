@@ -1,0 +1,95 @@
+1
+00:00:00,000 --> 00:00:03,110
+Microsoft ne apna hi cloud gira diya.
+
+2
+00:00:03,110 --> 00:00:05,290
+Culprit pe tum shak bhi nahi karoge.
+
+3
+00:00:05,290 --> 00:00:07,100
+Aaj detective tum ho.
+
+4
+00:00:07,100 --> 00:00:10,010
+13 December, Sunday, raat 10:50.
+
+5
+00:00:10,010 --> 00:00:12,980
+Microsoft Azure ke storage servers band hone lage.
+
+6
+00:00:12,980 --> 00:00:15,860
+Chaar suspects. Pause karo, guess karo.
+
+7
+00:00:15,860 --> 00:00:18,350
+Hacker? Cable cut? Naya update?
+
+8
+00:00:18,350 --> 00:00:20,750
+Ya khud ka security guard?
+
+9
+00:00:20,750 --> 00:00:23,200
+Hacker? Attack ka koi saboot nahi mila.
+
+10
+00:00:23,200 --> 00:00:25,240
+Cable aur update bhi wajah nahi the.
+
+11
+00:00:25,240 --> 00:00:28,600
+Microsoft ka apna security scan chal raha tha.
+
+12
+00:00:28,600 --> 00:00:31,090
+Usne ek sota hua bug jaga diya.
+
+13
+00:00:31,090 --> 00:00:34,300
+Bug Host Agent mein tha, jo server ki health dekhta hai.
+
+14
+00:00:34,300 --> 00:00:36,460
+Agent band. Server offline.
+
+15
+00:00:36,460 --> 00:00:38,460
+Scan lagbhag ek ghante mein ruk gaya.
+
+16
+00:00:38,460 --> 00:00:40,070
+Par servers wapas nahi aaye.
+
+17
+00:00:40,070 --> 00:00:44,110
+Rule tha: jab tak server verified na ho, band rahega.
+
+18
+00:00:44,110 --> 00:00:47,040
+Data ke liye sahi, par har server theek karna pada.
+
+19
+00:00:47,040 --> 00:00:49,360
+Azure ki 25 services pe asar pada.
+
+20
+00:00:49,360 --> 00:00:53,570
+Aur Monday ko IndiGo ki 287 flights cancel.
+
+21
+00:00:53,570 --> 00:00:56,980
+Poora storage wapas aane mein laga lagbhag 18.5 ghante.
+
+22
+00:00:56,980 --> 00:00:59,410
+Ab naye scans thode thode servers pe chalenge.
+
+23
+00:00:59,410 --> 00:01:02,740
+Aur bug ka pakka fix April 2027 tak.
+
+24
+00:01:02,740 --> 00:01:05,180
+Tumhara suspect kaun tha? Comment karo.

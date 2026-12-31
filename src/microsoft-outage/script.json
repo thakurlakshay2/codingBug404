@@ -1,0 +1,1225 @@
+{
+ "topic": "Azure outage: whodunit",
+ "signature": "bug.wake",
+ "lens": {
+  "vignette": 0.45,
+  "grain": 0.05
+ },
+ "voiceTake": {
+  "offset": 0,
+  "words": 177,
+  "measured": true
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "title": "",
+   "accent": "#ff6b81",
+   "bed": "hook",
+   "cues": [
+    [
+     "Microsoft ne apna hi *cloud* gira diya.",
+     3.11,
+     "[serious] Microsoft ne apna hi CLOUD... gira diya.",
+     [
+      [
+       0.08,
+       0.68
+      ],
+      [
+       0.64,
+       1
+      ],
+      [
+       0.96,
+       1.32
+      ],
+      [
+       1.28,
+       1.48
+      ],
+      [
+       1.47,
+       2.28
+      ],
+      [
+       2.24,
+       2.52
+      ],
+      [
+       2.44,
+       3.16
+      ]
+     ]
+    ],
+    [
+     "Culprit pe tum *shak* bhi nahi karoge.",
+     2.18,
+     "[mischievously] Culprit pe tum SHAK bhi nahi karoge.",
+     [
+      [
+       0,
+       0.45
+      ],
+      [
+       0.41,
+       0.61
+      ],
+      [
+       0.57,
+       0.85
+      ],
+      [
+       0.81,
+       1.09
+      ],
+      [
+       1.05,
+       1.25
+      ],
+      [
+       1.17,
+       1.41
+      ],
+      [
+       1.37,
+       2.21
+      ]
+     ]
+    ],
+    [
+     "Aaj *detective* tum ho.",
+     1.81,
+     "[short pause] Aaj DETECTIVE tum ho.",
+     [
+      [
+       0,
+       0.36
+      ],
+      [
+       0.32,
+       0.92
+      ],
+      [
+       0.88,
+       1.16
+      ],
+      [
+       1.12,
+       1.8
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    {
+     "id": "cam.open",
+     "at": 0,
+     "dur": 1.6,
+     "sound": "cam.push",
+     "what": "camera drops into the server hall"
+    },
+    {
+     "id": "crack",
+     "at": "w:gira",
+     "dur": 0.9,
+     "sound": "fx.ring",
+     "what": "red shock ring across the hall"
+    },
+    {
+     "id": "title.pop",
+     "at": "c:3",
+     "dur": 0.5,
+     "sound": "obj.pop.big",
+     "what": "WHODUNIT stamp slams"
+    }
+   ]
+  },
+  {
+   "id": "scene",
+   "title": "",
+   "accent": "#5aa9ff",
+   "bed": "hook",
+   "cues": [
+    [
+     "13 December, Sunday, raat *10:50*.",
+     2.91,
+     "[serious] Terah December, Sunday... raat ke DUS PACHAAS.",
+     [
+      [
+       0,
+       0.16
+      ],
+      [
+       0.04,
+       1.08
+      ],
+      [
+       0.96,
+       1.83
+      ],
+      [
+       1.71,
+       2.35
+      ],
+      [
+       2.23,
+       2.95
+      ]
+     ]
+    ],
+    [
+     "Microsoft *Azure* ke storage servers band hone lage.",
+     2.97,
+     "Microsoft AZURE ke storage servers band hone lage.",
+     [
+      [
+       0,
+       0.6
+      ],
+      [
+       0.56,
+       1
+      ],
+      [
+       0.96,
+       1.16
+      ],
+      [
+       1.24,
+       1.64
+      ],
+      [
+       1.52,
+       2.04
+      ],
+      [
+       2,
+       2.2
+      ],
+      [
+       2.16,
+       2.44
+      ],
+      [
+       2.44,
+       3
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    {
+     "id": "cam.swoop",
+     "at": "c:1",
+     "dur": 1.4,
+     "sound": "cam.swing",
+     "what": "camera swoops low between racks"
+    },
+    {
+     "id": "clock.pop",
+     "at": "w:10:50",
+     "dur": 0.3,
+     "sound": "ui.tick",
+     "what": "IST clock chip lands"
+    },
+    {
+     "id": "down.first",
+     "at": "w:band-0.2",
+     "dur": 0.6,
+     "sound": "ui.warn",
+     "what": "first racks go red"
+    }
+   ]
+  },
+  {
+   "id": "suspects",
+   "title": "",
+   "accent": "#ffc24a",
+   "bed": "hook",
+   "cues": [
+    [
+     "Chaar suspects. Pause karo, *guess* karo.",
+     2.88,
+     "[curious] Chaar suspects. Pause karo... aur GUESS karo.",
+     [
+      [
+       0,
+       0.36
+      ],
+      [
+       0.24,
+       1.34
+      ],
+      [
+       1.22,
+       1.65
+      ],
+      [
+       1.53,
+       2.04
+      ],
+      [
+       1.92,
+       2.28
+      ],
+      [
+       2.16,
+       2.92
+      ]
+     ]
+    ],
+    [
+     "*Hacker*? Cable cut? Naya update?",
+     2.49,
+     "HACKER? Cable cut? Naya update?",
+     [
+      [
+       0,
+       0.76
+      ],
+      [
+       0.72,
+       1
+      ],
+      [
+       1,
+       1.56
+      ],
+      [
+       1.48,
+       1.8
+      ],
+      [
+       1.88,
+       2.52
+      ]
+     ]
+    ],
+    [
+     "Ya khud ka *security guard*?",
+     2.4,
+     "[whispers] Ya khud ka... SECURITY guard?",
+     [
+      [
+       0,
+       0.28
+      ],
+      [
+       0.24,
+       0.52
+      ],
+      [
+       0.48,
+       1.16
+      ],
+      [
+       1.16,
+       1.64
+      ],
+      [
+       1.6,
+       2.44
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    {
+     "id": "cam.lift",
+     "at": "c:1",
+     "dur": 1.2,
+     "sound": "cam.pull",
+     "what": "camera lifts high, hall dims behind the board"
+    },
+    {
+     "id": "s1.pop",
+     "at": "w:hacker",
+     "dur": 0.3,
+     "sound": "ui.bubble",
+     "what": "hacker card flips in"
+    },
+    {
+     "id": "s2.pop",
+     "at": "w:cable",
+     "dur": 0.3,
+     "sound": "ui.bubble",
+     "what": "cable card flips in"
+    },
+    {
+     "id": "s3.pop",
+     "at": "w:naya",
+     "dur": 0.3,
+     "sound": "ui.bubble",
+     "what": "update card flips in"
+    },
+    {
+     "id": "s4.pop",
+     "at": "w:security-0.1",
+     "dur": 0.4,
+     "sound": "obj.pop",
+     "what": "mystery guard card flips in"
+    }
+   ]
+  },
+  {
+   "id": "clear",
+   "title": "",
+   "accent": "#ffc24a",
+   "bed": "hook",
+   "cues": [
+    [
+     "Hacker? Attack ka koi *saboot* nahi mila.",
+     2.45,
+     "[short pause] Hacker? Attack ka koi SABOOT nahi mila.",
+     [
+      [
+       0,
+       0.76
+      ],
+      [
+       0.8,
+       1.08
+      ],
+      [
+       1.08,
+       1.32
+      ],
+      [
+       1.25,
+       1.48
+      ],
+      [
+       1.44,
+       1.8
+      ],
+      [
+       1.72,
+       1.96
+      ],
+      [
+       1.88,
+       2.52
+      ]
+     ]
+    ],
+    [
+     "Cable aur update bhi *wajah* nahi the.",
+     2.04,
+     "Cable aur update bhi WAJAH nahi the.",
+     [
+      [
+       0,
+       0.4
+      ],
+      [
+       0.36,
+       0.64
+      ],
+      [
+       0.68,
+       0.96
+      ],
+      [
+       0.92,
+       1.12
+      ],
+      [
+       1.08,
+       1.36
+      ],
+      [
+       1.32,
+       1.56
+      ],
+      [
+       1.48,
+       2.08
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    {
+     "id": "x1",
+     "at": "w:saboot",
+     "dur": 0.3,
+     "sound": "ui.press",
+     "what": "NO stamp on hacker"
+    },
+    {
+     "id": "x2",
+     "at": "w:wajah",
+     "dur": 0.3,
+     "sound": "ui.press",
+     "what": "NO stamps on cable and update"
+    },
+    {
+     "id": "card.zoom",
+     "at": "w:the+0.1",
+     "dur": 0.5,
+     "sound": "obj.pop",
+     "what": "guard card grows alone"
+    }
+   ]
+  },
+  {
+   "id": "culprit",
+   "title": "",
+   "accent": "#ff6b81",
+   "bed": "tense",
+   "cues": [
+    [
+     "Microsoft ka apna *security scan* chal raha tha.",
+     3.36,
+     "[serious] Microsoft ka APNA security scan chal raha tha.",
+     [
+      [
+       0,
+       0.6
+      ],
+      [
+       0.56,
+       0.92
+      ],
+      [
+       0.88,
+       1.24
+      ],
+      [
+       1.2,
+       1.72
+      ],
+      [
+       1.68,
+       2.04
+      ],
+      [
+       2,
+       2.2
+      ],
+      [
+       2.16,
+       2.44
+      ],
+      [
+       2.4,
+       2.92
+      ]
+     ]
+    ],
+    [
+     "Usne ek *sota hua bug* jaga diya.",
+     2.49,
+     "[gulps] Usne ek SOTA hua bug... jaga diya.",
+     [
+      [
+       0,
+       0.28
+      ],
+      [
+       0.24,
+       0.44
+      ],
+      [
+       0.4,
+       0.84
+      ],
+      [
+       0.84,
+       1.08
+      ],
+      [
+       1.04,
+       1.72
+      ],
+      [
+       1.65,
+       1.88
+      ],
+      [
+       1.84,
+       2.52
+      ]
+     ]
+    ],
+    [
+     "Bug *Host Agent* mein tha, jo server ki health dekhta hai.",
+     3.21,
+     "Bug HOST AGENT mein tha, jo server ki health dekhta hai.",
+     [
+      [
+       0,
+       0.28
+      ],
+      [
+       0.32,
+       0.68
+      ],
+      [
+       0.64,
+       1
+      ],
+      [
+       0.96,
+       1.16
+      ],
+      [
+       1.12,
+       1.56
+      ],
+      [
+       1.52,
+       1.72
+      ],
+      [
+       1.76,
+       2.04
+      ],
+      [
+       2,
+       2.2
+      ],
+      [
+       2.16,
+       2.44
+      ],
+      [
+       2.4,
+       2.76
+      ],
+      [
+       2.72,
+       3.24
+      ]
+     ]
+    ],
+    [
+     "Agent band. Server *offline*.",
+     2.16,
+     "Agent band. Server OFFLINE.",
+     [
+      [
+       0,
+       0.44
+      ],
+      [
+       0.4,
+       1.08
+      ],
+      [
+       1.12,
+       1.4
+      ],
+      [
+       1.28,
+       2.2
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    {
+     "id": "scan.start",
+     "at": "c:1",
+     "dur": 3.0,
+     "sound": "ui.sweep",
+     "what": "violet scan wall starts crossing the hall"
+    },
+    {
+     "id": "cam.follow",
+     "at": "c:1",
+     "dur": 1.4,
+     "sound": "cam.swing",
+     "what": "camera follows the scan wall"
+    },
+    {
+     "id": "bug.wake",
+     "at": "w:jaga",
+     "dur": 0.9,
+     "sound": "fx.lock",
+     "what": "sleeping bug opens inside one server",
+     "level": -12,
+     "hush": true
+    },
+    {
+     "id": "cam.dive",
+     "at": "c:3-0.3",
+     "dur": 1.0,
+     "sound": "cam.push",
+     "what": "dive into the opened server"
+    },
+    {
+     "id": "agent.pop",
+     "at": "w:host",
+     "dur": 0.3,
+     "sound": "obj.pop",
+     "what": "Host Agent tag"
+    },
+    {
+     "id": "wave.dark",
+     "at": "w:offline-0.3",
+     "dur": 1.2,
+     "sound": "ui.warn",
+     "what": "affected racks go dark in a wave",
+     "level": -16
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "title": "",
+   "accent": "#b49bff",
+   "bed": "tense",
+   "cues": [
+    [
+     "Scan lagbhag ek ghante mein ruk gaya.",
+     2,
+     "[curious] Scan lagbhag ek ghante mein ruk gaya...",
+     [
+      [
+       0,
+       0.36
+      ],
+      [
+       0.32,
+       0.84
+      ],
+      [
+       0.8,
+       1
+      ],
+      [
+       0.96,
+       1.32
+      ],
+      [
+       1.24,
+       1.45
+      ],
+      [
+       1.39,
+       1.56
+      ],
+      [
+       1.48,
+       2.04
+      ]
+     ]
+    ],
+    [
+     "Par servers *wapas nahi* aaye.",
+     1.61,
+     "Par servers WAPAS NAHI aaye.",
+     [
+      [
+       0,
+       0.2
+      ],
+      [
+       0.16,
+       0.6
+      ],
+      [
+       0.52,
+       0.92
+      ],
+      [
+       0.84,
+       1.16
+      ],
+      [
+       1.08,
+       1.64
+      ]
+     ]
+    ],
+    [
+     "Rule tha: jab tak server *verified* na ho, band rahega.",
+     4.04,
+     "[serious] Rule tha: jab tak server VERIFIED na ho, band rahega.",
+     [
+      [
+       0,
+       0.28
+      ],
+      [
+       0.24,
+       0.84
+      ],
+      [
+       0.72,
+       1
+      ],
+      [
+       0.96,
+       1.16
+      ],
+      [
+       1.12,
+       1.48
+      ],
+      [
+       1.44,
+       1.96
+      ],
+      [
+       1.92,
+       2.2
+      ],
+      [
+       2.16,
+       2.6
+      ],
+      [
+       2.56,
+       2.76
+      ],
+      [
+       2.72,
+       3.48
+      ]
+     ]
+    ],
+    [
+     "Data ke liye sahi, par har server *theek* karna pada.",
+     2.93,
+     "[sighs] Data ke liye sahi... par har server THEEK karna pada.",
+     [
+      [
+       0,
+       0.24
+      ],
+      [
+       0.2,
+       0.4
+      ],
+      [
+       0.32,
+       0.56
+      ],
+      [
+       0.52,
+       1.2
+      ],
+      [
+       1.16,
+       1.36
+      ],
+      [
+       1.4,
+       1.68
+      ],
+      [
+       1.64,
+       2
+      ],
+      [
+       1.96,
+       2.24
+      ],
+      [
+       2.16,
+       2.48
+      ],
+      [
+       2.44,
+       2.96
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    {
+     "id": "cam.rise",
+     "at": "c:1",
+     "dur": 1.3,
+     "sound": "cam.pull",
+     "what": "camera rises over the dark hall"
+    },
+    {
+     "id": "scan.stop",
+     "at": "w:ruk",
+     "dur": 0.3,
+     "sound": "ui.tick",
+     "what": "scan wall fades out"
+    },
+    {
+     "id": "stuck",
+     "at": "w:wapas",
+     "dur": 0.5,
+     "sound": "ui.warn",
+     "what": "STILL OFFLINE stamp"
+    },
+    {
+     "id": "rule.pop",
+     "at": "c:3",
+     "dur": 0.4,
+     "sound": "obj.pop",
+     "what": "rule card: verify before online"
+    },
+    {
+     "id": "fix.hand",
+     "at": "w:theek",
+     "dur": 0.8,
+     "sound": "ui.typing",
+     "what": "racks repaired a few at a time"
+    },
+    {
+     "id": "rule.step",
+     "at": "c:3+1.9",
+     "dur": 0.3,
+     "sound": "ui.tick",
+     "what": "last rule step lights up"
+    }
+   ]
+  },
+  {
+   "id": "blast",
+   "title": "",
+   "accent": "#ff6b81",
+   "bed": "tense",
+   "cues": [
+    [
+     "Azure ki *25* services pe asar pada.",
+     2.32,
+     "Azure ki PACHEES services pe asar pada.",
+     [
+      [
+       0,
+       0.44
+      ],
+      [
+       0.32,
+       0.84
+      ],
+      [
+       0.72,
+       0.94
+      ],
+      [
+       0.82,
+       1.43
+      ],
+      [
+       1.31,
+       1.56
+      ],
+      [
+       1.44,
+       1.88
+      ],
+      [
+       1.76,
+       2.36
+      ]
+     ]
+    ],
+    [
+     "Aur Monday ko IndiGo ki *287* flights cancel.",
+     4.21,
+     "[serious] Aur Monday ko IndiGo ki DO SAU SATAASI flights cancel.",
+     [
+      [
+       0,
+       0.29
+      ],
+      [
+       0.17,
+       0.93
+      ],
+      [
+       0.81,
+       1.06
+      ],
+      [
+       0.94,
+       1.73
+      ],
+      [
+       1.61,
+       1.89
+      ],
+      [
+       1.77,
+       2.17
+      ],
+      [
+       2.05,
+       2.73
+      ],
+      [
+       2.61,
+       3.65
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    {
+     "id": "cam.wide",
+     "at": "c:1",
+     "dur": 1.2,
+     "sound": "cam.swing",
+     "what": "camera swings wide"
+    },
+    {
+     "id": "count.run",
+     "at": "w:25-0.5",
+     "dur": 0.8,
+     "sound": "ui.sweep",
+     "what": "service counter runs to 25"
+    },
+    {
+     "id": "board.pop",
+     "at": "c:2",
+     "dur": 0.5,
+     "sound": "obj.pop.big",
+     "what": "departure board drops in"
+    },
+    {
+     "id": "cancel.flip",
+     "at": "w:IndiGo",
+     "dur": 1.0,
+     "sound": "ui.typing",
+     "what": "rows flip to CANCELLED"
+    }
+   ]
+  },
+  {
+   "id": "recover",
+   "title": "",
+   "accent": "#3ddc97",
+   "bed": "calm",
+   "cues": [
+    [
+     "Poora storage wapas aane mein laga lagbhag *18.5 ghante*.",
+     3.41,
+     "[exhales] Poora storage wapas aane mein laga lagbhag SAADHE ATHARAH ghante.",
+     [
+      [
+       0,
+       0.45
+      ],
+      [
+       0.33,
+       0.92
+      ],
+      [
+       0.8,
+       1.2
+      ],
+      [
+       1.08,
+       1.36
+      ],
+      [
+       1.24,
+       1.67
+      ],
+      [
+       1.55,
+       2
+      ],
+      [
+       1.88,
+       2.56
+      ],
+      [
+       2.48,
+       2.72
+      ],
+      [
+       2.6,
+       3.44
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    {
+     "id": "cam.orbit",
+     "at": "c:1",
+     "dur": 1.6,
+     "sound": "cam.swing",
+     "what": "camera orbits while racks turn green"
+    },
+    {
+     "id": "green.wave",
+     "at": "c:1+0.2",
+     "dur": 2.6,
+     "sound": "fx.work",
+     "what": "green recovery wave"
+    },
+    {
+     "id": "hours.pop",
+     "at": "w:18.5",
+     "dur": 0.4,
+     "sound": "obj.pop",
+     "what": "18.5 hours lands"
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "title": "",
+   "accent": "#3ddc97",
+   "bed": "outro",
+   "cues": [
+    [
+     "Ab naye scans *thode thode* servers pe chalenge.",
+     2.43,
+     "[calm] Ab naye scans THODE THODE servers pe chalenge.",
+     [
+      [
+       0,
+       0.2
+      ],
+      [
+       0.16,
+       0.52
+      ],
+      [
+       0.48,
+       1
+      ],
+      [
+       0.92,
+       1.24
+      ],
+      [
+       1.2,
+       1.64
+      ],
+      [
+       1.52,
+       1.8
+      ],
+      [
+       1.72,
+       1.88
+      ],
+      [
+       1.84,
+       2.52
+      ]
+     ]
+    ],
+    [
+     "Aur bug ka pakka fix *April 2027* tak.",
+     3.33,
+     "Aur bug ka pakka fix APRIL do hazaar sattaais tak.",
+     [
+      [
+       0,
+       0.41
+      ],
+      [
+       0.29,
+       0.81
+      ],
+      [
+       0.69,
+       0.99
+      ],
+      [
+       0.87,
+       1.65
+      ],
+      [
+       1.53,
+       1.89
+      ],
+      [
+       1.77,
+       2.25
+      ],
+      [
+       2.19,
+       2.59
+      ],
+      [
+       2.47,
+       3.13
+      ]
+     ]
+    ],
+    [
+     "Tumhara *suspect* kaun tha? Comment karo.",
+     2.44,
+     "[short pause] [smiling] Tumhara SUSPECT kaun tha? Comment karo.",
+     [
+      [
+       0,
+       0.36
+      ],
+      [
+       0.32,
+       0.76
+      ],
+      [
+       0.68,
+       0.92
+      ],
+      [
+       0.88,
+       1.4
+      ],
+      [
+       1.4,
+       1.64
+      ],
+      [
+       1.6,
+       2.12
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    {
+     "id": "cam.final",
+     "at": "c:1",
+     "dur": 1.4,
+     "sound": "cam.pull",
+     "what": "camera settles high"
+    },
+    {
+     "id": "batch.1",
+     "at": "c:1+0.3",
+     "dur": 0.3,
+     "sound": "ui.tick",
+     "what": "first batch of racks scanned"
+    },
+    {
+     "id": "batch.2",
+     "at": "c:1+1.0",
+     "dur": 0.3,
+     "sound": "ui.tick",
+     "what": "second batch"
+    },
+    {
+     "id": "batch.3",
+     "at": "c:1+1.7",
+     "dur": 0.3,
+     "sound": "ui.tick",
+     "what": "third batch"
+    },
+    {
+     "id": "fix.pop",
+     "at": "w:april",
+     "dur": 0.4,
+     "sound": "obj.pop",
+     "what": "April 2027 stamp"
+    },
+    {
+     "id": "cta.pop",
+     "at": "c:3",
+     "dur": 0.5,
+     "sound": "obj.pop.big",
+     "what": "question and topic pills"
+    }
+   ]
+  }
+ ]
+}

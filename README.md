@@ -74,6 +74,17 @@ preview:
 npx remotion render src/index.ts MaharashtraHackPreview out/maharashtra-hack-preview.mp4 --scale=0.5 --gl=angle
 ```
 
+## Additional composition: Microsoft outage
+
+The Azure/Microsoft outage story is isolated under
+`src/microsoft-outage/`, with its source script and notes kept in that
+namespace. Select `MicrosoftOutage` (60 fps) or `MicrosoftOutagePreview`
+(30 fps) in Remotion Studio. To render a preview:
+
+```sh
+npx remotion render src/index.ts MicrosoftOutagePreview out/microsoft-outage-preview.mp4 --scale=0.5 --gl=angle
+```
+
 ## Generate voiceover audio
 
 The standalone ElevenLabs script reads a plain-text voiceover from `Audio-generation/reelscript/` and saves an MP3 with the same base filename in `Audio-generation/generatedAudio/`.

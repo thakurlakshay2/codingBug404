@@ -1,0 +1,227 @@
+{
+ "topic": "Azure outage: whodunit",
+ "beats": [
+  {
+   "id": "hook",
+   "title": "",
+   "accent": "#ff6b81",
+   "bed": "hook",
+   "cues": [
+    [
+     "Microsoft ne apna hi *cloud* gira diya.",
+     2.5,
+     "[serious] Microsoft ne apna hi CLOUD... gira diya."
+    ],
+    [
+     "Culprit pe tum *shak* bhi nahi karoge.",
+     2.5,
+     "[mischievously] Culprit pe tum SHAK bhi nahi karoge."
+    ],
+    [
+     "Aaj *detective* tum ho.",
+     2.5,
+     "[short pause] Aaj DETECTIVE tum ho."
+    ]
+   ],
+   "events": [
+    {
+     "id": "sig.intro",
+     "at": "w:cloud-0.3",
+     "dur": 0.6,
+     "sound": "fx.crack",
+     "what": "the cloud title cracks",
+     "level": -16
+    },
+    {
+     "id": "hook.riser",
+     "at": "c:3-0.2",
+     "dur": 0.9,
+     "sound": "trans.riser",
+     "what": "detective title rises"
+    }
+   ]
+  },
+  {
+   "id": "scene",
+   "title": "",
+   "accent": "#5aa9ff",
+   "bed": "hook",
+   "cues": [
+    [
+     "13 December, Sunday, raat *10:50*.",
+     2.5,
+     "[serious] Terah December, Sunday... raat ke DUS PACHAAS."
+    ],
+    [
+     "Microsoft *Azure* ke storage servers band hone lage.",
+     2.5,
+     "Microsoft AZURE ke storage servers band hone lage."
+    ]
+   ],
+   "events": []
+  },
+  {
+   "id": "suspects",
+   "title": "",
+   "accent": "#ffc24a",
+   "bed": "hook",
+   "cues": [
+    [
+     "Chaar suspects. Pause karo, *guess* karo.",
+     2.5,
+     "[curious] Chaar suspects. Pause karo... aur GUESS karo."
+    ],
+    [
+     "*Hacker*? Cable cut? Naya update?",
+     2.5,
+     "HACKER? Cable cut? Naya update?"
+    ],
+    [
+     "Ya khud ka *security guard*?",
+     2.5,
+     "[whispers] Ya khud ka... SECURITY guard?"
+    ]
+   ],
+   "events": []
+  },
+  {
+   "id": "clear",
+   "title": "",
+   "accent": "#ffc24a",
+   "bed": "hook",
+   "cues": [
+    [
+     "Hacker? Attack ka koi *saboot* nahi mila.",
+     2.5,
+     "[short pause] Hacker? Attack ka koi SABOOT nahi mila."
+    ],
+    [
+     "Cable aur update bhi *wajah* nahi the.",
+     2.5,
+     "Cable aur update bhi WAJAH nahi the."
+    ]
+   ],
+   "events": []
+  },
+  {
+   "id": "culprit",
+   "title": "",
+   "accent": "#ff6b81",
+   "bed": "hook",
+   "cues": [
+    [
+     "Microsoft ka apna *security scan* chal raha tha.",
+     2.5,
+     "[serious] Microsoft ka APNA security scan chal raha tha."
+    ],
+    [
+     "Usne ek *sota hua bug* jaga diya.",
+     2.5,
+     "[gulps] Usne ek SOTA hua bug... jaga diya."
+    ],
+    [
+     "Bug *Host Agent* mein tha, jo server ki health dekhta hai.",
+     2.5,
+     "Bug HOST AGENT mein tha, jo server ki health dekhta hai."
+    ],
+    [
+     "Agent band. Server *offline*.",
+     2.5,
+     "Agent band. Server OFFLINE."
+    ]
+   ],
+   "events": []
+  },
+  {
+   "id": "twist",
+   "title": "",
+   "accent": "#b49bff",
+   "bed": "hook",
+   "cues": [
+    [
+     "Scan lagbhag ek ghante mein ruk gaya.",
+     2.5,
+     "[curious] Scan lagbhag ek ghante mein ruk gaya..."
+    ],
+    [
+     "Par servers *wapas nahi* aaye.",
+     2.5,
+     "Par servers WAPAS NAHI aaye."
+    ],
+    [
+     "Rule tha: jab tak server *verified* na ho, band rahega.",
+     2.5,
+     "[serious] Rule tha: jab tak server VERIFIED na ho, band rahega."
+    ],
+    [
+     "Data ke liye sahi, par har server *theek* karna pada.",
+     2.5,
+     "[sighs] Data ke liye sahi... par har server THEEK karna pada."
+    ]
+   ],
+   "events": []
+  },
+  {
+   "id": "blast",
+   "title": "",
+   "accent": "#ff6b81",
+   "bed": "hook",
+   "cues": [
+    [
+     "Azure ki *25* services pe asar pada.",
+     2.5,
+     "Azure ki PACHEES services pe asar pada."
+    ],
+    [
+     "Aur Monday ko IndiGo ki *287* flights cancel.",
+     2.5,
+     "[serious] Aur Monday ko IndiGo ki DO SAU SATAASI flights cancel."
+    ]
+   ],
+   "events": []
+  },
+  {
+   "id": "recover",
+   "title": "",
+   "accent": "#3ddc97",
+   "bed": "hook",
+   "cues": [
+    [
+     "Poora storage wapas aane mein laga lagbhag *18.5 ghante*.",
+     2.5,
+     "[exhales] Poora storage wapas aane mein laga lagbhag SAADHE ATHARAH ghante."
+    ]
+   ],
+   "events": []
+  },
+  {
+   "id": "outro",
+   "title": "",
+   "accent": "#3ddc97",
+   "bed": "hook",
+   "cues": [
+    [
+     "Ab naye scans *thode thode* servers pe chalenge.",
+     2.5,
+     "[calm] Ab naye scans THODE THODE servers pe chalenge."
+    ],
+    [
+     "Aur bug ka pakka fix *April 2027* tak.",
+     2.5,
+     "Aur bug ka pakka fix APRIL do hazaar sattaais tak."
+    ],
+    [
+     "Tumhara *suspect* kaun tha? Comment karo.",
+     2.5,
+     "[short pause] [smiling] Tumhara SUSPECT kaun tha? Comment karo."
+    ]
+   ],
+   "events": []
+  }
+ ],
+ "signature": "",
+ "lens": {
+  "vignette": 0.45,
+  "grain": 0.05
+ }
+}
