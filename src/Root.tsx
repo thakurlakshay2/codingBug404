@@ -51,6 +51,14 @@ import {
   W as MICROSOFT_OUTAGE_W,
   framesFor as microsoftOutageFramesFor,
 } from "./microsoft-outage/timeline";
+import {AIChild} from "./ai-child/Journey";
+import {
+  AI_CHILD_FPS,
+  AI_CHILD_PREVIEW_FPS,
+  AI_CHILD_H,
+  AI_CHILD_W,
+  aiChildFramesFor,
+} from "./ai-child/timeline";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -157,6 +165,22 @@ export const RemotionRoot: React.FC = () => (
       fps={MICROSOFT_OUTAGE_PREVIEW_FPS}
       width={MICROSOFT_OUTAGE_W}
       height={MICROSOFT_OUTAGE_H}
+    />
+    <Composition
+      id="AIChild"
+      component={AIChild}
+      durationInFrames={aiChildFramesFor(AI_CHILD_FPS)}
+      fps={AI_CHILD_FPS}
+      width={AI_CHILD_W}
+      height={AI_CHILD_H}
+    />
+    <Composition
+      id="AIChildPreview"
+      component={AIChild}
+      durationInFrames={aiChildFramesFor(AI_CHILD_PREVIEW_FPS)}
+      fps={AI_CHILD_PREVIEW_FPS}
+      width={AI_CHILD_W}
+      height={AI_CHILD_H}
     />
   </>
 );

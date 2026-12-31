@@ -13,11 +13,14 @@
     "subtitles": "node scripts/make-subtitles.mjs",
     "subtitles:message-broker": "node scripts/message-broker/make-subtitles.mjs",
     "render:message-broker:preview": "remotion render src/index.ts MessageBrokerPreview out/message-broker-preview.mp4 --scale=0.5 --concurrency=2 --gl=angle --browser-executable \"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\"",
-    "render:message-broker:master": "remotion render src/index.ts MessageBroker out/message-broker-master-4k60.mp4 --scale=2 --concurrency=1 --gl=angle --browser-executable \"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\""
+    "render:message-broker:master": "remotion render src/index.ts MessageBroker out/message-broker-master-4k60.mp4 --scale=2 --concurrency=1 --gl=angle --browser-executable \"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\"",
+    "render:ai-child:preview": "remotion render src/index.ts AIChildPreview out/ai-child-preview.mp4 --scale=0.5 --concurrency=2 --gl=angle --browser-executable \"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\"",
+    "render:ai-child:master": "remotion render src/index.ts AIChild out/ai-child-master-4k60.mp4 --scale=2 --concurrency=1 --gl=angle --browser-executable \"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\""
   },
   "dependencies": {
     "@fontsource/bricolage-grotesque": "^5.3.0",
     "@fontsource/jetbrains-mono": "^5.3.0",
+    "@fontsource/poppins": "^6.0.0",
     "@react-three/drei": "^9.122.0",
     "@react-three/fiber": "^8.18.0",
     "@remotion/cli": "^4.0.548",
